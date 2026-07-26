@@ -3,23 +3,20 @@
    ToppersSocialSciencePro
 ========================================================== */
 
-/* Buttons */
+/* ==========================================================
+   Buttons
+========================================================== */
 
 .btn{
     display:inline-flex;
     align-items:center;
     justify-content:center;
-
     padding:14px 28px;
-
     border-radius:12px;
-
     background:var(--primary);
     color:#fff;
-
     font-size:15px;
     font-weight:600;
-
     transition:var(--transition);
 }
 
@@ -28,128 +25,152 @@
     box-shadow:var(--shadow-md);
 }
 
-/* Hero */
+.btn-outline{
+    background:#fff;
+    color:var(--primary);
+    border:2px solid var(--primary);
+}
+
+.btn-outline:hover{
+    background:var(--primary);
+    color:#fff;
+}
+
+/* ==========================================================
+   Hero
+========================================================== */
 
 .hero{
-
-    padding:80px 0;
-
-    background:linear-gradient(
-        180deg,
-        #F8FAFF 0%,
-        #FFFFFF 100%
-    );
-
+    padding:80px 0 60px;
+    background:linear-gradient(180deg,#F8FAFF 0%,#FFFFFF 100%);
 }
 
 .hero-grid{
-
     display:grid;
-
     grid-template-columns:1.2fr .8fr;
-
     gap:80px;
-
     align-items:center;
-
 }
 
 .hero-badge{
-
     display:inline-block;
-
     padding:10px 18px;
-
     background:#EAF2FF;
-
     color:var(--primary);
-
     border-radius:999px;
-
     font-size:14px;
-
     font-weight:600;
-
     margin-bottom:24px;
-
 }
 
 .hero h1{
-
     font-size:52px;
-
     line-height:1.15;
-
     margin-bottom:24px;
-
 }
 
 .hero p{
-
     font-size:18px;
-
-    color:#555;
-
     line-height:1.8;
-
+    color:#555;
     margin-bottom:30px;
-
 }
 
 .hero-features{
-
     list-style:none;
-
     padding:0;
-
     margin:0 0 36px;
-
 }
 
 .hero-features li{
-
     margin-bottom:14px;
-
     font-size:16px;
-
 }
 
 .hero-buttons{
-
     display:flex;
-
     gap:18px;
-
     flex-wrap:wrap;
-
 }
 
 .hero-image{
-
     display:flex;
-
     justify-content:center;
-
 }
 
 .hero-placeholder{
-
     width:340px;
-
     height:340px;
-
-    border-radius:28px;
-
-    background:#EEF4FF;
-
     display:flex;
-
     align-items:center;
-
     justify-content:center;
-
     font-size:120px;
-
+    border-radius:28px;
+    background:#EEF4FF;
     box-shadow:var(--shadow-lg);
+}
 
+/* ==========================================================
+   Section Heading
+========================================================== */
+
+.section-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-heading h2{
+    font-size:38px;
+    margin-bottom:12px;
+}
+
+.section-heading p{
+    color:#666;
+    font-size:17px;
+}
+
+/* ==========================================================
+   Categories
+========================================================== */
+
+.categories{
+    padding:60px 0 80px;
+    background:#fff;
+}
+
+.category-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+}
+
+.category-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    transition:var(--transition);
+    box-shadow:var(--shadow-sm);
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow-lg);
+    border-color:var(--primary);
+}
+
+.category-icon{
+    font-size:42px;
+    margin-bottom:18px;
+}
+
+.category-card h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.category-card span{
+    color:#666;
+    font-size:15px;
 }
