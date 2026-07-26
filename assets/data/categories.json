@@ -1,0 +1,50 @@
+[
+  {
+    "title": "History",
+    "class": "Class 9",
+    "icon": "📖",
+    "posts": 24
+  },
+  {
+    "title": "Geography",
+    "class": "Class 9",
+    "icon": "🌍",
+    "posts": 18
+  },
+  {
+    "title": "Civics",
+    "class": "Class 9",
+    "icon": "🏛",
+    "posts": 15
+  },
+  {
+    "title": "Economics",
+    "class": "Class 9",
+    "icon": "📈",
+    "posts": 12
+  },
+  {
+    "title": "History",
+    "class": "Class 10",
+    "icon": "📖",
+    "posts": 20
+  },
+  {
+    "title": "Geography",
+    "class": "Class 10",
+    "icon": "🌍",
+    "posts": 17
+  },
+  {
+    "title": "Political Science",
+    "class": "Class 10",
+    "icon": "🏛",
+    "posts": 14
+  },
+  {
+    "title": "Economics",
+    "class": "Class 10",
+    "icon": "📈",
+    "posts": 10
+  }
+]
