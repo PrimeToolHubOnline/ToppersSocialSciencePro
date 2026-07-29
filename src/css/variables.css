@@ -1,0 +1,46 @@
+/* ==========================================
+   TopperSocialSciencePro
+   Design Tokens
+========================================== */
+
+:root{
+
+    /* Colors */
+
+    --tss-primary:#2563eb;
+    --tss-primary-hover:#1d4ed8;
+
+    --tss-text:#111827;
+    --tss-text-light:#6b7280;
+
+    --tss-bg:#ffffff;
+    --tss-bg-soft:#f8fafc;
+
+    --tss-border:#e5e7eb;
+
+    /* Border Radius */
+
+    --tss-radius-sm:8px;
+    --tss-radius-md:12px;
+    --tss-radius-lg:18px;
+
+    /* Shadows */
+
+    --tss-shadow-sm:0 2px 8px rgba(0,0,0,.06);
+    --tss-shadow-md:0 8px 24px rgba(0,0,0,.08);
+    --tss-shadow-lg:0 16px 40px rgba(0,0,0,.12);
+
+    /* Spacing */
+
+    --tss-space-1:.25rem;
+    --tss-space-2:.5rem;
+    --tss-space-3:.75rem;
+    --tss-space-4:1rem;
+    --tss-space-5:1.5rem;
+    --tss-space-6:2rem;
+
+    /* Transition */
+
+    --tss-transition:.3s ease;
+
+}

@@ -1,0 +1,158 @@
+/*
+==================================================
+TopperSocialSciencePro
+Component : Navigation
+File      : navigation.css
+
+Version   : 1.0.0
+Author    : Nandan Verma
+License   : MIT
+
+Description:
+Styles for the primary navigation component.
+==================================================
+*/
+
+/* ==================================================
+   1. Navigation Container
+================================================== */
+
+.tss-nav {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+/* ==================================================
+   2. Navigation List
+================================================== */
+
+.tss-nav-list {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 2rem;
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+
+}
+
+.tss-nav-item {
+
+    position: relative;
+
+}
+
+/* ==================================================
+   3. Navigation Links
+================================================== */
+
+.tss-nav-link {
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #111827;
+
+    font-size: 0.96rem;
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    padding: .5rem 0;
+
+    transition:
+        color .3s ease,
+        transform .3s ease;
+
+}
+
+.tss-nav-link:hover {
+
+    color: #2563eb;
+
+    transform: translateY(-1px);
+
+}
+
+/* ==================================================
+   4. Active Underline
+================================================== */
+
+.tss-nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -6px;
+
+    width: 100%;
+
+    height: 3px;
+
+    background: #2563eb;
+
+    border-radius: 999px;
+
+    transform: scaleX(0);
+
+    transform-origin: center;
+
+    transition: transform .3s ease;
+
+}
+
+.tss-nav-link.active {
+
+    color: #2563eb;
+
+}
+
+.tss-nav-link.active::after {
+
+    transform: scaleX(1);
+
+}
+
+/* ==================================================
+   5. Hover Underline
+================================================== */
+
+.tss-nav-link:hover::after {
+
+    transform: scaleX(1);
+
+}
+
+/* ==================================================
+   6. Responsive Navigation
+================================================== */
+
+@media (max-width: 768px) {
+
+    .tss-nav {
+
+        display: none;
+
+    }
+
+}

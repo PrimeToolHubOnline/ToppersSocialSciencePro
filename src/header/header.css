@@ -303,3 +303,29 @@ Styles for the premium responsive header.
 /* ==================================================
    5. Responsive
 ================================================== */
+
+@media (max-width:768px){
+
+    .tss-container{
+
+        min-height:64px;
+
+        padding:0 16px;
+
+        gap:16px;
+
+    }
+
+    .tss-logo-text{
+
+        font-size:1.45rem;
+
+    }
+
+    .tss-actions{
+
+        gap:8px;
+
+    }
+
+}

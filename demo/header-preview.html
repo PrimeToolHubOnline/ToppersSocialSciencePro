@@ -10,8 +10,14 @@
 
     <title>Header Preview</title>
 
-    <link rel="stylesheet"
-          href="../src/header/header.css">
+    <!-- Design System -->
+    <link rel="stylesheet" href="../src/css/variables.css">
+
+    <!-- Components -->
+
+    <link rel="stylesheet" href="../src/header/header.css">
+    <link rel="stylesheet" href="../src/header/mobile-menu.css">
+    <link rel="stylesheet" href="../src/navigation/navigation.css">
 
     <style>
 
@@ -176,6 +182,78 @@
     </main>
 
 <script src="../src/header/header.js"></script>
+<script src="../src/header/mobile-menu.js"></script>
+<script src="../src/navigation/navigation.js"></script>
+
+<!-- Mobile Menu -->
+
+<aside class="tss-mobile-menu" aria-hidden="true">
+
+    <div class="tss-mobile-menu-header">
+
+        <h2 class="tss-mobile-title">
+            Menu
+        </h2>
+
+        <button
+            class="tss-mobile-close"
+            aria-label="Close Menu">
+
+            ✕
+
+        </button>
+
+    </div>
+
+    <nav
+        class="tss-mobile-nav"
+        aria-label="Mobile Navigation">
+
+        <ul class="tss-mobile-list">
+
+            <li>
+                <a href="#" class="active">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    Notes
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    MCQs
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    PYQs
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    Books
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</aside>
+
+<div class="tss-mobile-overlay"></div>
 
 </body>
 
