@@ -1,0 +1,305 @@
+/*
+==================================================
+TopperSocialSciencePro
+Component : Header
+File      : header.css
+
+Version   : 1.0.0
+Author    : Nandan Verma
+License   : MIT
+
+Description:
+Styles for the premium responsive header.
+==================================================
+*/
+
+/* ==================================================
+   1. Header Container
+================================================== */
+
+.tss-header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: #ffffff;
+
+    transition:
+        box-shadow .3s ease,
+        background-color .3s ease;
+
+}
+
+.tss-header.scrolled {
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.tss-container {
+
+    max-width: 1280px;
+
+    margin: 0 auto;
+
+    padding: 0 24px;
+
+    min-height: 72px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 32px;
+
+}
+
+/* ==================================================
+   2. Logo
+================================================== */
+
+.tss-logo {
+
+    margin: 0;
+
+    font-size: 1.75rem;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+}
+
+.tss-logo-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    color: inherit;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+.tss-logo-link:hover {
+
+    transform: translateY(-1px);
+
+}
+
+.tss-logo-text {
+
+    display: inline-block;
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    letter-spacing: -0.04em;
+
+    line-height: 1;
+
+    color: #111827;
+
+    transition: color .3s ease;
+
+}
+.tss-logo:hover .tss-logo-text {
+
+    color: #2563eb;
+
+}
+
+/* ==================================================
+   3. Navigation
+================================================== */
+
+.tss-nav {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.tss-nav-list {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 2rem;
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+
+}
+
+.tss-nav-item {
+
+    position: relative;
+
+}
+
+.tss-nav-link {
+
+    position: relative;
+
+    display: inline-block;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #111827;
+
+    font-size: 0.96rem;
+
+    font-weight: 600;
+
+    padding: .5rem 0 .6rem;
+
+    transition:
+        color .3s ease,
+        transform .3s ease;
+
+    overflow: visible;
+}
+
+.tss-nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: 3px;
+
+    background-color: #2563eb;
+
+    border-radius: 999px;
+
+    transform: scaleX(0);
+
+    transform-origin: left center;
+
+    transition: transform .3s ease;
+
+}
+
+.tss-nav-link:hover {
+
+    color: #2563eb;
+
+}
+
+.tss-nav-link:hover::after {
+
+    transform: scaleX(1);
+
+}
+
+.tss-nav-link.active {
+
+    color: #2563eb;
+
+}
+
+.tss-nav-link.active::after {
+
+    transform: scaleX(1);
+
+}
+
+/* ==================================================
+   4. Header Actions
+================================================== */
+
+.tss-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.tss-icon-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 44px;
+
+    height: 44px;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: inherit;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+.tss-icon-btn:hover {
+
+    background-color: rgba(0, 0, 0, 0.06);
+
+    transform: translateY(-1px);
+
+}
+
+.tss-icon {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 1.1rem;
+
+    line-height: 1;
+
+}
+
+/* ==================================================
+   5. Responsive
+================================================== */
