@@ -40,13 +40,7 @@ Styles for the premium responsive header.
 
 }
 
-.tss-container {
-
-    max-width: 1280px;
-
-    margin: 0 auto;
-
-    padding: 0 24px;
+.tss-header-container {
 
     min-height: 72px;
 

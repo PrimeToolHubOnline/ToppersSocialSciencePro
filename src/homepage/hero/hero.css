@@ -1,0 +1,312 @@
+/*
+==================================================
+TopperSocialSciencePro
+Component : Hero
+File      : hero.css
+
+Version   : 1.0.0
+Author    : Nandan Verma
+License   : MIT
+
+Description:
+Homepage Hero Section
+==================================================
+*/
+
+/* ==================================================
+   1. Hero
+================================================== */
+
+.tss-hero{
+
+    padding:6rem 0;
+
+    background:var(--tss-bg);
+
+}
+
+/* ==================================================
+   2. Hero Grid
+================================================== */
+
+.tss-hero-grid{
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    align-items:center;
+
+    gap:4rem;
+
+}
+
+/* ==================================================
+   3. Hero Content
+================================================== */
+
+.tss-hero-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+/* ==================================================
+   4. Badge
+================================================== */
+
+.tss-hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    padding:.55rem 1rem;
+
+    border-radius:999px;
+
+    background:#eff6ff;
+
+    color:var(--tss-primary);
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    margin-bottom:1.5rem;
+
+}
+
+/* ==================================================
+   5. Title
+================================================== */
+
+.tss-hero-title{
+
+    margin:0;
+
+    font-size:clamp(2.5rem,5vw,4rem);
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    color:var(--tss-text);
+
+}
+
+/* ==================================================
+   6. Description
+================================================== */
+
+.tss-hero-description{
+
+    max-width:620px;
+
+    margin:1.5rem 0 2rem;
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    color:var(--tss-text-light);
+
+}
+
+/* ==================================================
+   7. Hero Actions
+================================================== */
+
+.tss-hero-actions{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:1rem;
+
+    margin-bottom:2.5rem;
+
+}
+
+.tss-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:.9rem 1.5rem;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:all .3s ease;
+
+}
+
+.tss-btn-primary{
+
+    background:var(--tss-primary);
+
+    color:#fff;
+
+}
+
+.tss-btn-primary:hover{
+
+    background:var(--tss-primary-hover);
+
+    transform:translateY(-2px);
+
+}
+
+.tss-btn-secondary{
+
+    border:2px solid var(--tss-primary);
+
+    color:var(--tss-primary);
+
+}
+
+.tss-btn-secondary:hover{
+
+    background:#eff6ff;
+
+}
+
+/* ==================================================
+   8. Statistics
+================================================== */
+
+.tss-hero-stats{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:2rem;
+
+}
+
+.tss-stat{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.tss-stat strong{
+
+    font-size:1.5rem;
+
+    color:var(--tss-primary);
+
+}
+
+.tss-stat span{
+
+    color:var(--tss-text-light);
+
+    font-size:.9rem;
+
+}
+
+/* ==================================================
+   9. Hero Visual
+================================================== */
+
+.tss-hero-visual{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:420px;
+
+    border-radius:24px;
+
+    background:linear-gradient(
+        135deg,
+        #eff6ff,
+        #dbeafe
+    );
+
+}
+
+/* ==================================================
+   10. Responsive
+================================================== */
+
+@media (max-width:768px){
+
+    .tss-hero{
+
+        padding:4rem 0;
+
+    }
+
+    .tss-hero-grid{
+
+        grid-template-columns:1fr;
+
+        gap:3rem;
+
+    }
+
+    .tss-hero-content{
+
+        text-align:center;
+
+        align-items:center;
+
+    }
+
+    .tss-hero-description{
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+    }
+
+    .tss-hero-stats{
+
+        justify-content:center;
+
+    }
+
+}
+
+.tss-hero-placeholder{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    font-size:6rem;
+
+    box-shadow:var(--tss-shadow-md);
+
+}

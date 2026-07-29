@@ -1,0 +1,149 @@
+/*
+==================================================
+TopperSocialSciencePro
+Component : Layout
+File      : layout.css
+
+Version   : 1.0.0
+Author    : Nandan Verma
+License   : MIT
+
+Description:
+Reusable page layout system.
+==================================================
+*/
+
+/* ==================================================
+   1. Page
+================================================== */
+
+.tss-page {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    background: var(--tss-bg);
+
+}
+
+/* ==================================================
+   2. Section
+================================================== */
+
+.tss-section {
+
+    padding: 4rem 0;
+
+}
+
+.tss-section-sm {
+
+    padding: 2.5rem 0;
+
+}
+
+.tss-section-lg {
+
+    padding: 6rem 0;
+
+}
+
+/* ==================================================
+   3. Container
+================================================== */
+
+.tss-container {
+
+    width: 100%;
+
+    max-width: 1280px;
+
+    margin: 0 auto;
+
+    padding: 0 24px;
+
+}
+
+/* ==================================================
+   4. Grid
+================================================== */
+
+.tss-grid {
+
+    display: grid;
+
+    gap: 2rem;
+
+}
+
+.tss-grid-2 {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+}
+
+.tss-grid-3 {
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+}
+
+.tss-grid-4 {
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+}
+
+/* ==================================================
+   5. Content Layout
+================================================== */
+
+.tss-content {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+
+    gap: 2rem;
+
+}
+
+.tss-main {
+
+    min-width: 0;
+
+}
+
+.tss-sidebar {
+
+    min-width: 0;
+
+}
+
+/* ==================================================
+   6. Responsive
+================================================== */
+
+@media (max-width:1024px){
+
+    .tss-grid-4{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .tss-grid-2,
+    .tss-grid-3,
+    .tss-grid-4,
+    .tss-content{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
