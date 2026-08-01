@@ -1,0 +1,195 @@
+/*
+==================================================
+TopperSocialSciencePro
+Component : Featured Categories
+File      : categories.css
+
+Version   : 1.0.0
+Author    : Nandan Verma
+License   : MIT
+
+Description:
+Homepage Featured Categories Section
+==================================================
+*/
+
+/* ==================================================
+   1. Categories Section
+================================================== */
+
+.tss-categories{
+
+    padding:6rem 0;
+
+    background:var(--tss-bg);
+
+}
+
+/* ==================================================
+   2. Section Heading
+================================================== */
+
+.tss-section-heading{
+
+    max-width:720px;
+
+    margin:0 auto 3.5rem;
+
+    text-align:center;
+
+}
+
+.tss-section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    padding:.55rem 1rem;
+
+    border-radius:999px;
+
+    background:#eff6ff;
+
+    color:var(--tss-primary);
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+}
+
+.tss-section-title{
+
+    margin:1rem 0;
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    color:var(--tss-text);
+
+}
+
+.tss-section-description{
+
+    color:var(--tss-text-light);
+
+    font-size:1.05rem;
+
+    line-height:1.8;
+
+}
+
+/* ==================================================
+   3. Categories Grid
+================================================== */
+
+.tss-categories-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:2rem;
+
+}
+
+/* ==================================================
+   4. Category Card
+================================================== */
+
+.tss-category-card{
+
+    padding:3rem;
+
+    min-height:320px;
+
+    border-radius:24px;
+
+    background:#ffffff;
+
+    box-shadow:var(--tss-shadow-lg);
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+}
+
+.tss-category-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 24px 48px rgba(37,99,235,.18);
+
+}
+
+.tss-category-card:hover .tss-category-icon{
+
+    transform:scale(1.08);
+
+}
+
+/* ==================================================
+   5. Category Icon
+================================================== */
+
+.tss-category-icon{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:72px;
+
+    height:72px;
+
+    margin:0 auto 1.5rem;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #60a5fa
+    );
+
+    font-size:2rem;
+
+    transition:
+    transform .35s ease;
+
+}
+
+/* ==================================================
+   6. Card Typography
+================================================== */
+
+.tss-category-card h3{
+
+    margin:0;
+
+    font-size:1.5rem;
+
+    color:var(--tss-text);
+
+}
+
+.tss-category-card p{
+
+    margin-top:.75rem;
+
+    color:var(--tss-text-light);
+
+    line-height:1.8;
+
+    font-size:.95rem;
+
+}
