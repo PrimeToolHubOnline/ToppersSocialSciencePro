@@ -1,0 +1,33 @@
+/*==================================================
+TopperSocialSciencePro
+Core Component : Forms
+==================================================*/
+
+.tss-input{
+
+    width:100%;
+
+    padding:14px 18px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:14px;
+
+    font:inherit;
+
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease;
+
+}
+
+.tss-input:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    box-shadow:
+        0 0 0 4px rgba(37,99,235,.15);
+
+}

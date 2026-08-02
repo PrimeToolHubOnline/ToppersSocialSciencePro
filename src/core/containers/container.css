@@ -1,0 +1,12 @@
+/*==================================================
+TopperSocialSciencePro
+Core Component : Container
+==================================================*/
+
+.tss-container{
+
+    width:min(1200px, calc(100% - 2rem));
+
+    margin-inline:auto;
+
+}
