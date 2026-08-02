@@ -376,4 +376,38 @@ Release
 ↓
 GitHub
 
+---
+
+# Theme Responsibilities
+
+theme/css/
+
+Contains Blogger theme CSS generated from the source layer.
+
+theme/includes/
+
+Contains Blogger XML include fragments.
+
+theme/partials/
+
+Contains HTML partials used during theme assembly.
+
+theme/xml/
+
+Contains the Blogger XML theme structure.
+
+theme/js/
+
+Contains JavaScript assembled for Blogger.
+
+---
+
+# Build Pipeline
+
+See:
+
+docs/build-pipeline.md
+
+for the complete workflow.
+
 End of Document

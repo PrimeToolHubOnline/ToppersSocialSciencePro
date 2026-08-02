@@ -1,20 +1,22 @@
-@charset "UTF-8";
+/*
+=========================================================
+TopperSocialSciencePro
+Blogger Theme Assembly Stylesheet
 
-@import url("tokens.css");
-@import url("base.css");
-@import url("utilities.css");
+Purpose:
+This file belongs to the Blogger integration layer.
 
-@import url("components/header.css");
-@import url("components/footer.css");
-@import url("components/buttons.css");
-@import url("components/cards.css");
-@import url("components/sidebar.css");
+⚠ DO NOT develop features here.
 
-@import url("hero.css");
-@import url("categories.css");
-@import url("featured-posts.css");
-@import url("latest-posts.css");
-@import url("trending-posts.css");
-@import url("study-resources.css");
-@import url("newsletter.css");
-@import url("testimonials.css");
+All feature development must happen inside:
+
+    src/
+
+This stylesheet will eventually be generated during the
+theme assembly/build process.
+
+Author  : Nandan Verma
+Version : 1.0.0
+License : MIT
+=========================================================
+*/

@@ -87,15 +87,19 @@ Homepage Hero Section
 
 .tss-hero-title{
 
-    margin:0;
+    margin:0 0 24px;
 
-    font-size:clamp(2.5rem,5vw,4rem);
+    color:#ffffff;
 
-    line-height:1.1;
+    font-size:clamp(3.25rem,6vw,5rem);
 
     font-weight:800;
 
-    color:var(--tss-text);
+    line-height:1.05;
+
+    letter-spacing:-0.03em;
+
+    text-wrap:balance;
 
 }
 
@@ -105,15 +109,15 @@ Homepage Hero Section
 
 .tss-hero-description{
 
-    max-width:620px;
+    max-width:600px;
 
-    margin:1.5rem 0 2rem;
+    margin:0 0 40px;
+
+    color:rgba(255,255,255,.82);
 
     font-size:1.1rem;
 
-    line-height:1.8;
-
-    color:var(--tss-text-light);
+    line-height:1.9;
 
 }
 
@@ -207,17 +211,25 @@ Homepage Hero Section
 
 .tss-stat strong{
 
-    font-size:1.5rem;
+    display:block;
 
-    color:var(--tss-primary);
+    margin-bottom:8px;
+
+    color:#ffffff;
+
+    font-size:2.25rem;
+
+    font-weight:800;
 
 }
 
 .tss-stat span{
 
-    color:var(--tss-text-light);
+    color:rgba(255,255,255,.75);
 
-    font-size:.9rem;
+    font-size:.95rem;
+
+    font-weight:500;
 
 }
 
@@ -330,31 +342,27 @@ Homepage Hero Section
 
     position:relative;
 
-    z-index:2;
+    padding:48px;
 
-    width:280px;
-
-    padding:2rem;
-
-    border-radius:24px;
+    border-radius:32px;
 
     background:#ffffff;
 
-    box-shadow:var(--tss-shadow-lg);
+    box-shadow:
+        0 30px 70px rgba(15,23,42,.18);
 
-    text-align:center;
-
-    transition:transform .35s ease,
-               box-shadow .35s ease;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
 
 }
 
 .tss-book-card:hover{
 
-    transform:translateY(-10px) scale(1.02);
+    transform:translateY(-10px);
 
     box-shadow:
-        0 28px 60px rgba(37,99,235,.20);
+        0 45px 90px rgba(15,23,42,.24);
 
 }
 
