@@ -1,0 +1,116 @@
+/*==================================================
+TopperSocialSciencePro
+Core Typography
+Version : 1.0.0
+==================================================*/
+
+/* Heading hierarchy */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:#1e293b;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    letter-spacing:-0.02em;
+
+    margin:0;
+
+}
+
+/* Hero */
+
+.tss-hero-title{
+
+    color:#ffffff;
+
+    font-size:clamp(3rem,5vw,4.8rem);
+
+    line-height:1.05;
+
+}
+
+/* Section */
+
+.tss-section-title{
+
+    font-size:clamp(2rem,4vw,2.8rem);
+
+}
+
+/* Card */
+
+.tss-post-title,
+.tss-trending-title{
+
+    font-size:1.45rem;
+
+    line-height:1.35;
+
+}
+
+/* Small Card */
+
+.tss-category-card h3,
+.tss-resource-card h3,
+.tss-testimonial-card h3{
+
+    font-size:1.2rem;
+
+}
+
+/* Paragraph */
+
+p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+/* Meta */
+
+.tss-post-meta,
+.tss-trending-meta{
+
+    font-size:.9rem;
+
+    color:#94a3b8;
+
+}
+
+/* Links */
+
+.tss-read-more{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    margin-top:18px;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:gap .3s ease;
+
+}
+
+.tss-read-more:hover{
+
+    gap:10px;
+
+}
