@@ -1,0 +1,237 @@
+/* =====================================================
+   TOPPER'S SOCIAL SCIENCE
+   Testimonials
+===================================================== */
+
+:root{
+
+    --tss-primary:#2563eb;
+    --tss-primary-light:#60a5fa;
+
+    --tss-text:#1e293b;
+    --tss-text-light:#64748b;
+
+    --tss-bg:#f8fbff;
+
+    --tss-white:#ffffff;
+
+    --tss-shadow-sm:0 8px 25px rgba(37,99,235,.08);
+    --tss-shadow-lg:0 20px 45px rgba(37,99,235,.15);
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:var(--tss-bg);
+    font-family:system-ui,sans-serif;
+
+}
+
+.tss-testimonials{
+
+    padding:100px 0;
+
+}
+
+.tss-container{
+
+    width:min(1200px,92%);
+    margin:auto;
+
+}
+
+/* =========================================
+   Section Header
+========================================= */
+
+.tss-section-header{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.tss-section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:.5rem;
+
+    padding:.75rem 1.35rem;
+
+    border-radius:999px;
+
+    background:#eff6ff;
+
+    color:var(--tss-primary);
+
+    font-weight:700;
+
+}
+
+.tss-section-title{
+
+    margin-top:1.4rem;
+
+    font-size:3.3rem;
+
+    font-weight:800;
+
+    color:var(--tss-text);
+
+    line-height:1.15;
+
+}
+
+.tss-section-description{
+
+    max-width:720px;
+
+    margin:1.6rem auto 0;
+
+    font-size:1.08rem;
+
+    color:var(--tss-text-light);
+
+    line-height:1.8;
+
+}
+
+/* =========================================
+   Testimonial Grid
+========================================= */
+
+.tss-testimonial-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:2rem;
+
+}
+
+/* =========================================
+   Testimonial Card
+========================================= */
+
+.tss-testimonial-card{
+
+    background:var(--tss-white);
+
+    border-radius:24px;
+
+    padding:2.2rem;
+
+    box-shadow:var(--tss-shadow-sm);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.tss-testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--tss-shadow-lg);
+
+}
+
+/* =========================================
+   Student Photo
+========================================= */
+
+.tss-avatar{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #fff;
+
+    box-shadow:0 8px 18px rgba(37,99,235,.18);
+
+}
+
+/* =========================================
+   Student Info
+========================================= */
+
+.tss-testimonial-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    margin-bottom:1.5rem;
+
+}
+
+.tss-testimonial-name{
+
+    font-size:1.25rem;
+
+    font-weight:800;
+
+    color:var(--tss-text);
+
+}
+
+.tss-testimonial-meta{
+
+    color:var(--tss-text-light);
+
+    margin-top:.35rem;
+
+}
+
+/* =========================================
+   Rating
+========================================= */
+
+.tss-stars{
+
+    color:#fbbf24;
+
+    font-size:1.15rem;
+
+    margin-bottom:1rem;
+
+}
+
+/* =========================================
+   Review
+========================================= */
+
+.tss-testimonial-card p{
+
+    color:var(--tss-text-light);
+
+    line-height:1.8;
+
+    font-size:1rem;
+
+}

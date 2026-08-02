@@ -1,0 +1,214 @@
+/* =====================================================
+   TOPPER'S SOCIAL SCIENCE
+   Footer
+===================================================== */
+
+:root{
+
+    --tss-primary:#2563eb;
+    --tss-primary-light:#60a5fa;
+
+    --tss-text:#1e293b;
+    --tss-text-light:#94a3b8;
+
+    --tss-bg:#0f172a;
+
+    --tss-white:#ffffff;
+
+    --tss-shadow-sm:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:system-ui,sans-serif;
+
+    background:#f8fbff;
+
+}
+
+.tss-container{
+
+    width:min(1200px,92%);
+
+    margin:auto;
+
+}
+
+/* =========================================
+   Footer
+========================================= */
+
+.tss-footer{
+
+    background:var(--tss-bg);
+
+    color:white;
+
+    padding:90px 0 30px;
+
+}
+
+/* =========================================
+   Footer Grid
+========================================= */
+
+.tss-footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:3rem;
+
+    margin-bottom:60px;
+
+}
+
+/* =========================================
+   Logo
+========================================= */
+
+.tss-footer-logo{
+
+    font-size:1.8rem;
+
+    color:white;
+
+    margin-bottom:1.2rem;
+
+}
+
+.tss-footer-description{
+
+    color:var(--tss-text-light);
+
+    line-height:1.9;
+
+    max-width:420px;
+
+}
+
+/* =========================================
+   Footer Headings
+========================================= */
+
+.tss-footer-column h4{
+
+    font-size:1.25rem;
+
+    margin-bottom:1.4rem;
+
+    color:white;
+
+}
+
+/* =========================================
+   Footer Lists
+========================================= */
+
+.tss-footer-column ul{
+
+    list-style:none;
+
+}
+
+.tss-footer-column li{
+
+    margin-bottom:.9rem;
+
+}
+
+.tss-footer-column a{
+
+    text-decoration:none;
+
+    color:var(--tss-text-light);
+
+    transition:all .3s ease;
+
+}
+
+.tss-footer-column a:hover{
+
+    color:var(--tss-primary-light);
+
+    padding-left:8px;
+
+}
+
+/* =========================================
+   Footer Bottom
+========================================= */
+
+.tss-footer-bottom{
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    margin-top:60px;
+    
+    padding-top:35px;
+
+    text-align:center;
+
+    color:var(--tss-text-light);
+
+}
+
+/* =========================================
+   Back To Top Button
+========================================= */
+
+.tss-back-to-top{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:52px;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--tss-primary);
+
+    color:#fff;
+
+    font-size:1.4rem;
+
+    cursor:pointer;
+
+    opacity:0;
+    
+    visibility:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+    transition:all .3s ease;
+
+    z-index:999;
+
+}
+
+.tss-back-to-top:hover{
+
+    transform:translateY(-4px);
+
+    background:var(--tss-primary-dark);
+
+}

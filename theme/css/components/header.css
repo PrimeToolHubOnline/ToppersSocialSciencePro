@@ -1,0 +1,356 @@
+/*=========================================================
+  TopperSocialSciencePro
+  Header Component
+  Sprint 1.2
+=========================================================*/
+
+:root{
+
+  --header-height:72px;
+
+  --header-bg:#ffffff;
+  --header-color:#1f2937;
+  --header-border:#e5e7eb;
+
+  --header-shadow:
+      0 2px 8px rgba(0,0,0,.04);
+
+  --logo-size:42px;
+
+  --nav-gap:24px;
+
+  --nav-font-size:.95rem;
+
+  --header-z:999;
+
+}
+
+/*---------------------------------------
+Header
+---------------------------------------*/
+
+.tssp-header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:var(--header-z);
+
+    height:var(--header-height);
+
+    background:var(--header-bg);
+
+    color:var(--header-color);
+
+    border-bottom:1px solid var(--header-border);
+
+    box-shadow:var(--header-shadow);
+
+    transition:
+        background .25s ease,
+        box-shadow .25s ease;
+
+}
+
+/*---------------------------------------
+Container
+---------------------------------------*/
+
+.tssp-header__container{
+
+    max-width:1280px;
+
+    margin:auto;
+
+    height:100%;
+
+    padding:0 24px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+/*---------------------------------------
+Logo
+---------------------------------------*/
+
+.tssp-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.tssp-logo img{
+
+    width:var(--logo-size);
+
+    height:var(--logo-size);
+
+    object-fit:contain;
+
+}
+
+.tssp-logo__text{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.tssp-logo__title{
+
+    font-weight:700;
+
+    font-size:1.1rem;
+
+    line-height:1.2;
+
+}
+
+.tssp-logo__tagline{
+
+    font-size:.78rem;
+
+    color:#6b7280;
+
+}
+
+/*---------------------------------------
+Navigation
+---------------------------------------*/
+
+.tssp-nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:var(--nav-gap);
+
+}
+
+.tssp-nav a{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:inherit;
+
+    font-size:var(--nav-font-size);
+
+    font-weight:600;
+
+    transition:color .25s ease;
+
+}
+
+.tssp-nav a:hover{
+
+    color:var(--accent-color,#2563eb);
+
+}
+
+.tssp-nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--accent-color,#2563eb);
+
+    transition:width .25s ease;
+
+}
+
+.tssp-nav a:hover::after{
+
+    width:100%;
+
+}
+
+/*---------------------------------------
+Header Actions
+---------------------------------------*/
+
+.tssp-header__actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+/*---------------------------------------
+Search Button
+---------------------------------------*/
+
+.tssp-search-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    transition:background .25s ease;
+
+}
+
+.tssp-search-btn:hover{
+
+    background:#f3f4f6;
+
+}
+
+/*---------------------------------------
+Dark Mode Button
+---------------------------------------*/
+
+.tssp-theme-toggle{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    transition:background .25s ease;
+
+}
+
+.tssp-theme-toggle:hover{
+
+    background:#f3f4f6;
+
+}
+
+/*---------------------------------------
+Mobile Toggle
+---------------------------------------*/
+
+.tssp-menu-toggle{
+
+    display:none;
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+}
+
+/*---------------------------------------
+Tablet
+---------------------------------------*/
+
+@media (max-width:992px){
+
+    .tssp-nav{
+
+        gap:18px;
+
+    }
+
+}
+
+/*---------------------------------------
+Mobile
+---------------------------------------*/
+
+@media (max-width:768px){
+
+    .tssp-nav{
+
+        display:none;
+
+    }
+
+    .tssp-menu-toggle{
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+    }
+
+    .tssp-header__container{
+
+        padding:0 16px;
+
+    }
+
+}
+
+/*---------------------------------------
+Reduced Motion
+---------------------------------------*/
+
+@media (prefers-reduced-motion:reduce){
+
+*{
+
+transition:none!important;
+
+animation:none!important;
+
+scroll-behavior:auto!important;
+
+}
+
+}

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html
+    b:css='false'
+    b:defaultwidgetversion='2'
+    b:layoutsVersion='3'
+    b:responsive='true'
+    b:version='2'
+    expr:dir='data:blog.languageDirection'
+    expr:lang='data:blog.locale'
+    xmlns='http://www.w3.org/1999/xhtml'
+    xmlns:b='http://www.google.com/2005/gml/b'
+    xmlns:data='http://www.google.com/2005/gml/data'
+    xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+<head>
+
+<meta charset='UTF-8'/>
+
+<meta content='width=device-width, initial-scale=1'
+      name='viewport'/>
+
+<title>
+    <data:view.title/>
+</title>
+
+<b:include data='blog' name='all-head-content'/>
+
+<b:skin><![CDATA[
+
+/*
+==========================================
+TopperSocialSciencePro
+Version : 1.0
+Author  : Nandan Verma
+==========================================
+*/
+
+/* Theme CSS will be pasted here later */
+
+]]></b:skin>
+
+</head>
+
+<body>
+
+    <!-- Skip Link -->
+
+    <a class='tss-skip-link' href='#main-content'>
+        Skip to content
+    </a>
+
+    <!-- Header -->
+
+    <header id='tss-header'>
+
+    </header>
+
+    <!-- Main -->
+
+    <main id='main-content'>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer id='tss-footer'>
+
+    </footer>
+
+    <!-- Theme JavaScript -->
+
+    <script>
+
+    /* Theme JS will be added later */
+
+    </script>
+
+</body>
+
+</html>

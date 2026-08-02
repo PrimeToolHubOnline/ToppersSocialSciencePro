@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Trending Posts Preview</title>
+
+    <link rel="stylesheet"
+          href="../src/css/variables.css">
+
+    <link rel="stylesheet"
+          href="../src/homepage/trending-posts/trending-posts.css">
+
+</head>
+
+<body>
+
+    <div id="trending-posts-demo"></div>
+
+    <script>
+
+        fetch("../src/homepage/trending-posts/trending-posts.html")
+            .then(response => response.text())
+            .then(html => {
+
+                document.getElementById("trending-posts-demo").innerHTML = html;
+
+            });
+
+    </script>
+
+    <script src="../src/homepage/trending-posts/trending-posts.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,284 @@
+/*
+==================================================
+1. Popular Topics
+==================================================
+*/
+
+.tss-popular-topics{
+
+    padding:6rem 0;
+
+    background:#fff;
+
+}
+
+/*
+==================================================
+Section Header
+==================================================
+*/
+
+.tss-section-header{
+
+    max-width:720px;
+
+    margin:0 auto;
+
+    text-align:center;
+
+}
+
+.tss-section-description{
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    color:var(--tss-text-light);
+
+}
+
+/*
+==================================================
+2. Topics Grid
+==================================================
+*/
+
+.tss-topics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:2rem;
+
+    margin-top:5rem;
+
+}
+
+/*
+==================================================
+3. Topic Card
+==================================================
+*/
+
+.tss-topic-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1.5rem;
+
+    padding:2.25rem;
+
+    background:#fff;
+
+    text-decoration:none;
+
+    color:inherit;
+
+    -webkit-tap-highlight-color: transparent;
+
+    border-radius:24px;
+
+    border:1px solid rgba(37,99,235,.08);
+
+    box-shadow:var(--tss-shadow-lg);
+
+    transition:
+    transform .35s cubic-bezier(.22,.61,.36,1),
+    box-shadow .35s ease,
+    border-color .35s ease;
+
+    cursor:pointer;
+
+    will-change:transform;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.tss-topic-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        135deg,
+        rgba(37,99,235,.04),
+        transparent 55%
+    );
+
+    opacity:0;
+
+    transition:opacity .35s ease;
+
+    pointer-events:none;
+
+}
+
+.tss-topic-card:hover::before{
+
+    opacity:1;
+
+}
+
+.tss-topic-card:hover{
+
+    transform:
+    translateY(-8px)
+    scale(1.015);
+
+    box-shadow:0 24px 48px rgba(37,99,235,.18);
+
+}
+
+.tss-topic-card:focus-visible{
+
+    outline:3px solid rgba(37,99,235,.25);
+
+    outline-offset:4px;
+
+}
+
+/*
+==================================================
+4. Topic Icon
+==================================================
+*/
+
+.tss-topic-icon{
+
+    width:80px;
+
+    height:80px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #60a5fa
+    );
+
+    box-shadow:0 12px 28px rgba(37,99,235,.18);
+    
+    font-size:2rem;
+
+    flex-shrink:0;
+
+    transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+
+}
+
+.tss-topic-card:hover .tss-topic-icon{
+
+    transform:scale(1.08);
+
+}
+
+/*
+==================================================
+5. Content
+==================================================
+*/
+
+.tss-topic-content{
+
+    flex:1;
+
+}
+
+.tss-topic-badge{
+
+    display:inline-block;
+
+    padding:.35rem .8rem;
+
+    border-radius:999px;
+
+    background:#eff6ff;
+
+    color:var(--tss-primary);
+
+    font-size:.8rem;
+
+    font-weight:600;
+
+    margin-bottom:.8rem;
+
+}
+
+.tss-topic-content h3{
+
+    margin:0;
+
+    font-size:1.5rem;
+
+    color:var(--tss-text);
+
+}
+
+.tss-topic-content p{
+
+    margin:.8rem 0;
+
+    color:var(--tss-text-light);
+
+    line-height:1.7;
+
+}
+
+.tss-topic-count{
+
+    color:var(--tss-primary);
+
+    font-weight:600;
+
+    transition:all .3s ease;
+
+}
+
+.tss-topic-card:hover .tss-topic-count{
+
+    letter-spacing:.3px;
+
+}
+
+/*
+==================================================
+6. Responsive
+==================================================
+*/
+
+@media (max-width:768px){
+
+    .tss-topics-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-topic-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
