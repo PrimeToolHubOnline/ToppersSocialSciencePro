@@ -1,0 +1,299 @@
+/*==================================================
+TopperSocialSciencePro
+Typography System
+File: typography.css
+Version: 1.0.0
+==================================================*/
+
+/*=========================================
+  Body Text
+=========================================*/
+
+body{
+
+    font-family:var(--tss-font-family-base);
+
+    font-size:var(--tss-text-base);
+
+    font-weight:var(--tss-font-regular);
+
+    line-height:var(--tss-leading-relaxed);
+
+    color:var(--tss-color-body);
+
+}
+
+/*=========================================
+  Editorial Headings
+=========================================*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    margin:0;
+
+    color:var(--tss-color-heading);
+
+    font-family:var(--tss-font-family-heading);
+
+    font-weight:var(--tss-font-bold);
+
+    line-height:var(--tss-leading-tight);
+
+    letter-spacing:var(--tss-letter-tight);
+
+}
+
+h1{
+
+    font-size:clamp(2.5rem,5vw,4rem);
+
+}
+
+h2{
+
+    font-size:clamp(2rem,4vw,3rem);
+
+}
+
+h3{
+
+    font-size:clamp(1.5rem,3vw,2rem);
+
+}
+
+h4{
+
+    font-size:clamp(1.25rem,2vw,1.5rem);
+
+}
+
+h5{
+
+    font-size:var(--tss-text-lg);
+
+}
+
+h6{
+
+    font-size:var(--tss-text-base);
+
+}
+
+/*=========================================
+  Paragraph
+=========================================*/
+
+p{
+
+    margin:0;
+
+    color:var(--tss-color-body);
+
+    line-height:var(--tss-leading-relaxed);
+
+}
+
+/*=========================================
+  Lead Text
+=========================================*/
+
+.tss-text-lead{
+
+    font-size:clamp(1.125rem,2vw,1.375rem);
+
+    color:var(--tss-color-muted);
+
+    line-height:1.8;
+
+}
+
+/*=========================================
+  Small Text
+=========================================*/
+
+small,
+
+.tss-text-small{
+
+    font-size:var(--tss-text-sm);
+
+    color:var(--tss-color-muted);
+
+}
+
+/*=========================================
+  Caption
+=========================================*/
+
+.tss-text-caption{
+
+    font-size:var(--tss-text-xs);
+
+    color:var(--tss-color-muted);
+
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+    font-weight:var(--tss-font-semibold);
+
+}
+
+/*=========================================
+  Strong
+=========================================*/
+
+strong{
+
+    color:var(--tss-color-heading);
+
+    font-weight:var(--tss-font-bold);
+
+}
+
+/*=========================================
+  Emphasis
+=========================================*/
+
+em{
+
+    font-style:italic;
+
+}
+
+/*=========================================
+  Blockquote
+=========================================*/
+
+blockquote{
+
+    margin:var(--tss-space-8) 0;
+
+    padding-left:var(--tss-space-6);
+
+    border-left:4px solid var(--tss-color-primary);
+
+    color:var(--tss-color-gray-700);
+
+    font-size:clamp(1.125rem,2vw,1.375rem);
+
+    line-height:1.8;
+
+}
+
+/*=========================================
+  Code
+=========================================*/
+
+code{
+
+    padding:.15rem .4rem;
+
+    border-radius:var(--tss-radius-sm);
+
+    background:var(--tss-color-gray-100);
+
+    font-family:var(--tss-font-family-mono);
+
+    font-size:.92em;
+
+}
+
+pre{
+
+    overflow:auto;
+
+    padding:var(--tss-space-6);
+
+    border-radius:var(--tss-radius-lg);
+
+    background:var(--tss-color-gray-900);
+
+    color:var(--tss-color-white);
+
+}
+
+pre code{
+
+    padding:0;
+
+    background:transparent;
+
+    color:inherit;
+
+}
+
+/*=========================================
+  Links
+=========================================*/
+
+a{
+
+    transition:
+
+        color var(--tss-duration-normal)
+
+        var(--tss-ease-standard);
+
+}
+
+a:hover{
+
+    color:var(--tss-link-hover);
+
+}
+
+/*=========================================
+  Text Utilities
+=========================================*/
+
+.tss-text-center{
+
+    text-align:center;
+
+}
+
+.tss-text-left{
+
+    text-align:left;
+
+}
+
+.tss-text-right{
+
+    text-align:right;
+
+}
+
+.tss-text-uppercase{
+
+    text-transform:uppercase;
+
+}
+
+.tss-text-nowrap{
+
+    white-space:nowrap;
+
+}
+
+.tss-text-balance{
+
+    text-wrap:balance;
+
+}
+
+/*=========================================
+  Reading Width
+=========================================*/
+
+.tss-reading-width{
+
+    max-width:70ch;
+
+}
