@@ -1,0 +1,254 @@
+/*==================================================
+TopperSocialSciencePro
+Base Styles
+File: base.css
+Version: 1.0.0
+==================================================*/
+
+/*=========================================
+  Root
+=========================================*/
+
+html{
+
+    color-scheme:light;
+
+}
+
+/*=========================================
+  Body
+=========================================*/
+
+body{
+
+    background:var(--tss-color-background);
+
+    color:var(--tss-color-body);
+
+    font-family:var(--tss-font-family-base);
+
+    font-size:var(--tss-text-base);
+
+    font-weight:var(--tss-font-regular);
+
+    line-height:var(--tss-leading-relaxed);
+
+    overflow-x:hidden;
+
+}
+
+/*=========================================
+  Headings
+=========================================*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:var(--tss-color-heading);
+
+    font-family:var(--tss-font-family-heading);
+
+    font-weight:var(--tss-font-bold);
+
+    line-height:var(--tss-leading-tight);
+
+    letter-spacing:var(--tss-letter-tight);
+
+    text-wrap:balance;
+
+}
+
+h1{
+
+    font-size:clamp(2.5rem,5vw,4rem);
+
+}
+
+h2{
+
+    font-size:clamp(2rem,4vw,3rem);
+
+}
+
+h3{
+
+    font-size:clamp(1.5rem,3vw,2rem);
+
+}
+
+h4{
+
+    font-size:clamp(1.25rem,2vw,1.5rem);
+
+}
+
+h5{
+
+    font-size:1.125rem;
+
+}
+
+h6{
+
+    font-size:1rem;
+
+}
+
+/*=========================================
+  Paragraph
+=========================================*/
+
+p{
+
+    color:var(--tss-color-body);
+
+    max-width:70ch;
+
+}
+
+/*=========================================
+  Links
+=========================================*/
+
+a{
+
+    color:var(--tss-link-color);
+
+    transition:
+
+        color var(--tss-duration-normal)
+
+        var(--tss-ease-standard);
+
+}
+
+a:hover{
+
+    color:var(--tss-link-hover);
+
+}
+
+/*=========================================
+  Lists
+=========================================*/
+
+ul,
+ol{
+
+    padding-left:1.5rem;
+
+}
+
+/*=========================================
+  Images
+=========================================*/
+
+img{
+
+    user-select:none;
+
+}
+
+/*=========================================
+  SVG
+=========================================*/
+
+svg{
+
+    flex-shrink:0;
+
+}
+
+/*=========================================
+  Form Controls
+=========================================*/
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+}
+
+button{
+
+    font-family:inherit;
+
+}
+
+/*=========================================
+  Tables
+=========================================*/
+
+th{
+
+    text-align:left;
+
+}
+
+/*=========================================
+  Focus
+=========================================*/
+
+:focus-visible{
+
+    outline:3px solid var(--tss-color-primary);
+
+    outline-offset:3px;
+
+}
+
+/*=========================================
+  Selection
+=========================================*/
+
+::selection{
+
+    background:var(--tss-color-primary);
+
+    color:var(--tss-color-white);
+
+}
+
+/*=========================================
+  Horizontal Rule
+=========================================*/
+
+hr{
+
+    margin:var(--tss-space-12) 0;
+
+    border-top:
+
+        var(--tss-border-thin)
+
+        solid
+
+        var(--tss-color-border);
+
+}
+
+/*=========================================
+  Embedded Content
+=========================================*/
+
+iframe{
+
+    border:0;
+
+}
+
+/*=========================================
+  Utility
+=========================================*/
+
+html{
+
+    scroll-padding-top:var(--tss-header-height);
+
+}
