@@ -1,12 +1,177 @@
 /*==================================================
 TopperSocialSciencePro
-Core Component : Container
+Core Component
+Container System
+File: container.css
+Version: 1.0.0
 ==================================================*/
+
+/*=========================================
+  Default Container
+=========================================*/
 
 .tss-container{
 
-    width:min(1200px, calc(100% - 2rem));
+    width:100%;
+
+    max-width:var(--tss-container-xl);
 
     margin-inline:auto;
+
+    padding-inline:clamp(
+        var(--tss-space-4),
+        3vw,
+        var(--tss-space-8)
+    );
+
+}
+
+/*=========================================
+  Container Sizes
+=========================================*/
+
+.tss-container-xs{
+
+    max-width:480px;
+
+}
+
+.tss-container-sm{
+
+    max-width:var(--tss-container-sm);
+
+}
+
+.tss-container-md{
+
+    max-width:var(--tss-container-md);
+
+}
+
+.tss-container-lg{
+
+    max-width:var(--tss-container-lg);
+
+}
+
+.tss-container-xl{
+
+    max-width:var(--tss-container-xl);
+
+}
+
+.tss-container-2xl{
+
+    max-width:var(--tss-container-2xl);
+
+}
+
+/*=========================================
+  Fluid Container
+=========================================*/
+
+.tss-container-fluid{
+
+    width:100%;
+
+    max-width:none;
+
+    margin-inline:auto;
+
+    padding-inline:clamp(
+        var(--tss-space-4),
+        3vw,
+        var(--tss-space-8)
+    );
+
+}
+
+/*=========================================
+  Narrow Reading Container
+=========================================*/
+
+.tss-container-reading{
+
+    width:100%;
+
+    max-width:72ch;
+
+    margin-inline:auto;
+
+    padding-inline:var(--tss-space-4);
+
+}
+
+/*=========================================
+  Full Width
+=========================================*/
+
+.tss-container-full{
+
+    width:100%;
+
+    max-width:none;
+
+    padding-inline:0;
+
+}
+
+/*=========================================
+  Responsive Gutters
+=========================================*/
+
+@media (max-width:1024px){
+
+    .tss-container,
+
+    .tss-container-fluid{
+
+        padding-inline:var(--tss-space-6);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .tss-container,
+
+    .tss-container-fluid{
+
+        padding-inline:var(--tss-space-5);
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .tss-container,
+
+    .tss-container-fluid{
+
+        padding-inline:var(--tss-space-4);
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-container,
+
+    .tss-container-fluid,
+
+    .tss-container-reading{
+
+        max-width:none;
+
+        padding:0;
+
+    }
 
 }
