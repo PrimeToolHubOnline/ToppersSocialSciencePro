@@ -1,0 +1,246 @@
+/*==================================================
+TopperSocialSciencePro
+Core Component
+Card System
+File: card.css
+Version:1.0.0
+==================================================*/
+
+/*=========================================
+  Base Card
+=========================================*/
+
+.tss-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:var(--tss-color-surface);
+
+    border:1px solid var(--tss-color-border);
+
+    border-radius:var(--tss-radius-xl);
+
+    overflow:hidden;
+
+    box-shadow:var(--tss-shadow-sm);
+
+    transition:
+        transform var(--tss-duration-normal) var(--tss-ease-standard),
+        box-shadow var(--tss-duration-normal) var(--tss-ease-standard),
+        border-color var(--tss-duration-normal) var(--tss-ease-standard);
+
+}
+
+.tss-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:var(--tss-color-primary);
+
+    box-shadow:var(--tss-shadow-lg);
+
+}
+
+/*=========================================
+  Card Link
+=========================================*/
+
+.tss-card-link{
+
+    display:flex;
+
+    flex-direction:column;
+
+    height:100%;
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+/*=========================================
+  Media
+=========================================*/
+
+.tss-card-media{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:var(--tss-color-gray-100);
+
+}
+
+.tss-card-image{
+
+    display:block;
+
+    width:100%;
+
+    aspect-ratio:16/9;
+
+    object-fit:cover;
+
+    transition:
+        transform var(--tss-duration-slow)
+        var(--tss-ease-standard);
+
+}
+
+.tss-card:hover
+.tss-card-image{
+
+    transform:scale(1.05);
+
+}
+
+/*=========================================
+  Content
+=========================================*/
+
+.tss-card-body{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:var(--tss-space-4);
+
+    flex:1;
+
+    padding:var(--tss-space-8);
+
+}
+
+/*=========================================
+  Footer
+=========================================*/
+
+.tss-card-footer{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:var(--tss-space-4);
+
+    margin-top:auto;
+
+    padding-top:var(--tss-space-6);
+
+    border-top:1px solid var(--tss-color-border-light);
+
+}
+
+/*=========================================
+  Horizontal Card
+=========================================*/
+
+.tss-card-horizontal{
+
+    display:grid;
+
+    grid-template-columns:120px 1fr;
+
+}
+
+.tss-card-horizontal
+.tss-card-image{
+
+    width:120px;
+
+    height:100%;
+
+    aspect-ratio:auto;
+
+}
+
+/*=========================================
+  Compact Card
+=========================================*/
+
+.tss-card-compact
+.tss-card-body{
+
+    padding:var(--tss-space-5);
+
+}
+
+/*=========================================
+  Elevated Card
+=========================================*/
+
+.tss-card-elevated{
+
+    box-shadow:var(--tss-shadow-md);
+
+}
+
+/*=========================================
+  Flat Card
+=========================================*/
+
+.tss-card-flat{
+
+    box-shadow:none;
+
+}
+
+/*=========================================
+  Bordered Card
+=========================================*/
+
+.tss-card-bordered{
+
+    border-width:2px;
+
+}
+
+/*=========================================
+  Focus
+=========================================*/
+
+.tss-card:focus-within{
+
+    outline:3px solid var(--tss-color-primary);
+
+    outline-offset:3px;
+
+}
+
+/*=========================================
+  Responsive
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-card-horizontal{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-card-horizontal
+    .tss-card-image{
+
+        width:100%;
+
+        aspect-ratio:16/9;
+
+    }
+
+    .tss-card-body{
+
+        padding:var(--tss-space-6);
+
+    }
+
+}
