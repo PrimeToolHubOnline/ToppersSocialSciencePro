@@ -1,0 +1,181 @@
+/*==================================================
+TopperSocialSciencePro
+Animation System
+File: animations.css
+Version: 1.0.0
+==================================================*/
+
+/*=========================================
+  Global Transition Helpers
+=========================================*/
+
+.tss-transition{
+
+    transition:
+        all
+        var(--tss-duration-normal)
+        var(--tss-ease-standard);
+
+}
+
+.tss-transition-fast{
+
+    transition:
+        all
+        var(--tss-duration-fast)
+        var(--tss-ease-standard);
+
+}
+
+.tss-transition-slow{
+
+    transition:
+        all
+        var(--tss-duration-slow)
+        var(--tss-ease-standard);
+
+}
+
+/*=========================================
+  Hover Lift
+=========================================*/
+
+.tss-hover-lift{
+
+    transition:
+        transform var(--tss-duration-normal) var(--tss-ease-standard),
+        box-shadow var(--tss-duration-normal) var(--tss-ease-standard);
+
+}
+
+.tss-hover-lift:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--tss-shadow-lg);
+
+}
+
+/*=========================================
+  Hover Scale
+=========================================*/
+
+.tss-hover-scale{
+
+    transition:
+        transform var(--tss-duration-normal)
+        var(--tss-ease-standard);
+
+}
+
+.tss-hover-scale:hover{
+
+    transform:scale(1.03);
+
+}
+
+/*=========================================
+  Image Zoom
+=========================================*/
+
+.tss-image-zoom{
+
+    overflow:hidden;
+
+}
+
+.tss-image-zoom img{
+
+    transition:
+        transform var(--tss-duration-slow)
+        var(--tss-ease-standard);
+
+}
+
+.tss-image-zoom:hover img{
+
+    transform:scale(1.06);
+
+}
+
+/*=========================================
+  Fade In
+=========================================*/
+
+@keyframes tss-fade-in{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+.tss-fade-in{
+
+    animation:
+        tss-fade-in
+        .45s
+        ease-out;
+
+}
+
+/*=========================================
+  Slide Up
+=========================================*/
+
+@keyframes tss-slide-up{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(18px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.tss-slide-up{
+
+    animation:
+        tss-slide-up
+        .55s
+        ease-out;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    *,
+
+    *::before,
+
+    *::after{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+}
