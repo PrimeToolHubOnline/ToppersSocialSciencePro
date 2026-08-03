@@ -1,22 +1,51 @@
 /*==================================================
 TopperSocialSciencePro
-Core Component : Section Heading
-Version : 1.0.0
+Core Component
+Section Heading
+File: section-heading.css
+Version: 1.0.0
 ==================================================*/
 
-/* Section Heading */
+/*=========================================
+  Section Heading
+=========================================*/
 
 .tss-section-heading{
 
-    max-width:720px;
+    display:flex;
 
-    margin:0 auto 64px;
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:var(--tss-space-4);
+
+    margin-bottom:var(--tss-space-12);
+
+}
+
+/*=========================================
+  Center Alignment
+=========================================*/
+
+.tss-section-heading-center{
+
+    align-items:center;
 
     text-align:center;
 
 }
 
-/* Badge */
+.tss-section-heading-center
+.tss-section-description{
+
+    margin-inline:auto;
+
+}
+
+/*=========================================
+  Section Badge
+=========================================*/
 
 .tss-section-badge{
 
@@ -24,50 +53,132 @@ Version : 1.0.0
 
     align-items:center;
 
-    gap:8px;
+    gap:var(--tss-space-2);
 
-    padding:8px 18px;
+    padding:
+        var(--tss-space-2)
+        var(--tss-space-4);
 
-    margin-bottom:18px;
+    border-radius:var(--tss-radius-pill);
 
-    border-radius:999px;
+    background:var(--tss-color-gray-100);
 
-    background:#eff6ff;
+    color:var(--tss-color-primary);
 
-    color:#2563eb;
+    font-size:var(--tss-text-xs);
 
-    font-size:.85rem;
+    font-weight:var(--tss-font-bold);
 
-    font-weight:600;
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+    white-space:nowrap;
 
 }
 
-/* Title */
+/*=========================================
+  Section Title
+=========================================*/
 
 .tss-section-title{
 
-    margin:0 0 18px;
+    margin:0;
 
-    color:#1e293b;
+    max-width:18ch;
 
-    font-size:clamp(2rem,4vw,2.8rem);
+    color:var(--tss-color-heading);
 
-    font-weight:800;
+    font-size:clamp(2rem,4vw,3rem);
 
-    line-height:1.2;
+    font-weight:var(--tss-font-bold);
+
+    line-height:1.15;
+
+    text-wrap:balance;
 
 }
 
-/* Description */
+/*=========================================
+  Section Description
+=========================================*/
 
 .tss-section-description{
 
-    margin:0;
+    max-width:65ch;
 
-    color:#64748b;
+    color:var(--tss-color-muted);
 
-    font-size:1.05rem;
+    font-size:clamp(
+        1rem,
+        1.2vw,
+        1.125rem
+    );
 
     line-height:1.8;
+
+}
+
+/*=========================================
+  Decorative Divider
+=========================================*/
+
+.tss-section-divider{
+
+    width:72px;
+
+    height:4px;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        90deg,
+        var(--tss-color-primary),
+        var(--tss-color-accent)
+    );
+
+}
+
+/*=========================================
+  Spacing Variants
+=========================================*/
+
+.tss-section-heading-compact{
+
+    margin-bottom:var(--tss-space-8);
+
+}
+
+.tss-section-heading-spacious{
+
+    margin-bottom:var(--tss-space-16);
+
+}
+
+/*=========================================
+  Responsive
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-section-heading{
+
+        gap:var(--tss-space-3);
+
+        margin-bottom:var(--tss-space-8);
+
+    }
+
+    .tss-section-title{
+
+        max-width:none;
+
+    }
+
+    .tss-section-description{
+
+        max-width:none;
+
+    }
 
 }
