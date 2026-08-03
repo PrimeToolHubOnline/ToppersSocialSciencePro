@@ -129,3 +129,11 @@ theme/
 The project follows a component-based architecture.
 
 Every homepage section is developed separately inside /src and then integrated into the Blogger theme.
+
+Next Session
+
+□ Polish Latest Posts
+□ Polish Featured Posts
+□ Polish Hero
+□ Lock Homepage (RC1)
+□ Begin Blogger XML Integration

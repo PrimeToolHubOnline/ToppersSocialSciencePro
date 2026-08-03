@@ -1,21 +1,12 @@
-/* =========================================
-   Latest Posts
-========================================= */
+/*==================================================
+TopperSocialSciencePro
+Homepage : Latest Posts
+Version : 1.0.0
+==================================================*/
 
-:root{
-
-    --tss-primary:#2563eb;
-    --tss-primary-light:#60a5fa;
-
-    --tss-text:#0f172a;
-    --tss-text-light:#64748b;
-
-    --tss-bg:#f8fbff;
-
-    --tss-shadow-lg:
-        0 20px 50px rgba(37,99,235,.08);
-
-}
+/*=========================================
+  Section
+=========================================*/
 
 .tss-latest-posts{
 
@@ -24,100 +15,46 @@
     background:linear-gradient(
         to bottom,
         #ffffff,
-        var(--tss-bg)
+        #f8fbff
     );
 
 }
 
-.tss-container{
-
-    width:min(1200px,92%);
-
-    margin:auto;
-
-}
-
-.tss-section-header{
-
-    text-align:center;
-
-    margin-bottom:4rem;
-
-}
-
-.tss-section-badge{
-
-    display:inline-flex;
-
-    align-items:center;
-
-    gap:.45rem;
-
-    padding:.65rem 1rem;
-
-    border-radius:999px;
-
-    background:#eff6ff;
-
-    color:var(--tss-primary);
-
-    font-weight:600;
-
-    margin-bottom:1rem;
-
-}
-
-.tss-section-title{
-
-    font-size:clamp(2.2rem,5vw,3.5rem);
-
-    margin:0;
-
-    color:var(--tss-text);
-
-}
-
-.tss-section-description{
-
-    max-width:720px;
-
-    margin:1.5rem auto 0;
-
-    color:var(--tss-text-light);
-
-    font-size:1.1rem;
-
-    line-height:1.8;
-
-}
-
-/* =========================================
-   Latest Posts Grid
-========================================= */
+/*=========================================
+  Posts Grid
+=========================================*/
 
 .tss-posts-grid{
 
     display:grid;
 
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(3,minmax(0,1fr));
 
-    gap:2rem;
+    gap:32px;
 
 }
 
-/* =========================================
-   Post Card
-========================================= */
+/*=========================================
+  Post Card
+=========================================*/
 
 .tss-post-card{
+
+    height:100%;
+
+}
+
+.tss-post-link{
 
     display:flex;
 
     flex-direction:column;
 
     height:100%;
-    
-    background:#fff;
+
+    text-decoration:none;
+
+    background:#ffffff;
 
     border:1px solid rgba(37,99,235,.08);
 
@@ -125,30 +62,42 @@
 
     overflow:hidden;
 
-    box-shadow:var(--tss-shadow-lg);
+    box-shadow:
+        0 12px 30px rgba(15,23,42,.06);
 
     transition:
         transform .35s ease,
-        box-shadow .35s ease;
+        box-shadow .35s ease,
+        border-color .35s ease;
 
 }
 
-.tss-post-card:hover{
+.tss-post-link:hover{
 
     transform:translateY(-8px);
 
+    border-color:#2563eb;
+
     box-shadow:
-        0 28px 60px rgba(37,99,235,.18);
+        0 24px 60px rgba(37,99,235,.16);
 
 }
 
-/* =========================================
-   Post Image
-========================================= */
+.tss-post-link:focus-visible{
+
+    outline:3px solid #2563eb;
+
+    outline-offset:5px;
+
+}
+
+/*=========================================
+  Thumbnail
+=========================================*/
 
 .tss-post-image{
 
-    height:240px;
+    aspect-ratio:3/2;
 
     overflow:hidden;
 
@@ -156,7 +105,7 @@
 
 }
 
-.tss-post-image img{
+.tss-post-thumbnail{
 
     width:100%;
 
@@ -165,26 +114,24 @@
     object-fit:cover;
 
     transition:
-    transform .45s ease,
-    filter .45s ease;
+        transform .45s ease,
+        filter .45s ease;
 
 }
 
-.tss-post-card:hover .tss-post-image img{
+.tss-post-link:hover .tss-post-thumbnail{
 
     transform:scale(1.08);
 
-    filter:brightness(1.08);
+    filter:brightness(1.05);
 
 }
 
-/* =========================================
-   Post Content
-========================================= */
+/*=========================================
+  Content
+=========================================*/
 
 .tss-post-content{
-
-    padding:2rem;
 
     display:flex;
 
@@ -192,146 +139,181 @@
 
     flex:1;
 
-}
-
-.tss-post-content h3{
-
-    font-size:1.35rem;
-
-    line-height:1.4;
-
-    font-weight:700;
-
-    margin:1rem 0 .85rem;
-
-    transition:color .3s ease;
+    padding:28px;
 
 }
 
-/* =========================================
-   Post Category
-========================================= */
+.tss-post-body{
+
+    flex:1;
+
+}
+
+/*=========================================
+  Category
+=========================================*/
 
 .tss-post-category{
 
-    display:inline-block;
+    display:inline-flex;
 
-    padding:.45rem .9rem;
+    align-items:center;
+
+    padding:8px 14px;
+
+    margin-bottom:18px;
 
     border-radius:999px;
 
     background:#eff6ff;
 
-    color:var(--tss-primary);
+    color:#2563eb;
 
-    font-size:.85rem;
+    font-size:.82rem;
 
-    font-weight:600;
+    font-weight:700;
 
-    margin-bottom:1rem;
+    text-transform:uppercase;
+
+    letter-spacing:.4px;
 
 }
 
-/* =========================================
-   Post Title
-========================================= */
+/*=========================================
+  Title
+=========================================*/
 
 .tss-post-title{
 
-    margin:0;
+    margin-bottom:16px;
 
-    font-size:1.8rem;
+}
 
-    line-height:1.3;
-
-    color:var(--tss-text);
+.tss-post-title span{
 
     transition:color .3s ease;
 
 }
 
-.tss-post-card:hover .tss-post-title{
+.tss-post-link:hover .tss-post-title span{
 
-    color:var(--tss-primary);
+    color:#2563eb;
 
 }
 
-/* =========================================
-   Post Excerpt
-========================================= */
+/*=========================================
+  Excerpt
+=========================================*/
 
 .tss-post-excerpt{
 
-    margin:1rem 0 1.5rem;
-
-    color:var(--tss-text-light);
-
-    line-height:1.8;
-
-    font-size:1rem;
+    margin:0;
 
 }
 
-/* =========================================
-   Post Meta
-========================================= */
+/*=========================================
+  Meta
+=========================================*/
 
 .tss-post-meta{
 
     display:flex;
 
-    gap:1rem;
-
     flex-wrap:wrap;
 
-    align-items:center;
+    gap:18px;
 
-    color:var(--tss-text-light);
+    margin-top:24px;
 
-    font-size:.9rem;
-
-    margin-bottom:1.5rem;
+    margin-bottom:22px;
 
 }
 
-/* =========================================
-   Read More
-========================================= */
+.tss-post-meta span,
+.tss-post-date{
 
-.tss-read-more{
-
-    margin-top:auto;
-    
     display:inline-flex;
 
     align-items:center;
 
-    gap:.5rem;
-
-    text-decoration:none;
-
-    color:var(--tss-primary);
-
-    font-weight:700;
-
-    transition:all .3s ease;
+    gap:6px;
 
 }
 
-.tss-post-card:hover .tss-read-more{
+/*=========================================
+  Read More
+=========================================*/
 
-    letter-spacing:.5px;
+.tss-read-more{
 
-}
-
-.tss-post-card:hover .tss-post-content h3{
-
-    color:var(--tss-primary);
+    margin-top:auto;
 
 }
 
-.tss-read-more:hover{
+.tss-post-link:hover .tss-read-more{
 
-    gap:.8rem;
+    letter-spacing:.35px;
+
+}
+
+/*=========================================
+  Responsive
+=========================================*/
+
+@media (max-width:992px){
+
+    .tss-posts-grid{
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .tss-latest-posts{
+
+        padding:80px 0;
+
+    }
+
+    .tss-posts-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .tss-post-content{
+
+        padding:22px;
+
+    }
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-post-link,
+    .tss-post-thumbnail,
+    .tss-post-title span{
+
+        transition:none;
+
+    }
+
+    .tss-post-link:hover{
+
+        transform:none;
+
+    }
 
 }
