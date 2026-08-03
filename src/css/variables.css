@@ -1,46 +1,240 @@
-/* ==========================================
-   TopperSocialSciencePro
-   Design Tokens
-========================================== */
+/*==================================================
+TopperSocialSciencePro
+Design System
+File: variables.css
+Version: 1.0.0
+==================================================*/
 
 :root{
 
-    /* Colors */
+    /*=========================================
+      Brand Colors
+    =========================================*/
 
-    --tss-primary:#2563eb;
-    --tss-primary-hover:#1d4ed8;
+    --tss-color-primary:#2563eb;
+    --tss-color-primary-hover:#1d4ed8;
+    --tss-color-primary-active:#1e40af;
 
-    --tss-text:#111827;
-    --tss-text-light:#6b7280;
+    --tss-color-secondary:#0f172a;
 
-    --tss-bg:#ffffff;
-    --tss-bg-soft:#f8fafc;
+    --tss-color-accent:#f59e0b;
 
-    --tss-border:#e5e7eb;
+    /*=========================================
+      Neutral Palette
+    =========================================*/
 
-    /* Border Radius */
+    --tss-color-white:#ffffff;
 
-    --tss-radius-sm:8px;
-    --tss-radius-md:12px;
-    --tss-radius-lg:18px;
+    --tss-color-gray-50:#f8fafc;
+    --tss-color-gray-100:#f1f5f9;
+    --tss-color-gray-200:#e2e8f0;
+    --tss-color-gray-300:#cbd5e1;
+    --tss-color-gray-400:#94a3b8;
+    --tss-color-gray-500:#64748b;
+    --tss-color-gray-600:#475569;
+    --tss-color-gray-700:#334155;
+    --tss-color-gray-800:#1e293b;
+    --tss-color-gray-900:#0f172a;
 
-    /* Shadows */
+    --tss-color-black:#020617;
 
-    --tss-shadow-sm:0 2px 8px rgba(0,0,0,.06);
-    --tss-shadow-md:0 8px 24px rgba(0,0,0,.08);
-    --tss-shadow-lg:0 16px 40px rgba(0,0,0,.12);
+    /*=========================================
+      Semantic Colors
+    =========================================*/
 
-    /* Spacing */
+    --tss-color-success:#16a34a;
+    --tss-color-warning:#f59e0b;
+    --tss-color-error:#dc2626;
+    --tss-color-info:#0ea5e9;
 
-    --tss-space-1:.25rem;
-    --tss-space-2:.5rem;
-    --tss-space-3:.75rem;
+    /*=========================================
+      Background
+    =========================================*/
+
+    --tss-color-background:#ffffff;
+    --tss-color-surface:#ffffff;
+    --tss-color-surface-alt:#f8fafc;
+
+    /*=========================================
+      Borders
+    =========================================*/
+
+    --tss-color-border:#e2e8f0;
+    --tss-color-border-light:#f1f5f9;
+    --tss-color-border-dark:#cbd5e1;
+
+    /*=========================================
+      Text Colors
+    =========================================*/
+
+    --tss-color-heading:#0f172a;
+    --tss-color-body:#475569;
+    --tss-color-muted:#64748b;
+    --tss-color-inverse:#ffffff;
+
+    /*=========================================
+      Links
+    =========================================*/
+
+    --tss-link-color:var(--tss-color-primary);
+    --tss-link-hover:var(--tss-color-primary-hover);
+
+    /*=========================================
+      Typography
+    =========================================*/
+
+    --tss-font-family-base:
+        "Inter",
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    --tss-font-family-heading:
+        "Poppins",
+        "Inter",
+        system-ui,
+        sans-serif;
+
+    --tss-font-family-mono:
+        "JetBrains Mono",
+        monospace;
+
+    /*=========================================
+      Font Sizes
+    =========================================*/
+
+    --tss-text-xs:0.75rem;
+    --tss-text-sm:0.875rem;
+    --tss-text-base:1rem;
+    --tss-text-lg:1.125rem;
+    --tss-text-xl:1.25rem;
+    --tss-text-2xl:1.5rem;
+    --tss-text-3xl:1.875rem;
+    --tss-text-4xl:2.25rem;
+    --tss-text-5xl:3rem;
+
+    /*=========================================
+      Font Weight
+    =========================================*/
+
+    --tss-font-light:300;
+    --tss-font-regular:400;
+    --tss-font-medium:500;
+    --tss-font-semibold:600;
+    --tss-font-bold:700;
+    --tss-font-black:800;
+
+    /*=========================================
+      Line Height
+    =========================================*/
+
+    --tss-leading-tight:1.2;
+    --tss-leading-normal:1.5;
+    --tss-leading-relaxed:1.8;
+
+    /*=========================================
+      Letter Spacing
+    =========================================*/
+
+    --tss-letter-tight:-0.02em;
+    --tss-letter-normal:0;
+    --tss-letter-wide:0.05em;
+
+    /*=========================================
+      Spacing Scale (8px)
+    =========================================*/
+
+    --tss-space-0:0;
+    --tss-space-1:0.25rem;
+    --tss-space-2:0.5rem;
+    --tss-space-3:0.75rem;
     --tss-space-4:1rem;
-    --tss-space-5:1.5rem;
-    --tss-space-6:2rem;
+    --tss-space-5:1.25rem;
+    --tss-space-6:1.5rem;
+    --tss-space-7:1.75rem;
+    --tss-space-8:2rem;
+    --tss-space-10:2.5rem;
+    --tss-space-12:3rem;
+    --tss-space-16:4rem;
+    --tss-space-20:5rem;
+    --tss-space-24:6rem;
 
-    /* Transition */
+    /*=========================================
+      Radius
+    =========================================*/
 
-    --tss-transition:.3s ease;
+    --tss-radius-none:0;
+    --tss-radius-sm:0.375rem;
+    --tss-radius-md:0.75rem;
+    --tss-radius-lg:1rem;
+    --tss-radius-xl:1.5rem;
+    --tss-radius-2xl:2rem;
+    --tss-radius-pill:999px;
+
+    /*=========================================
+      Border Width
+    =========================================*/
+
+    --tss-border-thin:1px;
+    --tss-border-medium:2px;
+    --tss-border-thick:3px;
+
+    /*=========================================
+      Shadows
+    =========================================*/
+
+    --tss-shadow-xs:
+        0 1px 2px rgba(15,23,42,.05);
+
+    --tss-shadow-sm:
+        0 4px 10px rgba(15,23,42,.06);
+
+    --tss-shadow-md:
+        0 10px 25px rgba(15,23,42,.08);
+
+    --tss-shadow-lg:
+        0 20px 40px rgba(15,23,42,.10);
+
+    --tss-shadow-xl:
+        0 30px 60px rgba(15,23,42,.14);
+
+    /*=========================================
+      Motion
+    =========================================*/
+
+    --tss-duration-fast:150ms;
+    --tss-duration-normal:250ms;
+    --tss-duration-slow:400ms;
+
+    --tss-ease-standard:cubic-bezier(.4,0,.2,1);
+
+    /*=========================================
+      Containers
+    =========================================*/
+
+    --tss-container-sm:640px;
+    --tss-container-md:768px;
+    --tss-container-lg:1024px;
+    --tss-container-xl:1280px;
+    --tss-container-2xl:1440px;
+
+    /*=========================================
+      Header
+    =========================================*/
+
+    --tss-header-height:80px;
+
+    /*=========================================
+      Z Index
+    =========================================*/
+
+    --tss-z-base:1;
+    --tss-z-dropdown:100;
+    --tss-z-sticky:500;
+    --tss-z-overlay:900;
+    --tss-z-modal:1000;
+    --tss-z-toast:1100;
 
 }
