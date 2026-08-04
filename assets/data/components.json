@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Button",
+    "slug": "button",
+    "version": "1.0.0",
+    "status": "approved",
+    "category": "Foundation",
+    "responsive": true,
+    "accessible": true,
+    "preview": "../../src/components/button/preview.html"
+  },
+  {
+    "name": "Search",
+    "slug": "search",
+    "version": "1.0.0",
+    "status": "approved",
+    "category": "Forms",
+    "responsive": true,
+    "accessible": true,
+    "preview": "../../src/components/search/preview.html"
+  }
+]

@@ -1,0 +1,444 @@
+:root{
+
+    --navbar-height:88px;
+
+    --navbar-mobile-height:64px;
+
+    --navbar-bg:#ffffff;
+
+    --navbar-border:#E5E7EB;
+
+    --navbar-shadow:0 10px 30px rgba(15,23,42,.08);
+
+    --navbar-radius:16px;
+
+}
+
+.tssp-navbar{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:var(--navbar-bg);
+
+    border-bottom:1px solid var(--navbar-border);
+
+    transition:.25s ease;
+
+}
+
+.tssp-navbar.scrolled{
+
+    box-shadow:var(--navbar-shadow);
+
+}
+
+.tssp-navbar__container{
+
+    max-width:1320px;
+
+    margin:auto;
+
+    height:var(--navbar-height);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 32px;
+
+}
+
+.tssp-navbar__logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    text-decoration:none;
+
+}
+
+.tssp-navbar__brand{
+
+    font-size:1.5rem;
+
+    font-weight:800;
+
+    color:#111827;
+
+}
+
+.tssp-navbar__nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:36px;
+
+}
+
+.tssp-navbar__link{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:#374151;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.tssp-navbar__link:hover{
+
+    color:#2563EB;
+
+}
+
+.tssp-navbar__link--active{
+
+    color:#2563EB;
+
+}
+
+.tssp-navbar__link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:2px;
+
+    background:#2563EB;
+
+    transition:.25s;
+
+}
+
+.tssp-navbar__link:hover::after,
+
+.tssp-navbar__link--active::after{
+
+    width:100%;
+
+}
+
+.tssp-navbar__arrow{
+
+    margin-left:6px;
+
+    font-size:.7rem;
+
+}
+
+.tssp-navbar__actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.tssp-navbar__icon{
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:0 0 18px 18px;
+
+    border:1px solid #E5E7EB;
+
+    background:white;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.tssp-navbar__icon:hover{
+
+    background:#EFF6FF;
+
+    border-color:#2563EB;
+
+}
+
+.tssp-navbar__toggle{
+
+    display:none;
+
+}
+
+@media(max-width:1023px){
+
+.tssp-navbar__nav{
+
+display:none;
+
+}
+
+.tssp-navbar__toggle{
+
+display:block;
+
+}
+
+}
+
+@media(max-width:767px){
+
+.tssp-navbar__container{
+
+padding:0 16px;
+
+height:64px;
+
+}
+
+.tssp-navbar__brand{
+
+font-size:1.25rem;
+
+}
+
+}
+
+.tssp-navbar__link:focus-visible,
+
+.tssp-navbar__icon:focus-visible{
+
+outline:3px solid #93C5FD;
+
+outline-offset:4px;
+
+}
+
+.tssp-navbar__logo-icon{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#DBEAFE;
+
+    border-radius:14px;
+
+    font-size:24px;
+
+}
+
+.tssp-navbar__link--active{
+
+    font-weight:700;
+
+}
+
+.tssp-navbar__link:hover{
+
+    background:#EFF6FF;
+
+    border-radius:10px;
+
+}
+
+/* ======================================
+   Dropdown Menu
+====================================== */
+
+.tssp-navbar__dropdown{
+
+    position:relative;
+
+}
+
+.tssp-navbar__menu{
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    min-width:220px;
+
+    background:#ffffff;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:16px;
+
+    box-shadow:0 16px 40px rgba(15,23,42,.10);
+
+    padding:12px;
+
+    display:none;
+
+    z-index:1100;
+
+}
+
+.tssp-navbar__menu a{
+
+    display:block;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    color:#111827;
+
+    transition:
+    background .2s ease,
+    color .2s ease,
+    padding-left .2s ease;
+
+}
+
+.tssp-navbar__dropdown.open .tssp-navbar__menu{
+
+    display:block;
+
+}
+
+/* ==========================================================
+   DROPDOWNS
+========================================================== */
+
+.tssp-navbar__dropdown{
+    position:relative;
+    display:flex;
+    align-items:center;
+}
+
+.tssp-navbar__dropdown-toggle{
+    cursor:pointer;
+    background:none;
+    border:none;
+    font:inherit;
+}
+
+.tssp-navbar__menu{
+
+    position:absolute;
+
+    top:calc(100% + 18px);
+
+    left:0;
+
+    min-width:220px;
+
+    background:#ffffff;
+    
+    display:flex;
+    
+    flex-direction:column;
+    
+    gap:4px;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:18px;
+
+    padding:12px 0;
+
+    box-shadow:
+        0 16px 40px rgba(17,24,39,.10);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:
+        translateY(12px);
+
+    transition:
+        .25s ease;
+
+    z-index:100;
+
+}
+
+.tssp-navbar__menu a:hover{
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+    padding-left:24px;
+
+}
+
+.tssp-navbar__dropdown:hover
+.tssp-navbar__menu{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+.tssp-navbar__dropdown:hover
+.tssp-navbar__arrow{
+
+    transform:rotate(180deg);
+
+}
+
+.tssp-navbar__arrow{
+
+    transition:.25s;
+
+    display:inline-block;
+
+    margin-left:6px;
+
+    font-size:12px;
+
+}
+
+.tssp-navbar__dropdown-toggle{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+}
+
+.tssp-navbar__dropdown:hover .tssp-navbar__arrow{
+
+    transform:rotate(180deg);
+
+}

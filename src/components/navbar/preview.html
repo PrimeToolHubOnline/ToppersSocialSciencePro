@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Navbar Component</title>
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="../../../assets/css/main.css">
+
+    <link rel="stylesheet"
+        href="component.css">
+
+</head>
+
+<body>
+
+<div style="background:#F8FAFC; min-height:200vh;">
+
+<header class="tssp-navbar">
+
+    <div class="tssp-navbar__container">
+
+        <!-- ==========================================
+             Logo
+        =========================================== -->
+
+        <a
+            href="/"
+            class="tssp-navbar__logo"
+            aria-label="Topper Social Science Home">
+
+            <div class="tssp-navbar__logo-icon">
+                📘
+            </div>
+
+            <div class="tssp-navbar__brand">
+
+                <span class="tssp-navbar__brand-primary">
+                    Toppers
+                </span>
+
+                <span class="tssp-navbar__brand-secondary">
+                    Social Science
+                </span>
+
+            </div>
+
+        </a>
+
+        <!-- ==========================================
+             Desktop Navigation
+        =========================================== -->
+
+        <nav
+            class="tssp-navbar__nav"
+            aria-label="Primary Navigation">
+
+            <a
+                href="#"
+                class="tssp-navbar__link tssp-navbar__link--active">
+
+                Home
+
+            </a>
+
+            <!-- Class 9 -->
+
+            <div class="tssp-navbar__dropdown">
+
+                <button
+                    class="tssp-navbar__link tssp-navbar__dropdown-toggle"
+                    type="button"
+                    aria-expanded="false">
+
+                    Class 9
+
+                    <span class="tssp-navbar__arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+                <div class="tssp-navbar__menu">
+
+                    <a href="#">History</a>
+
+                    <a href="#">Geography</a>
+
+                    <a href="#">Civics</a>
+
+                    <a href="#">Economics</a>
+
+                </div>
+
+            </div>
+
+            <!-- Class 10 -->
+
+            <div class="tssp-navbar__dropdown">
+
+                <button
+                    class="tssp-navbar__link tssp-navbar__dropdown-toggle"
+                    type="button"
+                    aria-expanded="false">
+
+                    Class 10
+
+                    <span class="tssp-navbar__arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+                <div class="tssp-navbar__menu">
+
+                    <a href="#">History</a>
+
+                    <a href="#">Geography</a>
+
+                    <a href="#">Political Science</a>
+
+                    <a href="#">Economics</a>
+
+                </div>
+
+            </div>
+
+            <a
+                href="#"
+                class="tssp-navbar__link">
+
+                Notes
+
+            </a>
+
+            <a
+                href="#"
+                class="tssp-navbar__link">
+
+                MCQs
+
+            </a>
+
+            <a
+                href="#"
+                class="tssp-navbar__link">
+
+                Resources
+
+            </a>
+
+        </nav>
+
+        <!-- ==========================================
+             Actions
+        =========================================== -->
+
+        <div class="tssp-navbar__actions">
+
+            <button
+                class="tssp-navbar__icon"
+                aria-label="Search">
+
+                🔍
+
+            </button>
+
+            <button
+                class="tssp-navbar__icon"
+                aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+            <button
+                class="tssp-navbar__icon tssp-navbar__toggle"
+                aria-label="Open Mobile Menu">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main
+    style="max-width:1280px;
+    margin:auto;
+    padding:80px 32px;
+    font-family:Inter,sans-serif;">
+
+    <h1>
+
+        Navbar Component Preview
+
+    </h1>
+
+    <p>
+
+        This preview page exists to test the Navbar component.
+
+    </p>
+
+    <br>
+
+    <p>
+
+        Scroll down to test the sticky navigation.
+
+    </p>
+
+    <div style="height:1800px;"></div>
+
+</main>
+
+</div>
+
+<script src="component.js"></script>
+
+</body>
+
+</html>

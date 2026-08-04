@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+TopperSocialSciencePro Design System
+</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="../../assets/css/demo-components.css">
+
+<link rel="stylesheet"
+href="../../src/components/button/button.css">
+
+<link rel="stylesheet"
+href="../../src/components/search/search.css">
+
+<link rel="stylesheet"
+href="../../src/components/badge/badge.css">
+
+<link rel="stylesheet" href="../../src/components/subject-card/component.css">
+
+<link rel="stylesheet"
+href="../../src/components/lesson-card/component.css">
+
+<link rel="stylesheet"
+href="../../src/components/chip/component.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>
+
+TopperSocialSciencePro
+
+Design System
+
+</h1>
+
+<p>
+
+Internal Component Library
+
+</p>
+
+<span class="version">
+
+Version 1.0
+
+</span>
+
+<div class="progress">
+
+<div class="progress-bar">
+
+<div
+class="progress-fill"
+id="progress-fill">
+</div>
+
+</div>
+
+<p id="progress-text">
+
+Loading...
+
+</p>
+
+</div>
+
+</header>
+
+<div class="wrapper">
+
+<aside class="sidebar">
+
+<h3>
+
+Foundations
+
+</h3>
+
+<ul>
+
+<li><a href="#colors">Colors</a></li>
+
+<li><a href="#typography">Typography</a></li>
+
+<li><a href="#spacing">Spacing</a></li>
+
+<li><a href="#icons">Icons</a></li>
+
+</ul>
+
+<br>
+
+<h3>
+
+Components
+
+</h3>
+
+<ul>
+
+<li><a href="#buttons">Buttons</a></li>
+
+<li><a href="#search">Search</a></li>
+
+<li><a href="#badges">Badges</a></li>
+
+<li><a href="#subject-card">Subject Card</a></li>
+
+<li><a href="#lesson-card">Lesson Card</a></li>
+
+<li><a href="#chips">Chips</a></li>
+
+<li><a href="#cards">Cards</a></li>
+
+<li><a href="#navigation">Navigation</a></li>
+
+<li><a href="#footer">Footer</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<section
+class="section"
+id="buttons">
+
+<h2>
+
+Buttons
+
+</h2>
+
+<div class="component-card">
+
+<h3>
+
+Primary Button
+
+</h3>
+
+<div class="meta">
+
+<span class="badge approved">
+
+Approved
+
+</span>
+
+<span class="badge version-badge">
+
+v1.0
+
+</span>
+
+</div>
+
+<div class="placeholder">
+
+<button class="tssp-btn tssp-btn--primary">
+    <span class="tssp-btn__label">
+        Start Learning
+    </span>
+
+    <span class="tssp-btn__icon" aria-hidden="true">
+        →
+    </span>
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="section"
+id="search">
+
+<h2>
+
+Search
+
+</h2>
+
+<div class="component-card">
+
+<h3>
+
+Search Field
+
+</h3>
+
+<div class="meta">
+
+<span class="badge approved">
+
+Approved
+
+</span>
+
+<span class="badge version-badge">
+
+v1.0
+
+</span>
+
+</div>
+
+<div class="tssp-search">
+
+    <span class="tssp-search__icon" aria-hidden="true">
+        🔍
+    </span>
+
+    <input
+        class="tssp-search__input"
+        type="search"
+        placeholder="Search chapters, MCQs, maps, PYQs..."
+        aria-label="Search learning resources">
+
+    <button
+        class="tssp-search__clear"
+        type="button"
+        aria-label="Clear search">
+
+        ×
+
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="section"
+id="badges">
+
+<h2>
+
+Badges
+
+</h2>
+
+<div class="component-card">
+
+<h3>
+
+Badge Component
+
+</h3>
+
+<div class="meta">
+
+<span class="badge approved">
+
+Approved
+
+</span>
+
+<span class="badge version-badge">
+
+v1.0
+
+</span>
+
+</div>
+
+<div class="placeholder">
+
+<span class="tssp-badge tssp-badge--featured">
+Featured
+</span>
+
+<span class="tssp-badge tssp-badge--new">
+New
+</span>
+
+<span class="tssp-badge tssp-badge--updated">
+Updated
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="section"
+id="subject-card">
+
+<h2>
+
+Subject Card
+
+</h2>
+
+<div class="component-card">
+
+<h3>
+
+Subject Card
+
+</h3>
+
+<div class="meta">
+
+<span class="badge approved">
+
+Approved
+
+</span>
+
+<span class="badge version-badge">
+
+v1.0
+
+</span>
+
+</div>
+
+<div class="placeholder">
+
+<article class="tssp-subject-card">
+
+    <div class="tssp-subject-card__header">
+
+        <span class="tssp-badge tssp-badge--class10">
+            Class 10
+        </span>
+
+        <div class="tssp-subject-card__icon">
+            🌍
+        </div>
+
+    </div>
+
+    <h3 class="tssp-subject-card__title">
+        Geography
+    </h3>
+
+    <p class="tssp-subject-card__description">
+        Complete chapter-wise notes, MCQs, maps,
+        PYQs and revision material.
+    </p>
+
+    <div class="tssp-subject-card__stats">
+
+        <span>24 Chapters</span>
+
+        <span>180 MCQs</span>
+
+    </div>
+
+    <button class="tssp-btn tssp-btn--primary">
+        Start Learning →
+    </button>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="section"
+id="lesson-card">
+
+<h2>
+
+Lesson Card
+
+</h2>
+
+<div class="component-card">
+
+<h3>
+
+Lesson Card
+
+</h3>
+
+<div class="meta">
+
+<span class="badge approved">
+
+Approved
+
+</span>
+
+<span class="badge version-badge">
+
+v1.0
+
+</span>
+
+</div>
+
+<div class="placeholder">
+
+<article class="tssp-lesson-card">
+
+    <div class="tssp-lesson-card__thumbnail">
+        📘
+    </div>
+
+    <div class="tssp-lesson-card__body">
+
+        <div class="tssp-lesson-card__badges">
+
+            <span class="tssp-badge tssp-badge--class10">
+                Class 10
+            </span>
+
+            <span class="tssp-badge tssp-badge--featured">
+                Geography
+            </span>
+
+        </div>
+
+        <h3 class="tssp-lesson-card__title">
+            Resources and Development
+        </h3>
+
+        <p class="tssp-lesson-card__description">
+            Complete chapter notes, important questions,
+            MCQs, maps and revision material aligned with
+            the latest CBSE syllabus.
+        </p>
+
+        <div class="tssp-lesson-card__meta">
+
+            <span>📄 Notes</span>
+
+            <span>❓ MCQs</span>
+
+            <span>⏱ 15 min</span>
+
+        </div>
+
+        <div class="tssp-lesson-card__footer">
+
+            <span class="tssp-rating">
+
+                ★★★★★ 4.9
+
+            </span>
+
+            <button class="tssp-btn tssp-btn--primary">
+                Read Lesson →
+            </button>
+
+        </div>
+
+    </div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="section"
+id="chips">
+
+<h2>
+
+Chips
+
+</h2>
+
+<div class="component-card">
+
+<h3>
+
+Chip Component
+
+</h3>
+
+<div class="meta">
+
+<span class="badge approved">
+
+Approved
+
+</span>
+
+<span class="badge version-badge">
+
+v1.0
+
+</span>
+
+</div>
+
+<div class="placeholder">
+
+<div class="tssp-chip-group">
+
+<button class="tssp-chip tssp-chip--active">
+
+History
+
+</button>
+
+<button class="tssp-chip">
+
+Geography
+
+</button>
+
+<button class="tssp-chip">
+
+Civics
+
+</button>
+
+<button class="tssp-chip">
+
+Economics
+
+</button>
+
+<button class="tssp-chip">
+
+MCQs
+
+</button>
+
+<button class="tssp-chip">
+
+PYQs
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="../../assets/js/demo-components.js"></script>
+
+</body>
+
+</html>
