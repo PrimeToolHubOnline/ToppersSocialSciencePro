@@ -1,207 +1,717 @@
-/* ==========================================
-   Mobile Menu
-========================================== */
+/*==================================================
+TopperSocialSciencePro
+Mobile Menu
+Version : 1.0.0
+Part    : 1 of 4
+==================================================*/
 
-.tss-mobile-menu {
+/*=========================================
+  Container
+=========================================*/
 
-    position: fixed;
+.tss-mobile-menu{
 
-    top: 0;
+    position:fixed;
 
-    left: 0;
+    inset:0;
 
-    width: 300px;
+    z-index:2000;
 
-    max-width: 85vw;
+    visibility:hidden;
 
-    height: 100vh;
-
-    background: #ffffff;
-
-    box-shadow: 8px 0 30px rgba(0,0,0,.12);
-
-    transform: translateX(-100%);
-
-    transition: transform .35s ease;
-
-    z-index: 1001;
-
-    display: flex;
-
-    flex-direction: column;
-
-    overflow-y: auto;
-
-}
-
-/* ==========================================
-   Open State
-========================================== */
-
-.tss-mobile-menu.open {
-
-    transform: translateX(0);
-
-}
-
-/* ==========================================
-   Header
-========================================== */
-
-.tss-mobile-menu-header {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    padding: 20px 24px;
-
-    border-bottom: 1px solid #e5e7eb;
-
-}
-
-.tss-mobile-title {
-
-    margin: 0;
-
-    font-size: 1.25rem;
-
-    font-weight: 700;
-
-    color: #111827;
-
-}
-
-.tss-mobile-close {
-
-    border: none;
-
-    background: transparent;
-
-    cursor: pointer;
-
-    font-size: 1.5rem;
-
-    color: #6b7280;
-
-    transition: color .3s ease;
-
-}
-
-.tss-mobile-close:hover {
-
-    color: #2563eb;
-
-}
-
-/* ==========================================
-   Navigation
-========================================== */
-
-.tss-mobile-nav {
-
-    padding: 16px 0;
-
-}
-
-.tss-mobile-list {
-
-    list-style: none;
-
-    margin: 0;
-
-    padding: 0;
-
-}
-
-.tss-mobile-list li {
-
-    margin: 0;
-
-}
-
-.tss-mobile-list a {
-
-    display: block;
-
-    padding: 15px 24px;
-
-    color: #111827;
-
-    text-decoration: none;
-
-    font-size: 1rem;
-
-    font-weight: 600;
+    opacity:0;
 
     transition:
-        background .25s ease,
-        color .25s ease;
+
+        opacity .35s ease,
+
+        visibility .35s ease;
 
 }
 
-.tss-mobile-list a:hover {
+.tss-mobile-menu.is-open{
 
-    background: #f3f4f6;
+    visibility:visible;
 
-    color: #2563eb;
-
-}
-
-.tss-mobile-list a.active {
-
-    color: #2563eb;
-
-    background: #eff6ff;
+    opacity:1;
 
 }
 
-/* ==========================================
-   Overlay
-========================================== */
+/*=========================================
+  Overlay
+=========================================*/
 
-.tss-mobile-overlay {
+.tss-mobile-overlay{
 
-    position: fixed;
+    position:absolute;
 
-    inset: 0;
+    inset:0;
 
-    background: rgba(0,0,0,.45);
+    background:
 
-    opacity: 0;
+        rgba(15,23,42,.55);
 
-    visibility: hidden;
+    backdrop-filter:blur(8px);
+
+    -webkit-backdrop-filter:blur(8px);
+
+}
+
+/*=========================================
+  Panel
+=========================================*/
+
+.tss-mobile-panel{
+
+    position:absolute;
+
+    top:0;
+
+    right:0;
+
+    width:
+
+        min(
+            380px,
+            92vw
+        );
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#ffffff;
+
+    box-shadow:
+
+        -18px 0 60px
+        rgba(15,23,42,.18);
+
+    transform:
+
+        translateX(100%);
 
     transition:
-        opacity .3s ease,
-        visibility .3s ease;
 
-    z-index: 1000;
+        transform .40s cubic-bezier(.22,.61,.36,1);
 
 }
 
-.tss-mobile-overlay.open {
+.tss-mobile-menu.is-open
+.tss-mobile-panel{
 
-    opacity: 1;
+    transform:
 
-    visibility: visible;
+        translateX(0);
 
 }
 
-/* ==========================================
-   Desktop
-========================================== */
+/*=========================================
+  Header
+=========================================*/
 
-@media (min-width: 769px) {
+.tss-mobile-header{
 
-    .tss-mobile-menu,
+    display:flex;
 
-    .tss-mobile-overlay {
+    align-items:center;
 
-        display: none;
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:
+
+        1.5rem;
+
+    border-bottom:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+}
+
+.tss-mobile-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.85rem;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.tss-mobile-logo-icon{
+
+    display:grid;
+
+    place-items:center;
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+        0 14px 32px
+        rgba(37,99,235,.20);
+
+}
+
+.tss-mobile-logo strong{
+
+    display:block;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1rem;
+
+    font-weight:800;
+
+}
+
+.tss-mobile-logo small{
+
+    display:block;
+
+    margin-top:.2rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:.75rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:.04em;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Mobile Menu
+Version : 1.0.0
+Part    : 2 of 4
+==================================================*/
+
+/*=========================================
+  Close Button
+=========================================*/
+
+.tss-mobile-close{
+
+    display:grid;
+
+    place-items:center;
+
+    width:46px;
+
+    height:46px;
+
+    padding:0;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.15rem;
+
+    cursor:pointer;
+
+    transition:
+
+        background .30s ease,
+
+        color .30s ease,
+
+        transform .30s ease,
+
+        box-shadow .30s ease;
+
+}
+
+.tss-mobile-close:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        rotate(90deg);
+
+    box-shadow:
+
+        0 16px 36px
+        rgba(37,99,235,.22);
+
+}
+
+/*=========================================
+  Navigation
+=========================================*/
+
+.tss-mobile-nav{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:
+
+        1.5rem;
+
+}
+
+.tss-mobile-nav ul{
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.tss-mobile-nav li{
+
+    margin:0;
+
+}
+
+.tss-mobile-nav a{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:
+
+        1rem
+        1.1rem;
+
+    margin-bottom:.5rem;
+
+    border-radius:16px;
+
+    text-decoration:none;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-weight:600;
+
+    transition:
+
+        background .30s ease,
+
+        color .30s ease,
+
+        transform .30s ease;
+
+}
+
+.tss-mobile-nav a::after{
+
+    content:"›";
+
+    font-size:1.15rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    transition:
+
+        transform .30s ease,
+
+        color .30s ease;
+
+}
+
+.tss-mobile-nav a:hover{
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-primary);
+
+    transform:
+
+        translateX(6px);
+
+}
+
+.tss-mobile-nav a:hover::after{
+
+    color:
+
+        var(--tss-color-primary);
+
+    transform:
+
+        translateX(4px);
+
+}
+
+/*=========================================
+  Active Link
+=========================================*/
+
+.tss-mobile-nav a[aria-current="page"]{
+
+    background:
+
+        rgba(37,99,235,.12);
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+.tss-mobile-nav a[aria-current="page"]::after{
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Mobile Menu
+Version : 1.0.0
+Part    : 3 of 4
+==================================================*/
+
+/*=========================================
+  Footer
+=========================================*/
+
+.tss-mobile-footer{
+
+    padding:1.5rem;
+
+    border-top:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    background:#ffffff;
+
+}
+
+.tss-mobile-footer
+.tss-btn{
+
+    width:100%;
+
+    min-height:56px;
+
+    border-radius:16px;
+
+}
+
+/*=========================================
+  Scrollbar
+=========================================*/
+
+.tss-mobile-nav::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.tss-mobile-nav::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.tss-mobile-nav::-webkit-scrollbar-thumb{
+
+    background:
+
+        rgba(37,99,235,.18);
+
+    border-radius:999px;
+
+}
+
+.tss-mobile-nav{
+
+    scrollbar-width:thin;
+
+    scrollbar-color:
+
+        rgba(37,99,235,.28)
+        transparent;
+
+}
+
+/*=========================================
+  Tablet
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-mobile-panel{
+
+        width:min(360px,100vw);
 
     }
 
 }
+
+/*=========================================
+  Mobile
+=========================================*/
+
+@media (max-width:576px){
+
+    .tss-mobile-panel{
+
+        width:100vw;
+
+    }
+
+    .tss-mobile-header{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-mobile-nav{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-mobile-footer{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-mobile-logo-icon{
+
+        width:44px;
+
+        height:44px;
+
+        border-radius:12px;
+
+    }
+
+    .tss-mobile-logo strong{
+
+        font-size:.95rem;
+
+    }
+
+    .tss-mobile-logo small{
+
+        font-size:.72rem;
+
+    }
+
+    .tss-mobile-close{
+
+        width:42px;
+
+        height:42px;
+
+        border-radius:12px;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-mobile-nav a{
+
+        padding:.95rem;
+
+        font-size:.95rem;
+
+    }
+
+    .tss-mobile-footer
+    .tss-btn{
+
+        min-height:52px;
+
+        font-size:.95rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Mobile Menu
+Version : 1.0.0
+Part    : 4 of 4
+==================================================*/
+
+/*=========================================
+  Entrance Animation
+=========================================*/
+
+@keyframes tssMobileMenuFade{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes tssMobilePanelSlide{
+
+    from{
+
+        transform:translateX(100%);
+
+    }
+
+    to{
+
+        transform:translateX(0);
+
+    }
+
+}
+
+.tss-mobile-menu.is-open{
+
+    animation:
+
+        tssMobileMenuFade
+        .30s ease both;
+
+}
+
+.tss-mobile-menu.is-open
+.tss-mobile-panel{
+
+    animation:
+
+        tssMobilePanelSlide
+        .40s cubic-bezier(.22,.61,.36,1) both;
+
+}
+
+/*=========================================
+  Focus Accessibility
+=========================================*/
+
+.tss-mobile-close:focus-visible,
+
+.tss-mobile-nav a:focus-visible,
+
+.tss-mobile-footer .tss-btn:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-mobile-menu,
+
+    .tss-mobile-panel,
+
+    .tss-mobile-close,
+
+    .tss-mobile-nav a,
+
+    .tss-mobile-footer .tss-btn{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-mobile-nav a:hover,
+
+    .tss-mobile-close:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-mobile-menu{
+
+        display:none !important;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Mobile Menu Stylesheet v1.0.0
+==================================================*/

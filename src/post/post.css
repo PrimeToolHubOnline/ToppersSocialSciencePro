@@ -1,0 +1,1663 @@
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 1 of 8
+==================================================*/
+
+/*=========================================
+  Article
+=========================================*/
+
+.tss-post{
+
+    position:relative;
+
+    max-width:1400px;
+
+    margin-inline:auto;
+
+    padding-block:
+
+        clamp(
+            3rem,
+            5vw,
+            5rem
+        );
+
+}
+
+/*=========================================
+  Header
+=========================================*/
+
+.tss-post-header{
+
+    max-width:920px;
+
+    margin:0 auto 4rem;
+
+}
+
+/*=========================================
+  Breadcrumb
+=========================================*/
+
+.tss-breadcrumb{
+
+    margin-bottom:1.5rem;
+
+}
+
+.tss-breadcrumb ol{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.6rem;
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.tss-breadcrumb li{
+
+    display:flex;
+
+    align-items:center;
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:.92rem;
+
+}
+
+.tss-breadcrumb li:not(:last-child)::after{
+
+    content:"/";
+
+    margin-left:.6rem;
+
+    opacity:.45;
+
+}
+
+.tss-breadcrumb a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+    transition:
+
+        color .30s ease;
+
+}
+
+.tss-breadcrumb a:hover{
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+/*=========================================
+  Category
+=========================================*/
+
+.tss-post-category{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        .55rem
+        1rem;
+
+    margin-bottom:1.5rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:.9rem;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:.04em;
+
+}
+
+/*=========================================
+  Title
+=========================================*/
+
+.tss-post-title{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            2.5rem,
+            5vw,
+            4.25rem
+        );
+
+    font-weight:900;
+
+    line-height:1.12;
+
+    letter-spacing:-.03em;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 2 of 8
+==================================================*/
+
+/*=========================================
+  Meta
+=========================================*/
+
+.tss-post-meta{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:1.5rem;
+
+    margin-top:2rem;
+
+    margin-bottom:2.5rem;
+
+    padding-bottom:2rem;
+
+    border-bottom:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+}
+
+.tss-post-author{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+}
+
+.tss-post-author img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:
+
+        3px solid
+        rgba(37,99,235,.10);
+
+}
+
+.tss-post-author strong{
+
+    display:block;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.tss-post-author span{
+
+    display:block;
+
+    margin-top:.35rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:.9rem;
+
+}
+
+.tss-post-reading{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.5rem;
+
+    padding:
+
+        .75rem
+        1rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:.9rem;
+
+    font-weight:700;
+
+}
+
+/*=========================================
+  Featured Image
+=========================================*/
+
+.tss-post-featured-image{
+
+    margin:0;
+
+    overflow:hidden;
+
+    border-radius:32px;
+
+    background:#eef5ff;
+
+    box-shadow:
+
+        0 30px 70px
+        rgba(15,23,42,.10);
+
+}
+
+.tss-post-featured-image img{
+
+    display:block;
+
+    width:100%;
+
+    height:auto;
+
+    transition:
+
+        transform .50s ease;
+
+}
+
+.tss-post-featured-image:hover img{
+
+    transform:
+
+        scale(1.03);
+
+}
+
+/*=========================================
+  Layout
+=========================================*/
+
+.tss-post-layout{
+
+    display:grid;
+
+    grid-template-columns:
+
+        300px
+        minmax(0,1fr);
+
+    gap:
+
+        clamp(
+            2.5rem,
+            4vw,
+            4rem
+        );
+
+    align-items:start;
+
+}
+
+/*=========================================
+  Table of Contents
+=========================================*/
+
+.tss-post-toc{
+
+    position:sticky;
+
+    top:120px;
+
+    padding:2rem;
+
+    border-radius:24px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 18px 48px
+        rgba(15,23,42,.06);
+
+}
+
+.tss-post-toc h2{
+
+    margin:0 0 1.5rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.25rem;
+
+    font-weight:800;
+
+}
+
+.tss-post-toc ol{
+
+    margin:0;
+
+    padding-left:1.25rem;
+
+}
+
+.tss-post-toc li{
+
+    margin-bottom:.9rem;
+
+}
+
+.tss-post-toc a{
+
+    color:
+
+        var(--tss-color-text);
+
+    text-decoration:none;
+
+    transition:
+
+        color .30s ease;
+
+}
+
+.tss-post-toc a:hover{
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 3 of 8
+==================================================*/
+
+/*=========================================
+  Content
+=========================================*/
+
+.tss-post-content{
+
+    min-width:0;
+
+    font-size:1.125rem;
+
+    line-height:1.9;
+
+    color:
+
+        var(--tss-color-text);
+
+}
+
+.tss-post-content > section{
+
+    margin-bottom:4rem;
+
+}
+
+.tss-post-content h2{
+
+    margin:
+
+        0 0 1.5rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            2rem,
+            3vw,
+            2.75rem
+        );
+
+    font-weight:800;
+
+    line-height:1.2;
+
+}
+
+.tss-post-content h3{
+
+    margin:
+
+        2rem 0 1rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+}
+
+.tss-post-content p{
+
+    margin:
+
+        0 0 1.5rem;
+
+}
+
+.tss-post-content strong{
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-weight:700;
+
+}
+
+.tss-post-content a{
+
+    color:
+
+        var(--tss-color-primary);
+
+    text-decoration:none;
+
+    border-bottom:
+
+        1px solid
+        transparent;
+
+    transition:
+
+        border-color .30s ease;
+
+}
+
+.tss-post-content a:hover{
+
+    border-color:
+
+        currentColor;
+
+}
+
+/*=========================================
+  Lists
+=========================================*/
+
+.tss-post-content ul,
+
+.tss-post-content ol{
+
+    margin:
+
+        0 0 2rem;
+
+    padding-left:1.5rem;
+
+}
+
+.tss-post-content li{
+
+    margin-bottom:.85rem;
+
+}
+
+/*=========================================
+  Info Box
+=========================================*/
+
+.tss-info-box{
+
+    padding:2rem;
+
+    border-radius:24px;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #f8fbff,
+
+            #eef5ff
+
+        );
+
+    border-left:
+
+        5px solid
+        var(--tss-color-primary);
+
+    box-shadow:
+
+        0 16px 40px
+        rgba(37,99,235,.08);
+
+}
+
+.tss-info-box h3{
+
+    margin-top:0;
+
+}
+
+.tss-info-box ul{
+
+    margin-bottom:0;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 4 of 8
+==================================================*/
+
+/*=========================================
+  Questions
+=========================================*/
+
+.tss-question{
+
+    margin-bottom:2rem;
+
+    padding:2rem;
+
+    border-radius:24px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 18px 48px
+        rgba(15,23,42,.06);
+
+}
+
+.tss-question h3{
+
+    margin-top:0;
+
+    margin-bottom:1rem;
+
+    font-size:1.25rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+}
+
+.tss-question ul{
+
+    margin-bottom:1.5rem;
+
+}
+
+.tss-answer{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.5rem;
+
+    padding:1rem 1.25rem;
+
+    border-radius:16px;
+
+    background:
+
+        rgba(16,185,129,.10);
+
+    border-left:
+
+        4px solid
+        #10b981;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-weight:600;
+
+}
+
+/*=========================================
+  Tables
+=========================================*/
+
+.tss-post-content table{
+
+    width:100%;
+
+    margin:2rem 0;
+
+    border-collapse:collapse;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    background:#ffffff;
+
+    box-shadow:
+
+        0 14px 36px
+        rgba(15,23,42,.06);
+
+}
+
+.tss-post-content th,
+
+.tss-post-content td{
+
+    padding:1rem 1.25rem;
+
+    text-align:left;
+
+    border-bottom:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+}
+
+.tss-post-content th{
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-weight:700;
+
+}
+
+.tss-post-content tr:last-child td{
+
+    border-bottom:none;
+
+}
+
+/*=========================================
+  Blockquote
+=========================================*/
+
+.tss-post-content blockquote{
+
+    margin:2.5rem 0;
+
+    padding:2rem;
+
+    border-left:
+
+        5px solid
+        var(--tss-color-primary);
+
+    background:
+
+        #f8fbff;
+
+    border-radius:20px;
+
+    font-style:italic;
+
+    color:
+
+        var(--tss-color-heading);
+
+}
+
+/*=========================================
+  Images
+=========================================*/
+
+.tss-post-content img{
+
+    display:block;
+
+    width:100%;
+
+    height:auto;
+
+    margin:2.5rem 0;
+
+    border-radius:24px;
+
+    box-shadow:
+
+        0 24px 60px
+        rgba(15,23,42,.10);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 5 of 8
+==================================================*/
+
+/*=========================================
+  Post Footer
+=========================================*/
+
+.tss-post-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    flex-wrap:wrap;
+
+    gap:2rem;
+
+    margin-top:5rem;
+
+    padding-top:2.5rem;
+
+    border-top:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+}
+
+/*=========================================
+  Tags
+=========================================*/
+
+.tss-post-tags,
+
+.tss-post-share{
+
+    display:flex;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:.75rem;
+
+}
+
+.tss-post-tags span,
+
+.tss-post-share span{
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-weight:700;
+
+    margin-right:.5rem;
+
+}
+
+.tss-post-tags a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        .7rem
+        1rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-text);
+
+    text-decoration:none;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    transition:
+
+        background .30s ease,
+
+        color .30s ease,
+
+        transform .30s ease;
+
+}
+
+.tss-post-tags a:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        translateY(-2px);
+
+}
+
+/*=========================================
+  Share Buttons
+=========================================*/
+
+.tss-post-share a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-width:110px;
+
+    min-height:44px;
+
+    padding:
+
+        0 1rem;
+
+    border-radius:14px;
+
+    background:#f8fafc;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    color:
+
+        var(--tss-color-heading);
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:
+
+        transform .30s ease,
+
+        background .30s ease,
+
+        border-color .30s ease,
+
+        color .30s ease;
+
+}
+
+.tss-post-share a:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    border-color:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        translateY(-2px);
+
+}
+
+/*=========================================
+  Selection
+=========================================*/
+
+.tss-post-content ::selection{
+
+    background:
+
+        rgba(37,99,235,.20);
+
+    color:
+
+        var(--tss-color-heading);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 6 of 8
+==================================================*/
+
+/*=========================================
+  Author Box
+=========================================*/
+
+.tss-author-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:2rem;
+
+    margin-top:5rem;
+
+    padding:2.5rem;
+
+    border-radius:32px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #f8fbff,
+            #eef5ff
+        );
+
+    border:
+
+        1px solid
+        rgba(37,99,235,.10);
+
+    box-shadow:
+
+        0 24px 60px
+        rgba(37,99,235,.08);
+
+}
+
+.tss-author-box img{
+
+    width:120px;
+
+    height:120px;
+
+    flex-shrink:0;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:
+
+        5px solid
+        rgba(37,99,235,.10);
+
+}
+
+.tss-author-box h2{
+
+    margin:0 0 .75rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.75rem;
+
+    font-weight:800;
+
+}
+
+.tss-author-box p{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-text);
+
+    line-height:1.9;
+
+}
+
+/*=========================================
+  Previous / Next Navigation
+=========================================*/
+
+.tss-post-navigation{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+            2,
+            minmax(0,1fr)
+        );
+
+    gap:1.5rem;
+
+    margin-top:4rem;
+
+}
+
+.tss-post-prev,
+
+.tss-post-next{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-height:72px;
+
+    padding:
+
+        1rem
+        1.5rem;
+
+    border-radius:20px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    color:
+
+        var(--tss-color-heading);
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    box-shadow:
+
+        0 16px 42px
+        rgba(15,23,42,.06);
+
+    transition:
+
+        transform .30s ease,
+
+        border-color .30s ease,
+
+        box-shadow .30s ease,
+
+        color .30s ease;
+
+}
+
+.tss-post-prev:hover,
+
+.tss-post-next:hover{
+
+    transform:
+
+        translateY(-4px);
+
+    color:
+
+        var(--tss-color-primary);
+
+    border-color:
+
+        rgba(37,99,235,.20);
+
+    box-shadow:
+
+        0 24px 56px
+        rgba(37,99,235,.12);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 7 of 8
+==================================================*/
+
+/*=========================================
+  Related Posts
+=========================================*/
+
+.tss-related-posts{
+
+    margin-top:5rem;
+
+}
+
+.tss-related-posts h2{
+
+    margin:0 0 2rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            2rem,
+            3vw,
+            2.5rem
+        );
+
+    font-weight:800;
+
+}
+
+.tss-related-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+            3,
+            minmax(0,1fr)
+        );
+
+    gap:2rem;
+
+}
+
+.tss-related-card{
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 18px 48px
+        rgba(15,23,42,.06);
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease,
+
+        border-color .35s ease;
+
+}
+
+.tss-related-card:hover{
+
+    transform:
+
+        translateY(-8px);
+
+    border-color:
+
+        rgba(37,99,235,.20);
+
+    box-shadow:
+
+        0 28px 64px
+        rgba(37,99,235,.14);
+
+}
+
+.tss-related-card a{
+
+    display:block;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.tss-related-card img{
+
+    display:block;
+
+    width:100%;
+
+    aspect-ratio:16/10;
+
+    object-fit:cover;
+
+    transition:
+
+        transform .45s ease;
+
+}
+
+.tss-related-card:hover img{
+
+    transform:
+
+        scale(1.05);
+
+}
+
+.tss-related-card h3{
+
+    margin:0;
+
+    padding:1.5rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.2rem;
+
+    font-weight:700;
+
+    line-height:1.45;
+
+}
+
+/*=========================================
+  Comments
+=========================================*/
+
+.tss-comments{
+
+    margin-top:5rem;
+
+}
+
+.tss-comments h2{
+
+    margin:0 0 2rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            2rem,
+            3vw,
+            2.5rem
+        );
+
+    font-weight:800;
+
+}
+
+.tss-comments-placeholder{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-height:220px;
+
+    padding:2rem;
+
+    border-radius:24px;
+
+    border:
+
+        2px dashed
+        rgba(37,99,235,.18);
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #f8fbff,
+            #eef5ff
+        );
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:1.1rem;
+
+    text-align:center;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Single Post
+Version : 1.0.0
+Part    : 8 of 8
+==================================================*/
+
+/*=========================================
+  Responsive
+=========================================*/
+
+@media (max-width:1200px){
+
+    .tss-post-layout{
+
+        grid-template-columns:
+
+            260px
+            minmax(0,1fr);
+
+    }
+
+}
+
+@media (max-width:992px){
+
+    .tss-post-layout{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-post-toc{
+
+        position:static;
+
+        order:-1;
+
+        margin-bottom:2rem;
+
+    }
+
+    .tss-related-grid{
+
+        grid-template-columns:
+
+            repeat(
+                2,
+                minmax(0,1fr)
+            );
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .tss-post{
+
+        padding-block:3rem;
+
+    }
+
+    .tss-post-title{
+
+        font-size:2.5rem;
+
+    }
+
+    .tss-post-meta{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .tss-author-box{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:2rem;
+
+    }
+
+    .tss-post-navigation{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-related-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .tss-post-title{
+
+        font-size:2rem;
+
+    }
+
+    .tss-post-featured-image{
+
+        border-radius:20px;
+
+    }
+
+    .tss-post-toc,
+
+    .tss-info-box,
+
+    .tss-question,
+
+    .tss-author-box,
+
+    .tss-comments-placeholder{
+
+        padding:1.5rem;
+
+        border-radius:20px;
+
+    }
+
+    .tss-post-footer{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .tss-post-share{
+
+        width:100%;
+
+    }
+
+    .tss-post-share a{
+
+        flex:1;
+
+        min-width:calc(50% - .5rem);
+
+    }
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-post a:focus-visible,
+
+.tss-post button:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-post *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-post{
+
+        max-width:none;
+
+        padding:0;
+
+    }
+
+    .tss-post-toc,
+
+    .tss-post-navigation,
+
+    .tss-post-share,
+
+    .tss-related-posts,
+
+    .tss-comments{
+
+        display:none;
+
+    }
+
+    .tss-post-featured-image,
+
+    .tss-info-box,
+
+    .tss-question,
+
+    .tss-author-box{
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Single Post Stylesheet v1.0.0
+==================================================*/

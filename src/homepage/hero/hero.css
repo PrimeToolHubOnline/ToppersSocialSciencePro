@@ -1,49 +1,128 @@
-/*
-==================================================
+/*==================================================
 TopperSocialSciencePro
-Component : Hero
-File      : hero.css
+Homepage : Hero
+Version  : 1.0.0
+Part     : 1 of 4
+==================================================*/
 
-Version   : 1.0.0
-Author    : Nandan Verma
-License   : MIT
-
-Description:
-Homepage Hero Section
-==================================================
-*/
-
-/* ==================================================
-   1. Hero
-================================================== */
+/*=========================================
+  Hero Section
+=========================================*/
 
 .tss-hero{
 
-    padding:6rem 0;
+    position:relative;
 
-    background:var(--tss-bg);
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f8fbff 100%
+        );
 
 }
 
-/* ==================================================
-   2. Hero Grid
-================================================== */
+.tss-hero::before{
 
-.tss-hero-grid{
+    content:"";
+
+    position:absolute;
+
+    top:-220px;
+
+    right:-220px;
+
+    width:540px;
+
+    height:540px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+
+            circle,
+
+            rgba(37,99,235,.08),
+
+            transparent 72%
+
+        );
+
+    pointer-events:none;
+
+}
+
+.tss-hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-260px;
+
+    left:-240px;
+
+    width:520px;
+
+    height:520px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+
+            circle,
+
+            rgba(59,130,246,.05),
+
+            transparent 72%
+
+        );
+
+    pointer-events:none;
+
+}
+
+/*=========================================
+  Layout
+=========================================*/
+
+.tss-hero-layout{
+
+    position:relative;
+
+    z-index:2;
 
     display:grid;
 
-    grid-template-columns:1.1fr .9fr;
+    grid-template-columns:
+
+        minmax(0,1.2fr)
+
+        minmax(340px,.8fr);
 
     align-items:center;
 
-    gap:4rem;
+    gap:clamp(
+
+        3rem,
+
+        5vw,
+
+        6rem
+
+    );
 
 }
 
-/* ==================================================
-   3. Hero Content
-================================================== */
+/*=========================================
+  Hero Content
+=========================================*/
 
 .tss-hero-content{
 
@@ -55,9 +134,9 @@ Homepage Hero Section
 
 }
 
-/* ==================================================
-   4. Badge
-================================================== */
+/*=========================================
+  Badge
+=========================================*/
 
 .tss-hero-badge{
 
@@ -65,65 +144,127 @@ Homepage Hero Section
 
     align-items:center;
 
-    padding:.55rem 1rem;
+    justify-content:center;
+
+    padding:
+
+        .65rem
+
+        1.2rem;
+
+    margin-bottom:1.75rem;
 
     border-radius:999px;
 
-    background:#eff6ff;
+    background:
 
-    color:var(--tss-primary);
+        rgba(37,99,235,.10);
 
-    font-size:.9rem;
+    color:
 
-    font-weight:600;
+        var(--tss-color-primary);
 
-    margin-bottom:1.5rem;
+    font-size:
+
+        .82rem;
+
+    font-weight:
+
+        700;
+
+    letter-spacing:
+
+        .08em;
+
+    text-transform:
+
+        uppercase;
+
+    backdrop-filter:
+
+        blur(12px);
 
 }
 
-/* ==================================================
-   5. Title
-================================================== */
+/*=========================================
+  Hero Title
+=========================================*/
 
 .tss-hero-title{
 
-    margin:0 0 24px;
+    margin:0;
 
-    color:#ffffff;
+    max-width:12ch;
 
-    font-size:clamp(3.25rem,6vw,5rem);
+    font-size:
 
-    font-weight:800;
+        clamp(
+
+            3rem,
+
+            6vw,
+
+            5.4rem
+
+        );
 
     line-height:1.05;
 
-    letter-spacing:-0.03em;
+    font-weight:800;
+
+    color:
+
+        var(--tss-color-heading);
+
+    letter-spacing:-.04em;
 
     text-wrap:balance;
 
 }
 
-/* ==================================================
-   6. Description
-================================================== */
+.tss-hero-highlight{
+
+    display:block;
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+/*=========================================
+  Description
+=========================================*/
 
 .tss-hero-description{
 
-    max-width:600px;
+    margin-top:2rem;
 
-    margin:0 0 40px;
+    max-width:60ch;
 
-    color:rgba(255,255,255,.82);
+    color:
 
-    font-size:1.1rem;
+        var(--tss-color-muted);
+
+    font-size:
+
+        clamp(
+
+            1.05rem,
+
+            1.25vw,
+
+            1.25rem
+
+        );
 
     line-height:1.9;
 
 }
 
-/* ==================================================
-   7. Hero Actions
-================================================== */
+/*=========================================
+  Actions
+=========================================*/
 
 .tss-hero-actions{
 
@@ -131,11 +272,17 @@ Homepage Hero Section
 
     flex-wrap:wrap;
 
+    align-items:center;
+
     gap:1rem;
 
-    margin-bottom:2.5rem;
+    margin-top:2.5rem;
 
 }
+
+/*=========================================
+  Buttons
+=========================================*/
 
 .tss-btn{
 
@@ -145,350 +292,1322 @@ Homepage Hero Section
 
     justify-content:center;
 
-    padding:.9rem 1.5rem;
+    min-height:54px;
 
-    border-radius:12px;
+    padding:
 
-    font-weight:600;
+        0 2rem;
+
+    border-radius:999px;
 
     text-decoration:none;
 
-    transition:all .3s ease;
+    font-weight:700;
+
+    transition:
+
+        transform .30s ease,
+
+        box-shadow .30s ease,
+
+        background .30s ease,
+
+        color .30s ease;
+
+}
+
+.tss-btn:hover{
+
+    transform:
+
+        translateY(-3px);
 
 }
 
 .tss-btn-primary{
 
-    background:var(--tss-primary);
+    color:#ffffff;
 
-    color:#fff;
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    box-shadow:
+
+        0 18px 42px
+
+        rgba(37,99,235,.24);
 
 }
 
 .tss-btn-primary:hover{
 
-    background:var(--tss-primary-hover);
+    box-shadow:
 
-    transform:translateY(-2px);
+        0 26px 56px
+
+        rgba(37,99,235,.34);
 
 }
 
 .tss-btn-secondary{
 
-    border:2px solid var(--tss-primary);
+    color:
 
-    color:var(--tss-primary);
+        var(--tss-color-heading);
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+
+        rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 12px 28px
+
+        rgba(15,23,42,.06);
 
 }
 
 .tss-btn-secondary:hover{
 
-    background:#eff6ff;
+    border-color:
+
+        rgba(37,99,235,.25);
 
 }
 
-/* ==================================================
-   8. Statistics
-================================================== */
+/*=========================================
+  Hero Features
+=========================================*/
 
-.tss-hero-stats{
+.tss-hero-features{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+
+            2,
+
+            minmax(180px,1fr)
+
+        );
+
+    gap:1rem 2rem;
+
+    margin:
+
+        3rem 0 0;
+
+    padding:0;
+
+    list-style:none;
+
+}
+
+.tss-hero-features li{
 
     display:flex;
 
-    flex-wrap:wrap;
+    align-items:center;
 
-    gap:2rem;
+    gap:.8rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-weight:600;
 
 }
 
-.tss-stat{
+.tss-feature-icon{
+
+    display:grid;
+
+    place-items:center;
+
+    width:28px;
+
+    height:28px;
+
+    border-radius:50%;
+
+    background:
+
+        rgba(37,99,235,.10);
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:.9rem;
+
+    font-weight:700;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Hero
+Version  : 1.0.0
+Part     : 2 of 4
+==================================================*/
+
+/*=========================================
+  Hero Showcase
+=========================================*/
+
+.tss-hero-showcase{
 
     display:flex;
 
     flex-direction:column;
 
-}
-
-.tss-stat strong{
-
-    display:block;
-
-    margin-bottom:8px;
-
-    color:#ffffff;
-
-    font-size:2.25rem;
-
-    font-weight:800;
+    gap:2rem;
 
 }
 
-.tss-stat span{
+/*=========================================
+  Hero Card
+=========================================*/
 
-    color:rgba(255,255,255,.75);
-
-    font-size:.95rem;
-
-    font-weight:500;
-
-}
-
-/* ==================================================
-   9. Hero Visual
-================================================== */
-
-.tss-hero-visual{
+.tss-hero-card{
 
     position:relative;
 
     overflow:hidden;
 
-    width: 100%;
-    
-    max-width: 520px;
-    
-    margin-left: auto;
+    padding:2.5rem;
 
-    display:flex;
+    border-radius:32px;
 
-    justify-content:center;
+    border:1px solid
+        rgba(255,255,255,.35);
 
-    align-items:center;
+    background:
 
-    min-height:420px;
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,.82),
+            rgba(248,251,255,.92)
+        );
 
-    border-radius:24px;
+    backdrop-filter:
 
-    background:linear-gradient(
-    135deg,
-    #eef6ff 0%,
-    #dbeafe 50%,
-    #bfdbfe 100%
-);
+        blur(24px);
+
+    -webkit-backdrop-filter:
+
+        blur(24px);
+
+    box-shadow:
+
+        0 24px 60px
+        rgba(15,23,42,.08);
+
+    transition:
+
+        transform .45s ease,
+
+        box-shadow .45s ease,
+
+        border-color .35s ease;
 
 }
 
-/* ==================================================
-   10. Responsive
-================================================== */
+.tss-hero-card:hover{
 
-@media (max-width:768px){
+    transform:
 
-    .tss-hero{
+        translateY(-8px);
 
-        padding:4rem 0;
+    border-color:
+
+        rgba(37,99,235,.22);
+
+    box-shadow:
+
+        0 36px 80px
+        rgba(37,99,235,.16);
+
+}
+
+.tss-hero-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            rgba(37,99,235,.05),
+
+            transparent 60%
+
+        );
+
+    pointer-events:none;
+
+}
+
+/*=========================================
+  Card Label
+=========================================*/
+
+.tss-card-label{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        .45rem
+
+        .95rem;
+
+    margin-bottom:1.5rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(37,99,235,.10);
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+    letter-spacing:.08em;
+
+    text-transform:uppercase;
+
+}
+
+/*=========================================
+  Card Title
+=========================================*/
+
+.tss-card-title{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+
+            1.8rem,
+
+            2.2vw,
+
+            2.4rem
+
+        );
+
+    line-height:1.2;
+
+    font-weight:800;
+
+}
+
+/*=========================================
+  Card Description
+=========================================*/
+
+.tss-card-description{
+
+    margin-top:1.4rem;
+
+    margin-bottom:2rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    line-height:1.85;
+
+    font-size:1rem;
+
+}
+
+/*=========================================
+  Read More
+=========================================*/
+
+.tss-read-more{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:.55rem;
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:
+
+        gap .25s ease,
+
+        color .25s ease;
+
+}
+
+.tss-read-more:hover{
+
+    gap:.9rem;
+
+}
+
+/*=========================================
+  Stats Grid
+=========================================*/
+
+.tss-hero-stats{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+
+            3,
+
+            1fr
+
+        );
+
+    gap:1.25rem;
+
+}
+
+/*=========================================
+  Stat Card
+=========================================*/
+
+.tss-stat-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-height:130px;
+
+    padding:1.75rem;
+
+    border-radius:24px;
+
+    border:1px solid
+        rgba(15,23,42,.06);
+
+    background:#ffffff;
+
+    box-shadow:
+
+        0 18px 42px
+        rgba(15,23,42,.05);
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease,
+
+        border-color .35s ease;
+
+}
+
+.tss-stat-card:hover{
+
+    transform:
+
+        translateY(-6px);
+
+    border-color:
+
+        rgba(37,99,235,.22);
+
+    box-shadow:
+
+        0 28px 60px
+        rgba(37,99,235,.14);
+
+}
+
+.tss-stat-card strong{
+
+    display:block;
+
+    margin-bottom:.6rem;
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:
+
+        clamp(
+
+            1.9rem,
+
+            2vw,
+
+            2.4rem
+
+        );
+
+    line-height:1;
+
+    font-weight:800;
+
+}
+
+.tss-stat-card span{
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:.95rem;
+
+    font-weight:600;
+
+}
+
+/*=========================================
+  Focus States
+=========================================*/
+
+.tss-btn:focus-visible,
+
+.tss-read-more:focus-visible{
+
+    outline:3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+.tss-hero a:focus-visible{
+
+    border-radius:999px;
+
+}
+
+/*=========================================
+  Hover Micro Animations
+=========================================*/
+
+.tss-hero-card:hover
+.tss-card-title{
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+.tss-stat-card:hover strong{
+
+    transform:
+
+        scale(1.05);
+
+}
+
+.tss-stat-card strong{
+
+    transition:
+
+        transform .3s ease;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Hero
+Version  : 1.0.0
+Part     : 3 of 4
+==================================================*/
+
+/*=========================================
+  Large Desktop
+=========================================*/
+
+@media (min-width:1600px){
+
+    .tss-hero-layout{
+
+        gap:8rem;
 
     }
 
-    .tss-hero-grid{
+    .tss-hero-title{
+
+        max-width:11ch;
+
+    }
+
+}
+
+/*=========================================
+  Desktop
+=========================================*/
+
+@media (max-width:1280px){
+
+    .tss-hero-layout{
+
+        grid-template-columns:
+
+            minmax(0,1fr)
+
+            380px;
+
+        gap:4rem;
+
+    }
+
+}
+
+/*=========================================
+  Laptop
+=========================================*/
+
+@media (max-width:1100px){
+
+    .tss-hero-layout{
 
         grid-template-columns:1fr;
 
-        gap:3rem;
+        gap:4rem;
 
     }
 
     .tss-hero-content{
 
+        align-items:center;
+
         text-align:center;
 
-        align-items:center;
+    }
+
+    .tss-hero-title{
+
+        max-width:100%;
 
     }
 
     .tss-hero-description{
 
-        margin-left:auto;
-
-        margin-right:auto;
+        margin-inline:auto;
 
     }
 
-    .tss-hero-stats{
+    .tss-hero-actions{
 
         justify-content:center;
 
     }
 
-}
+    .tss-hero-features{
 
-.tss-hero-placeholder{
+        width:100%;
 
-    display:flex;
+        justify-items:center;
 
-    align-items:center;
+    }
 
-    justify-content:center;
+    .tss-hero-showcase{
 
-    width:180px;
+        max-width:760px;
 
-    height:180px;
+        width:100%;
 
-    border-radius:50%;
+        margin-inline:auto;
 
-    background:#ffffff;
-
-    font-size:6rem;
-
-    box-shadow:var(--tss-shadow-md);
+    }
 
 }
 
-/* ==================================================
-   11. Book Card
-================================================== */
+/*=========================================
+  Tablet
+=========================================*/
 
-.tss-book-card{
+@media (max-width:992px){
+
+    .tss-hero{
+
+        padding-block:
+
+            clamp(
+
+                5rem,
+
+                8vw,
+
+                6rem
+
+            );
+
+    }
+
+    .tss-hero-layout{
+
+        gap:3rem;
+
+    }
+
+    .tss-hero-title{
+
+        font-size:
+
+            clamp(
+
+                2.8rem,
+
+                8vw,
+
+                4.4rem
+
+            );
+
+    }
+
+    .tss-hero-description{
+
+        font-size:1.05rem;
+
+    }
+
+    .tss-hero-card{
+
+        padding:2rem;
+
+    }
+
+    .tss-card-title{
+
+        font-size:2rem;
+
+    }
+
+}
+
+/*=========================================
+  Small Tablet
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-hero{
+
+        text-align:center;
+
+    }
+
+    .tss-hero-badge{
+
+        margin-inline:auto;
+
+    }
+
+    .tss-hero-content{
+
+        align-items:center;
+
+    }
+
+    .tss-hero-title{
+
+        max-width:none;
+
+    }
+
+    .tss-hero-description{
+
+        max-width:42rem;
+
+    }
+
+    .tss-hero-actions{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .tss-btn{
+
+        width:100%;
+
+        max-width:340px;
+
+    }
+
+    .tss-hero-features{
+
+        grid-template-columns:1fr;
+
+        justify-items:start;
+
+        width:100%;
+
+        max-width:340px;
+
+        margin-inline:auto;
+
+    }
+
+    .tss-hero-stats{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+}
+
+/*=========================================
+  Mobile
+=========================================*/
+
+@media (max-width:576px){
+
+    .tss-hero{
+
+        padding-block:4.5rem;
+
+    }
+
+    .tss-hero-title{
+
+        font-size:
+
+            clamp(
+
+                2.3rem,
+
+                11vw,
+
+                3.2rem
+
+            );
+
+    }
+
+    .tss-hero-description{
+
+        margin-top:1.5rem;
+
+        font-size:1rem;
+
+        line-height:1.75;
+
+    }
+
+    .tss-hero-card{
+
+        padding:1.6rem;
+
+        border-radius:24px;
+
+    }
+
+    .tss-card-title{
+
+        font-size:1.6rem;
+
+    }
+
+    .tss-card-description{
+
+        font-size:.95rem;
+
+    }
+
+    .tss-hero-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-stat-card{
+
+        min-height:110px;
+
+    }
+
+    .tss-stat-card strong{
+
+        font-size:2rem;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-hero-title{
+
+        font-size:2rem;
+
+    }
+
+    .tss-btn{
+
+        min-height:50px;
+
+        padding-inline:1.5rem;
+
+    }
+
+    .tss-hero-card{
+
+        padding:1.4rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Hero
+Version  : 1.0.0
+Part     : 4 of 4
+==================================================*/
+
+/*=========================================
+  Decorative Elements
+=========================================*/
+
+.tss-hero .tss-section-inner{
 
     position:relative;
 
-    padding:48px;
+    z-index:2;
 
-    border-radius:32px;
+}
 
-    background:#ffffff;
+.tss-hero-content>*{
 
-    box-shadow:
-        0 30px 70px rgba(15,23,42,.18);
+    position:relative;
+
+    z-index:2;
+
+}
+
+.tss-hero-showcase>*{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/*=========================================
+  Hero Entrance Animation
+=========================================*/
+
+@keyframes tssHeroFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(24px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-hero-badge{
+
+    animation:
+
+        tssHeroFadeUp .55s ease both;
+
+}
+
+.tss-hero-title{
+
+    animation:
+
+        tssHeroFadeUp .70s ease both;
+
+}
+
+.tss-hero-description{
+
+    animation:
+
+        tssHeroFadeUp .85s ease both;
+
+}
+
+.tss-hero-actions{
+
+    animation:
+
+        tssHeroFadeUp 1s ease both;
+
+}
+
+.tss-hero-features{
+
+    animation:
+
+        tssHeroFadeUp 1.15s ease both;
+
+}
+
+.tss-hero-card{
+
+    animation:
+
+        tssHeroFadeUp .85s ease both;
+
+}
+
+.tss-stat-card:nth-child(1){
+
+    animation:
+
+        tssHeroFadeUp 1s ease both;
+
+}
+
+.tss-stat-card:nth-child(2){
+
+    animation:
+
+        tssHeroFadeUp 1.1s ease both;
+
+}
+
+.tss-stat-card:nth-child(3){
+
+    animation:
+
+        tssHeroFadeUp 1.2s ease both;
+
+}
+
+/*=========================================
+  Hover Polish
+=========================================*/
+
+.tss-btn-primary{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.tss-btn-primary::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+
+            120deg,
+
+            transparent,
+
+            rgba(255,255,255,.28),
+
+            transparent
+
+        );
+
+    transform:
+
+        translateX(-120%);
 
     transition:
-        transform .35s ease,
-        box-shadow .35s ease;
+
+        transform .75s ease;
 
 }
 
-.tss-book-card:hover{
+.tss-btn-primary:hover::before{
 
-    transform:translateY(-10px);
+    transform:
 
-    box-shadow:
-        0 45px 90px rgba(15,23,42,.24);
-
-}
-
-.tss-book-icon{
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    width:96px;
-
-    height:96px;
-
-    margin:0 auto 1.5rem;
-
-    border-radius:20px;
-
-    background:linear-gradient(
-        135deg,
-        #2563eb,
-        #60a5fa
-    );
-
-    font-size:3rem;
+        translateX(120%);
 
 }
 
+.tss-hero-card{
 
-.tss-book-card h3{
-
-    margin:0;
-
-    font-size:1.5rem;
-
-    color:var(--tss-text);
+    isolation:isolate;
 
 }
 
-.tss-book-card p{
-
-    margin-top:.75rem;
-
-    color:var(--tss-text-light);
-
-    line-height:1.7;
-
-}
-
-/* ==================================================
-   12. Floating Animation
-================================================== */
-
-.tss-book-card{
-
-    animation:tssHeroFloat 6s ease-in-out infinite;
-
-}
-
-@keyframes tssHeroFloat{
-
-    0%{
-
-        transform:translateY(0);
-
-    }
-
-    50%{
-
-        transform:translateY(-12px);
-
-    }
-
-    100%{
-
-        transform:translateY(0);
-
-    }
-
-}
-
-/* ==================================================
-   13. Decorative Background Shapes
-================================================== */
-
-.tss-hero-visual::before{
+.tss-hero-card::after{
 
     content:"";
 
     position:absolute;
 
-    width:260px;
+    inset:-1px;
 
-    height:260px;
+    border-radius:inherit;
 
-    border-radius:50%;
+    background:
 
-    background:rgba(37,99,235,.12);
+        linear-gradient(
 
-    top:-80px;
+            135deg,
 
-    left:-80px;
+            rgba(255,255,255,.35),
 
-    filter:blur(8px);
+            transparent,
+
+            rgba(37,99,235,.08)
+
+        );
+
+    opacity:0;
+
+    transition:
+
+        opacity .35s ease;
+
+    pointer-events:none;
 
 }
 
-.tss-hero-visual::after{
+.tss-hero-card:hover::after{
+
+    opacity:1;
+
+}
+
+.tss-stat-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.tss-stat-card::before{
 
     content:"";
 
     position:absolute;
 
-    width:180px;
+    inset:0;
 
-    height:180px;
+    background:
 
-    border-radius:50%;
+        linear-gradient(
 
-    background:rgba(96,165,250,.18);
+            180deg,
 
-    bottom:-50px;
+            rgba(37,99,235,.04),
 
-    right:-40px;
+            transparent
 
-    filter:blur(10px);
+        );
+
+    opacity:0;
+
+    transition:
+
+        opacity .30s ease;
 
 }
+
+.tss-stat-card:hover::before{
+
+    opacity:1;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-btn:focus-visible,
+
+.tss-read-more:focus-visible{
+
+    outline:3px solid
+
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+.tss-hero a{
+
+    -webkit-tap-highlight-color:
+
+        transparent;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-hero *,
+
+    .tss-hero::before,
+
+    .tss-hero::after,
+
+    .tss-btn,
+
+    .tss-hero-card,
+
+    .tss-stat-card{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-btn:hover,
+
+    .tss-hero-card:hover,
+
+    .tss-stat-card:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-hero{
+
+        background:#ffffff !important;
+
+    }
+
+    .tss-hero::before,
+
+    .tss-hero::after{
+
+        display:none;
+
+    }
+
+    .tss-hero-actions,
+
+    .tss-hero-features{
+
+        display:none;
+
+    }
+
+    .tss-hero-layout{
+
+        display:block;
+
+    }
+
+    .tss-hero-card{
+
+        margin-top:2rem;
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+        background:#ffffff;
+
+        backdrop-filter:none;
+
+    }
+
+    .tss-stat-card{
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Hero Stylesheet v1.0.0
+==================================================*/

@@ -1,0 +1,154 @@
+<!--==================================================
+TopperSocialSciencePro
+Search Overlay
+Version : 1.0.0
+===================================================-->
+
+<div
+    class="tss-search-overlay"
+    id="search-overlay"
+    aria-hidden="true">
+
+    <div class="tss-search-backdrop"></div>
+
+    <div
+        class="tss-search-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tss-search-title">
+
+        <!--==================================
+            Header
+        ===================================-->
+
+        <header class="tss-search-header">
+
+            <h2
+                class="tss-search-title"
+                id="tss-search-title">
+
+                Search Articles
+
+            </h2>
+
+            <button
+                class="tss-search-close"
+                type="button"
+                aria-label="Close Search">
+
+                ✕
+
+            </button>
+
+        </header>
+
+        <!--==================================
+            Search Form
+        ===================================-->
+
+        <form
+            class="tss-search-form"
+            action="/search"
+            method="get">
+
+            <div class="tss-search-input-wrapper">
+
+                <span
+                    class="tss-search-icon"
+                    aria-hidden="true">
+
+                    🔍
+
+                </span>
+
+                <input
+                    class="tss-search-input"
+                    type="search"
+                    name="q"
+                    placeholder="Search notes, MCQs, maps, sample papers..."
+                    autocomplete="off"
+                    spellcheck="false"
+                    autofocus
+                    required>
+
+                <button
+                    class="tss-search-submit tss-btn tss-btn-primary"
+                    type="submit">
+
+                    Search
+
+                </button>
+
+            </div>
+
+        </form>
+
+        <!--==================================
+            Popular Searches
+        ===================================-->
+
+        <section class="tss-search-tags">
+
+            <h3>
+
+                Popular Searches
+
+            </h3>
+
+            <div class="tss-search-tag-list">
+
+                <a href="/search?q=History">
+
+                    History
+
+                </a>
+
+                <a href="/search?q=Geography">
+
+                    Geography
+
+                </a>
+
+                <a href="/search?q=Civics">
+
+                    Civics
+
+                </a>
+
+                <a href="/search?q=Economics">
+
+                    Economics
+
+                </a>
+
+                <a href="/search?q=MCQ">
+
+                    MCQs
+
+                </a>
+
+                <a href="/search?q=Sample+Paper">
+
+                    Sample Papers
+
+                </a>
+
+                <a href="/search?q=Maps">
+
+                    Maps
+
+                </a>
+
+                <a href="/search?q=Revision">
+
+                    Revision Notes
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</div>

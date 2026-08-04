@@ -1,149 +1,152 @@
-/* =====================================================
-   TOPPER'S SOCIAL SCIENCE
-   Study Resources
-===================================================== */
+/*==================================================
+TopperSocialSciencePro
+Homepage : Study Resources
+Version  : 1.0.0
+Part     : 1 of 4
+==================================================*/
 
-:root{
-
-    --tss-primary:#2563eb;
-    --tss-primary-light:#60a5fa;
-
-    --tss-text:#1e293b;
-    --tss-text-light:#64748b;
-
-    --tss-bg:#f8fbff;
-
-    --tss-white:#ffffff;
-
-    --tss-border:#e2e8f0;
-
-    --tss-shadow-sm:0 4px 14px rgba(37,99,235,.08);
-
-    --tss-shadow-lg:0 20px 50px rgba(37,99,235,.15);
-
-}
-
-*{
-
-    margin:0;
-
-    padding:0;
-
-    box-sizing:border-box;
-
-}
-
-body{
-
-    background:var(--tss-bg);
-
-    font-family:system-ui,sans-serif;
-
-}
+/*=========================================
+  Section
+=========================================*/
 
 .tss-study-resources{
 
-    padding:90px 0;
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f7fbff 100%
+        );
 
 }
 
-.tss-container{
+.tss-study-resources::before{
 
-    width:min(1200px,92%);
+    content:"";
 
-    margin:auto;
+    position:absolute;
 
-}
+    top:-180px;
 
-/* =========================================
-   Section Header
-========================================= */
+    right:-180px;
 
-.tss-section-header{
+    width:460px;
 
-    text-align:center;
+    height:460px;
 
-    margin-bottom:70px;
+    border-radius:50%;
 
-}
+    background:
+        radial-gradient(
+            circle,
+            rgba(37,99,235,.06),
+            transparent 72%
+        );
 
-.tss-section-badge{
-
-    display:inline-flex;
-
-    align-items:center;
-
-    gap:.5rem;
-
-    padding:.7rem 1.3rem;
-
-    border-radius:999px;
-
-    background:#eff6ff;
-
-    color:var(--tss-primary);
-
-    font-weight:700;
+    pointer-events:none;
 
 }
 
-.tss-section-title{
+.tss-study-resources::after{
 
-    margin-top:1.3rem;
+    content:"";
 
-    font-size:3.3rem;
+    position:absolute;
 
-    color:var(--tss-text);
+    left:-180px;
+
+    bottom:-180px;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.05),
+            transparent 72%
+        );
 
 }
 
-.tss-section-description{
-
-    max-width:700px;
-
-    margin:1.5rem auto 0;
-
-    color:var(--tss-text-light);
-
-    line-height:1.8;
-
-    font-size:1.08rem;
-
-}
-
-/* =========================================
-   Resource Grid
-========================================= */
+/*=========================================
+  Grid
+=========================================*/
 
 .tss-resource-grid{
 
-    display:grid;
+    position:relative;
 
-    grid-template-columns:repeat(3,1fr);
-
-    gap:2rem;
-
-}
-
-/* =========================================
-   Resource Grid
-========================================= */
-
-.tss-resource-grid{
+    z-index:2;
 
     display:grid;
 
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0,1fr)
+        );
 
-    gap:2rem;
+    gap:
+        clamp(
+            1.5rem,
+            2vw,
+            2.25rem
+        );
 
 }
 
-/* =========================================
-   Resource Card
-========================================= */
+/*=========================================
+  Card
+=========================================*/
 
 .tss-resource-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:28px;
+
+    background:#ffffff;
+
+    border:
+        1px solid
+        rgba(15,23,42,.08);
+
+    box-shadow:
+        0 18px 48px
+        rgba(15,23,42,.06);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+}
+
+.tss-resource-card:hover{
+
+    transform:
+        translateY(-10px);
+
+    border-color:
+        rgba(37,99,235,.22);
+
+    box-shadow:
+        0 34px 70px
+        rgba(37,99,235,.14);
+
+}
+
+.tss-resource-link{
 
     display:flex;
 
@@ -151,150 +154,647 @@ body{
 
     align-items:flex-start;
 
-    text-decoration:none;
-
-    background:var(--tss-white);
-
-    border:1px solid rgba(37,99,235,.08);
-
-    border-radius:24px;
+    height:100%;
 
     padding:2rem;
 
-    box-shadow:var(--tss-shadow-sm);
+    color:inherit;
 
-    transition:
-        transform .35s ease,
-        box-shadow .35s ease;
-
-    position:relative;
-
-    overflow:hidden;
+    text-decoration:none;
 
 }
 
-.tss-resource-card:hover{
-
-    transform:translateY(-10px);
-
-    box-shadow:var(--tss-shadow-lg);
-
-}
-
-/* =========================================
-   Resource Link
-========================================= */
-
-.tss-resource-link{
-
-    margin-top:auto;
-
-    display:inline-flex;
-
-    align-items:center;
-
-    gap:.4rem;
-
-    color:var(--tss-primary);
-
-    font-weight:700;
-
-    transition:
-        gap .3s ease,
-        transform .3s ease;
-
-}
-
-.tss-resource-card:hover .tss-resource-link{
-
-    gap:.7rem;
-
-    transform:translateX(4px);
-
-}
-
-/* =========================================
-   Resource Icon
-========================================= */
+/*=========================================
+  Icon
+=========================================*/
 
 .tss-resource-icon{
+
+    display:grid;
+
+    place-items:center;
 
     width:72px;
 
     height:72px;
 
-    border-radius:20px;
+    margin-bottom:1.5rem;
 
-    display:flex;
+    border-radius:22px;
 
-    align-items:center;
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #3b82f6
+        );
 
-    justify-content:center;
+    color:#ffffff;
 
     font-size:2rem;
 
-    margin-bottom:1.5rem;
-
-    background:linear-gradient(
-        135deg,
-        #2563eb,
-        #60a5fa
-    );
-
-    color:#fff;
+    box-shadow:
+        0 18px 36px
+        rgba(37,99,235,.22);
 
     transition:
-        transform .35s ease,
-        box-shadow .35s ease;
-
-    box-shadow:0 12px 28px rgba(37,99,235,.18);
+        transform .35s ease;
 
 }
 
-.tss-resource-card:hover .tss-resource-icon{
+.tss-resource-card:hover
+.tss-resource-icon{
 
-    transform:rotate(-8deg) scale(1.12);
-
-}
-
-.tss-resource-card h3{
-
-    font-size:1.35rem;
-
-    color:var(--tss-text);
-
-    margin-bottom:.8rem;
-
-    transition:color .3s ease;
+    transform:
+        rotate(-6deg)
+        scale(1.08);
 
 }
 
-.tss-resource-card:hover h3{
+/*==================================================
+TopperSocialSciencePro
+Homepage : Study Resources
+Version  : 1.0.0
+Part     : 2 of 4
+==================================================*/
 
-    color:var(--tss-primary);
+/*=========================================
+  Title
+=========================================*/
+
+.tss-resource-title{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            1.35rem,
+            1.7vw,
+            1.75rem
+        );
+
+    font-weight:800;
+
+    line-height:1.3;
+
+    transition:
+
+        color .3s ease;
 
 }
 
-.tss-resource-card p{
+.tss-resource-card:hover
+.tss-resource-title{
 
-    color:var(--tss-text-light);
+    color:
 
-    line-height:1.7;
+        var(--tss-color-primary);
 
 }
 
-/* =========================================
-   Responsive
-========================================= */
+/*=========================================
+  Description
+=========================================*/
+
+.tss-resource-description{
+
+    margin-top:1rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    line-height:1.8;
+
+    flex:1;
+
+}
+
+/*=========================================
+  Accent Line
+=========================================*/
+
+.tss-resource-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:
+
+        transform .35s ease;
+
+}
+
+.tss-resource-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+/*=========================================
+  Glass Overlay
+=========================================*/
+
+.tss-resource-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    background:
+
+        linear-gradient(
+
+            180deg,
+
+            rgba(255,255,255,.18),
+
+            transparent
+
+        );
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:
+
+        opacity .35s ease;
+
+}
+
+.tss-resource-card:hover::after{
+
+    opacity:1;
+
+}
+
+/*=========================================
+  Focus State
+=========================================*/
+
+.tss-resource-link:focus-visible{
+
+    outline:
+
+        3px solid
+
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+    border-radius:28px;
+
+}
+
+/*=========================================
+  Hover Polish
+=========================================*/
+
+.tss-resource-card:hover{
+
+    cursor:pointer;
+
+}
+
+.tss-resource-card:hover
+.tss-resource-description{
+
+    color:
+
+        var(--tss-color-text);
+
+}
+
+.tss-resource-card:hover
+.tss-resource-icon{
+
+    box-shadow:
+
+        0 24px 54px
+        rgba(37,99,235,.28);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Study Resources
+Version  : 1.0.0
+Part     : 3 of 4
+==================================================*/
+
+/*=========================================
+  Desktop
+=========================================*/
+
+@media (max-width:1280px){
+
+    .tss-resource-grid{
+
+        gap:2rem;
+
+    }
+
+}
+
+/*=========================================
+  Laptop
+=========================================*/
+
+@media (max-width:1100px){
+
+    .tss-resource-grid{
+
+        grid-template-columns:
+
+            repeat(
+                2,
+                minmax(0,1fr)
+            );
+
+    }
+
+}
+
+/*=========================================
+  Tablet
+=========================================*/
 
 @media (max-width:992px){
 
+    .tss-study-resources{
+
+        padding-block:
+
+            clamp(
+                4.5rem,
+                8vw,
+                6rem
+            );
+
+    }
+
+    .tss-resource-link{
+
+        padding:1.75rem;
+
+    }
+
+    .tss-resource-icon{
+
+        width:64px;
+
+        height:64px;
+
+        border-radius:20px;
+
+        font-size:1.7rem;
+
+    }
+
 }
+
+/*=========================================
+  Small Tablet
+=========================================*/
 
 @media (max-width:768px){
 
+    .tss-resource-grid{
+
+        grid-template-columns:1fr;
+
+        max-width:680px;
+
+        margin-inline:auto;
+
+    }
+
+    .tss-resource-link{
+
+        padding:1.5rem;
+
+    }
+
+    .tss-resource-title{
+
+        font-size:1.45rem;
+
+    }
+
+    .tss-resource-description{
+
+        font-size:.98rem;
+
+    }
+
 }
+
+/*=========================================
+  Mobile
+=========================================*/
 
 @media (max-width:576px){
 
+    .tss-study-resources{
+
+        padding-block:4rem;
+
+    }
+
+    .tss-resource-card{
+
+        border-radius:22px;
+
+    }
+
+    .tss-resource-link{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-resource-icon{
+
+        width:58px;
+
+        height:58px;
+
+        border-radius:18px;
+
+        font-size:1.5rem;
+
+    }
+
+    .tss-resource-title{
+
+        font-size:1.28rem;
+
+    }
+
+    .tss-resource-description{
+
+        line-height:1.7;
+
+    }
+
 }
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-resource-link{
+
+        padding:1rem;
+
+    }
+
+    .tss-resource-title{
+
+        font-size:1.18rem;
+
+    }
+
+    .tss-resource-description{
+
+        font-size:.92rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Study Resources
+Version  : 1.0.0
+Part     : 4 of 4
+==================================================*/
+
+/*=========================================
+  Section Heading
+=========================================*/
+
+.tss-study-resources
+.tss-section-heading{
+
+    margin-bottom:
+
+        clamp(
+            2.5rem,
+            5vw,
+            4rem
+        );
+
+}
+
+/*=========================================
+  Entrance Animation
+=========================================*/
+
+@keyframes tssResourceFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-resource-card{
+
+    animation:
+
+        tssResourceFadeUp
+        .7s ease both;
+
+}
+
+.tss-resource-card:nth-child(2){
+
+    animation-delay:.08s;
+
+}
+
+.tss-resource-card:nth-child(3){
+
+    animation-delay:.16s;
+
+}
+
+.tss-resource-card:nth-child(4){
+
+    animation-delay:.24s;
+
+}
+
+.tss-resource-card:nth-child(5){
+
+    animation-delay:.32s;
+
+}
+
+.tss-resource-card:nth-child(6){
+
+    animation-delay:.40s;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-resource-link:focus-visible{
+
+    outline:
+
+        3px solid
+
+        rgba(37,99,235,.35);
+
+    outline-offset:5px;
+
+}
+
+.tss-resource-icon{
+
+    user-select:none;
+
+    -webkit-user-select:none;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-resource-card,
+
+    .tss-resource-icon,
+
+    .tss-resource-card::before,
+
+    .tss-resource-card::after,
+
+    .tss-resource-title{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-resource-card:hover{
+
+        transform:none;
+
+    }
+
+    .tss-resource-card:hover
+    .tss-resource-icon{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-study-resources{
+
+        background:#ffffff !important;
+
+    }
+
+    .tss-study-resources::before,
+
+    .tss-study-resources::after{
+
+        display:none;
+
+    }
+
+    .tss-resource-grid{
+
+        display:block;
+
+    }
+
+    .tss-resource-card{
+
+        margin-bottom:2rem;
+
+        break-inside:avoid;
+
+        page-break-inside:avoid;
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Study Resources Stylesheet v1.0.0
+==================================================*/

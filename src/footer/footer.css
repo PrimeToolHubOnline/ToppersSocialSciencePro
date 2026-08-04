@@ -1,0 +1,781 @@
+/*==================================================
+TopperSocialSciencePro
+Global Footer
+Version : 1.0.0
+Part    : 1 of 4
+==================================================*/
+
+/*=========================================
+  Footer
+=========================================*/
+
+.tss-footer{
+
+    position:relative;
+
+    margin-top:
+
+        clamp(
+            5rem,
+            8vw,
+            8rem
+        );
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #0f172a,
+            #111827
+        );
+
+    color:
+
+        rgba(255,255,255,.82);
+
+    overflow:hidden;
+
+}
+
+/*=========================================
+  Main Footer
+=========================================*/
+
+.tss-footer-main{
+
+    padding:
+
+        clamp(
+            4rem,
+            6vw,
+            6rem
+        )
+        0;
+
+}
+
+.tss-footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+        1.5fr
+        repeat(3,1fr);
+
+    gap:
+
+        clamp(
+            2rem,
+            4vw,
+            4rem
+        );
+
+    align-items:start;
+
+}
+
+/*=========================================
+  Brand
+=========================================*/
+
+.tss-footer-brand{
+
+    max-width:420px;
+
+}
+
+.tss-footer-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    margin-bottom:1.5rem;
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+}
+
+.tss-footer-logo-icon{
+
+    display:grid;
+
+    place-items:center;
+
+    width:64px;
+
+    height:64px;
+
+    border-radius:18px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #3b82f6
+        );
+
+    font-size:1.75rem;
+
+    box-shadow:
+
+        0 16px 40px
+        rgba(37,99,235,.35);
+
+}
+
+.tss-footer-logo strong{
+
+    display:block;
+
+    font-size:1.35rem;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+}
+
+.tss-footer-logo small{
+
+    display:block;
+
+    margin-top:.35rem;
+
+    color:
+
+        rgba(255,255,255,.65);
+
+    font-size:.9rem;
+
+}
+
+.tss-footer-brand p{
+
+    margin:0;
+
+    line-height:1.9;
+
+    color:
+
+        rgba(255,255,255,.72);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Global Footer
+Version : 1.0.0
+Part    : 2 of 4
+==================================================*/
+
+/*=========================================
+  Footer Columns
+=========================================*/
+
+.tss-footer-grid section h3{
+
+    margin:0 0 1.5rem;
+
+    color:#ffffff;
+
+    font-size:1.2rem;
+
+    font-weight:800;
+
+    line-height:1.3;
+
+}
+
+.tss-footer-grid section ul{
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.tss-footer-grid section li{
+
+    margin:0;
+
+}
+
+.tss-footer-grid section li + li{
+
+    margin-top:.85rem;
+
+}
+
+.tss-footer-grid section a{
+
+    color:
+
+        rgba(255,255,255,.72);
+
+    text-decoration:none;
+
+    transition:
+
+        color .30s ease,
+
+        padding-left .30s ease;
+
+}
+
+.tss-footer-grid section a:hover{
+
+    color:#ffffff;
+
+    padding-left:.35rem;
+
+}
+
+/*=========================================
+  Social Links
+=========================================*/
+
+.tss-footer-social{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.75rem;
+
+    margin-top:2rem;
+
+}
+
+.tss-footer-social a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-width:44px;
+
+    min-height:44px;
+
+    padding:
+
+        .75rem
+        1rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(255,255,255,.08);
+
+    color:#ffffff;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:
+
+        background .30s ease,
+
+        transform .30s ease,
+
+        box-shadow .30s ease;
+
+}
+
+.tss-footer-social a:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    transform:
+
+        translateY(-3px);
+
+    box-shadow:
+
+        0 14px 32px
+        rgba(37,99,235,.30);
+
+}
+
+/*=========================================
+  Newsletter
+=========================================*/
+
+.tss-footer-newsletter{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1rem;
+
+    margin-top:1.25rem;
+
+}
+
+.tss-footer-newsletter input{
+
+    width:100%;
+
+    min-height:56px;
+
+    padding:
+
+        0 1rem;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:
+
+        rgba(255,255,255,.10);
+
+    color:#ffffff;
+
+    font-size:1rem;
+
+}
+
+.tss-footer-newsletter input::placeholder{
+
+    color:
+
+        rgba(255,255,255,.55);
+
+}
+
+.tss-footer-newsletter input:focus{
+
+    outline:none;
+
+    box-shadow:
+
+        0 0 0 4px
+        rgba(37,99,235,.28);
+
+}
+
+.tss-footer-newsletter
+.tss-btn{
+
+    width:100%;
+
+    min-height:56px;
+
+    border-radius:16px;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Global Footer
+Version : 1.0.0
+Part    : 3 of 4
+==================================================*/
+
+/*=========================================
+  Bottom Footer
+=========================================*/
+
+.tss-footer-bottom{
+
+    border-top:
+
+        1px solid
+        rgba(255,255,255,.08);
+
+    padding:
+
+        1.5rem 0;
+
+}
+
+.tss-footer-bottom-inner{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:2rem;
+
+    flex-wrap:wrap;
+
+}
+
+.tss-footer-bottom p{
+
+    margin:0;
+
+    color:
+
+        rgba(255,255,255,.65);
+
+    font-size:.95rem;
+
+}
+
+.tss-footer-bottom nav{
+
+    display:flex;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:1.5rem;
+
+}
+
+.tss-footer-bottom nav a{
+
+    color:
+
+        rgba(255,255,255,.70);
+
+    text-decoration:none;
+
+    font-size:.95rem;
+
+    transition:
+
+        color .30s ease;
+
+}
+
+.tss-footer-bottom nav a:hover{
+
+    color:#ffffff;
+
+}
+
+/*=========================================
+  Back To Top
+=========================================*/
+
+.tss-back-to-top{
+
+    position:fixed;
+
+    right:2rem;
+
+    bottom:2rem;
+
+    display:grid;
+
+    place-items:center;
+
+    width:56px;
+
+    height:56px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #3b82f6
+        );
+
+    color:#ffffff;
+
+    font-size:1.25rem;
+
+    cursor:pointer;
+
+    box-shadow:
+
+        0 18px 40px
+        rgba(37,99,235,.30);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:
+
+        translateY(16px);
+
+    transition:
+
+        opacity .30s ease,
+
+        visibility .30s ease,
+
+        transform .30s ease,
+
+        box-shadow .30s ease;
+
+    z-index:999;
+
+}
+
+.tss-back-to-top.is-visible{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:
+
+        translateY(0);
+
+}
+
+.tss-back-to-top:hover{
+
+    transform:
+
+        translateY(-4px);
+
+    box-shadow:
+
+        0 24px 50px
+        rgba(37,99,235,.38);
+
+}
+
+/*=========================================
+  Responsive
+=========================================*/
+
+@media (max-width:992px){
+
+    .tss-footer-grid{
+
+        grid-template-columns:
+
+            repeat(
+                2,
+                minmax(0,1fr)
+            );
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .tss-footer-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-footer-bottom-inner{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .tss-footer-main{
+
+        padding:4rem 0;
+
+    }
+
+    .tss-back-to-top{
+
+        right:1rem;
+
+        bottom:1rem;
+
+        width:50px;
+
+        height:50px;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Global Footer
+Version : 1.0.0
+Part    : 4 of 4
+==================================================*/
+
+/*=========================================
+  Entrance Animation
+=========================================*/
+
+@keyframes tssFooterFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(32px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+.tss-footer-grid > section{
+
+    animation:
+
+        tssFooterFadeUp
+        .70s ease both;
+
+}
+
+.tss-footer-grid > section:nth-child(2){
+
+    animation-delay:.08s;
+
+}
+
+.tss-footer-grid > section:nth-child(3){
+
+    animation-delay:.16s;
+
+}
+
+.tss-footer-grid > section:nth-child(4){
+
+    animation-delay:.24s;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-footer a:focus-visible,
+
+.tss-footer button:focus-visible,
+
+.tss-footer input:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(255,255,255,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-footer *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+    .tss-back-to-top:hover,
+
+    .tss-footer-social a:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-footer{
+
+        background:#ffffff !important;
+
+        color:#000000 !important;
+
+    }
+
+    .tss-footer-social,
+
+    .tss-footer-newsletter,
+
+    .tss-back-to-top{
+
+        display:none !important;
+
+    }
+
+    .tss-footer-grid{
+
+        display:block;
+
+    }
+
+    .tss-footer-grid section{
+
+        margin-bottom:2rem;
+
+        break-inside:avoid;
+
+        page-break-inside:avoid;
+
+    }
+
+    .tss-footer a,
+
+    .tss-footer p,
+
+    .tss-footer h3,
+
+    .tss-footer strong,
+
+    .tss-footer small{
+
+        color:#000000 !important;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Global Footer Stylesheet v1.0.0
+==================================================*/

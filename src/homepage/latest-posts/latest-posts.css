@@ -1,137 +1,253 @@
 /*==================================================
 TopperSocialSciencePro
 Homepage : Latest Posts
-Version : 1.0.0
+Version  : 1.0.0
+Part     : 1 of 4
 ==================================================*/
 
 /*=========================================
-  Section
+  Latest Posts Section
 =========================================*/
 
 .tss-latest-posts{
 
-    padding:100px 0;
-
-    background:linear-gradient(
-        to bottom,
-        #ffffff,
-        #f8fbff
-    );
-
-}
-
-/*=========================================
-  Posts Grid
-=========================================*/
-
-.tss-posts-grid{
-
-    display:grid;
-
-    grid-template-columns:repeat(3,minmax(0,1fr));
-
-    gap:32px;
-
-}
-
-/*=========================================
-  Post Card
-=========================================*/
-
-.tss-post-card{
-
-    height:100%;
-
-}
-
-.tss-post-link{
-
-    display:flex;
-
-    flex-direction:column;
-
-    height:100%;
-
-    text-decoration:none;
-
-    background:#ffffff;
-
-    border:1px solid rgba(37,99,235,.08);
-
-    border-radius:24px;
+    position:relative;
 
     overflow:hidden;
 
+    background:
+
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f8fbff 100%
+        );
+
+}
+
+.tss-latest-posts::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-180px;
+
+    left:-180px;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(37,99,235,.06),
+            transparent 72%
+        );
+
+    pointer-events:none;
+
+}
+
+.tss-latest-posts::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-220px;
+
+    bottom:-220px;
+
+    width:520px;
+
+    height:520px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.05),
+            transparent 72%
+        );
+
+}
+
+/*=========================================
+  Grid
+=========================================*/
+
+.tss-latest-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+            3,
+            minmax(0,1fr)
+        );
+
+    gap:
+
+        clamp(
+            1.75rem,
+            2vw,
+            2.5rem
+        );
+
+}
+
+/*=========================================
+  Card
+=========================================*/
+
+.tss-latest-card{
+
+    height:100%;
+
+    overflow:hidden;
+
+    border-radius:28px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
     box-shadow:
-        0 12px 30px rgba(15,23,42,.06);
+
+        0 18px 48px
+        rgba(15,23,42,.06);
 
     transition:
+
         transform .35s ease,
         box-shadow .35s ease,
         border-color .35s ease;
 
 }
 
-.tss-post-link:hover{
+.tss-latest-card:hover{
 
-    transform:translateY(-8px);
+    transform:
 
-    border-color:#2563eb;
+        translateY(-10px);
+
+    border-color:
+
+        rgba(37,99,235,.22);
 
     box-shadow:
-        0 24px 60px rgba(37,99,235,.16);
+
+        0 34px 70px
+        rgba(37,99,235,.14);
 
 }
 
-.tss-post-link:focus-visible{
+.tss-card-link{
 
-    outline:3px solid #2563eb;
+    display:flex;
 
-    outline-offset:5px;
+    flex-direction:column;
+
+    height:100%;
+
+    color:inherit;
+
+    text-decoration:none;
 
 }
 
 /*=========================================
-  Thumbnail
+  Image
 =========================================*/
 
-.tss-post-image{
+.tss-card-media{
 
-    aspect-ratio:3/2;
+    position:relative;
 
     overflow:hidden;
 
-    background:#f3f4f6;
+    aspect-ratio:16/10;
+
+    background:#eef4fb;
 
 }
 
-.tss-post-thumbnail{
+.tss-card-image{
 
     width:100%;
 
     height:100%;
 
+    display:block;
+
     object-fit:cover;
 
     transition:
-        transform .45s ease,
-        filter .45s ease;
+
+        transform .55s ease;
 
 }
 
-.tss-post-link:hover .tss-post-thumbnail{
+.tss-latest-card:hover
+.tss-card-image{
 
-    transform:scale(1.08);
+    transform:
 
-    filter:brightness(1.05);
+        scale(1.08);
+
+}
+
+.tss-card-media::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(15,23,42,.18)
+        );
+
+    opacity:0;
+
+    transition:
+
+        opacity .35s ease;
+
+}
+
+.tss-latest-card:hover
+.tss-card-media::after{
+
+    opacity:1;
 
 }
 
 /*=========================================
-  Content
+  Body
 =========================================*/
 
-.tss-post-content{
+.tss-card-body{
 
     display:flex;
 
@@ -139,43 +255,48 @@ Version : 1.0.0
 
     flex:1;
 
-    padding:28px;
+    padding:
+
+        1.75rem;
 
 }
 
-.tss-post-body{
-
-    flex:1;
-
-}
+/*==================================================
+TopperSocialSciencePro
+Homepage : Latest Posts
+Version  : 1.0.0
+Part     : 2 of 4
+==================================================*/
 
 /*=========================================
   Category
 =========================================*/
 
-.tss-post-category{
+.tss-latest-card .tss-post-category{
 
     display:inline-flex;
 
     align-items:center;
 
-    padding:8px 14px;
+    align-self:flex-start;
 
-    margin-bottom:18px;
+    padding:.45rem .9rem;
+
+    margin-bottom:1rem;
 
     border-radius:999px;
 
-    background:#eff6ff;
+    background:rgba(37,99,235,.08);
 
-    color:#2563eb;
+    color:var(--tss-color-primary);
 
-    font-size:.82rem;
+    font-size:.75rem;
 
     font-weight:700;
 
-    text-transform:uppercase;
+    letter-spacing:.08em;
 
-    letter-spacing:.4px;
+    text-transform:uppercase;
 
 }
 
@@ -183,21 +304,26 @@ Version : 1.0.0
   Title
 =========================================*/
 
-.tss-post-title{
+.tss-latest-card .tss-post-title{
 
-    margin-bottom:16px;
+    margin:0;
 
-}
+    color:var(--tss-color-heading);
 
-.tss-post-title span{
+    font-size:clamp(1.35rem,1.6vw,1.7rem);
+
+    font-weight:800;
+
+    line-height:1.35;
 
     transition:color .3s ease;
 
 }
 
-.tss-post-link:hover .tss-post-title span{
+.tss-latest-card:hover
+.tss-post-title{
 
-    color:#2563eb;
+    color:var(--tss-color-primary);
 
 }
 
@@ -205,9 +331,15 @@ Version : 1.0.0
   Excerpt
 =========================================*/
 
-.tss-post-excerpt{
+.tss-latest-card .tss-post-excerpt{
 
-    margin:0;
+    margin-top:1rem;
+
+    color:var(--tss-color-muted);
+
+    line-height:1.8;
+
+    flex:1;
 
 }
 
@@ -215,84 +347,442 @@ Version : 1.0.0
   Meta
 =========================================*/
 
-.tss-post-meta{
+.tss-latest-card .tss-post-meta{
 
     display:flex;
 
+    align-items:center;
+
     flex-wrap:wrap;
 
-    gap:18px;
+    gap:1rem;
 
-    margin-top:24px;
+    margin-top:1.75rem;
 
-    margin-bottom:22px;
+    padding-top:1.25rem;
+
+    border-top:1px solid rgba(15,23,42,.06);
+
+    font-size:.9rem;
+
+    color:var(--tss-color-muted);
 
 }
 
-.tss-post-meta span,
-.tss-post-date{
+.tss-latest-card .tss-post-meta time{
+
+    font-weight:600;
+
+}
+
+.tss-latest-card .tss-post-meta span{
 
     display:inline-flex;
 
     align-items:center;
 
-    gap:6px;
+    gap:.4rem;
 
 }
 
 /*=========================================
-  Read More
+  Read Progress
 =========================================*/
 
-.tss-read-more{
+.tss-latest-card::before{
 
-    margin-top:auto;
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:transform .35s ease;
 
 }
 
-.tss-post-link:hover .tss-read-more{
+.tss-latest-card:hover::before{
 
-    letter-spacing:.35px;
+    transform:scaleX(1);
 
 }
 
 /*=========================================
-  Responsive
+  Hover Polish
+=========================================*/
+
+.tss-latest-card{
+
+    position:relative;
+
+}
+
+.tss-latest-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    background:
+
+        linear-gradient(
+
+            180deg,
+
+            rgba(255,255,255,.15),
+
+            transparent
+
+        );
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:opacity .35s ease;
+
+}
+
+.tss-latest-card:hover::after{
+
+    opacity:1;
+
+}
+
+/*=========================================
+  Focus
+=========================================*/
+
+.tss-card-link:focus-visible{
+
+    outline:3px solid rgba(37,99,235,.25);
+
+    outline-offset:4px;
+
+    border-radius:28px;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Latest Posts
+Version  : 1.0.0
+Part     : 3 of 4
+==================================================*/
+
+/*=========================================
+  Desktop
+=========================================*/
+
+@media (max-width:1280px){
+
+    .tss-latest-grid{
+
+        gap:2rem;
+
+    }
+
+}
+
+/*=========================================
+  Laptop
+=========================================*/
+
+@media (max-width:1100px){
+
+    .tss-latest-grid{
+
+        grid-template-columns:
+
+            repeat(
+                2,
+                minmax(0,1fr)
+            );
+
+    }
+
+}
+
+/*=========================================
+  Tablet
 =========================================*/
 
 @media (max-width:992px){
 
-    .tss-posts-grid{
+    .tss-latest-posts{
 
-        grid-template-columns:repeat(2,minmax(0,1fr));
+        padding-block:
+
+            clamp(
+                4.5rem,
+                8vw,
+                6rem
+            );
+
+    }
+
+    .tss-card-body{
+
+        padding:1.5rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-title{
+
+        font-size:1.45rem;
 
     }
 
 }
+
+/*=========================================
+  Small Tablet
+=========================================*/
 
 @media (max-width:768px){
 
-    .tss-latest-posts{
+    .tss-latest-grid{
 
-        padding:80px 0;
+        grid-template-columns:1fr;
+
+        max-width:640px;
+
+        margin-inline:auto;
 
     }
 
-    .tss-posts-grid{
+    .tss-card-body{
 
-        grid-template-columns:1fr;
+        padding:1.4rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-title{
+
+        font-size:1.4rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-excerpt{
+
+        font-size:.98rem;
 
     }
 
 }
 
+/*=========================================
+  Mobile
+=========================================*/
+
 @media (max-width:576px){
 
-    .tss-post-content{
+    .tss-latest-posts{
 
-        padding:22px;
+        padding-block:4rem;
 
     }
+
+    .tss-card-media{
+
+        aspect-ratio:16/9;
+
+    }
+
+    .tss-card-body{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-latest-card{
+
+        border-radius:22px;
+
+    }
+
+    .tss-card-link{
+
+        border-radius:inherit;
+
+    }
+
+    .tss-latest-card
+    .tss-post-category{
+
+        font-size:.72rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-title{
+
+        font-size:1.3rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-meta{
+
+        gap:.75rem;
+
+        font-size:.85rem;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-card-body{
+
+        padding:1rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-title{
+
+        font-size:1.2rem;
+
+    }
+
+    .tss-latest-card
+    .tss-post-excerpt{
+
+        line-height:1.7;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Latest Posts
+Version  : 1.0.0
+Part     : 4 of 4
+==================================================*/
+
+/*=========================================
+  Section Heading Polish
+=========================================*/
+
+.tss-latest-posts
+.tss-section-heading{
+
+    margin-bottom:
+
+        clamp(
+            2.5rem,
+            5vw,
+            4rem
+        );
+
+}
+
+/*=========================================
+  Card Animation
+=========================================*/
+
+@keyframes tssLatestFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(32px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-latest-card{
+
+    animation:
+
+        tssLatestFadeUp
+        .75s ease both;
+
+}
+
+.tss-latest-card:nth-child(2){
+
+    animation-delay:.12s;
+
+}
+
+.tss-latest-card:nth-child(3){
+
+    animation-delay:.24s;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-latest-card
+.tss-card-link:focus-visible{
+
+    outline:3px solid
+
+        rgba(37,99,235,.35);
+
+    outline-offset:5px;
+
+}
+
+.tss-latest-card
+img{
+
+    user-select:none;
+
+    -webkit-user-drag:none;
 
 }
 
@@ -302,18 +792,80 @@ Version : 1.0.0
 
 @media (prefers-reduced-motion:reduce){
 
-    .tss-post-link,
-    .tss-post-thumbnail,
-    .tss-post-title span{
+    .tss-latest-card,
 
-        transition:none;
+    .tss-card-image,
+
+    .tss-card-media::after,
+
+    .tss-latest-card::before,
+
+    .tss-latest-card::after{
+
+        animation:none !important;
+
+        transition:none !important;
 
     }
 
-    .tss-post-link:hover{
+    .tss-latest-card:hover{
+
+        transform:none;
+
+    }
+
+    .tss-latest-card:hover
+    .tss-card-image{
 
         transform:none;
 
     }
 
 }
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-latest-posts{
+
+        background:#ffffff !important;
+
+    }
+
+    .tss-latest-posts::before,
+
+    .tss-latest-posts::after{
+
+        display:none;
+
+    }
+
+    .tss-latest-grid{
+
+        display:block;
+
+    }
+
+    .tss-latest-card{
+
+        margin-bottom:2rem;
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+        break-inside:avoid;
+
+        page-break-inside:avoid;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Latest Posts Stylesheet v1.0.0
+==================================================*/

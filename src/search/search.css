@@ -1,0 +1,726 @@
+/*==================================================
+TopperSocialSciencePro
+Search Overlay
+Version : 1.0.0
+Part    : 1 of 4
+==================================================*/
+
+/*=========================================
+  Overlay
+=========================================*/
+
+.tss-search-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:3000;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:2rem;
+
+    visibility:hidden;
+
+    opacity:0;
+
+    transition:
+
+        opacity .35s ease,
+
+        visibility .35s ease;
+
+}
+
+.tss-search-overlay.is-open{
+
+    visibility:visible;
+
+    opacity:1;
+
+}
+
+/*=========================================
+  Backdrop
+=========================================*/
+
+.tss-search-backdrop{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        rgba(15,23,42,.65);
+
+    backdrop-filter:blur(10px);
+
+    -webkit-backdrop-filter:blur(10px);
+
+}
+
+/*=========================================
+  Modal
+=========================================*/
+
+.tss-search-modal{
+
+    position:relative;
+
+    z-index:2;
+
+    width:min(860px,100%);
+
+    border-radius:32px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 40px 90px
+        rgba(15,23,42,.24);
+
+    overflow:hidden;
+
+    animation:
+
+        tssSearchPop .35s ease;
+
+}
+
+/*=========================================
+  Header
+=========================================*/
+
+.tss-search-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:
+
+        2rem;
+
+    border-bottom:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+}
+
+.tss-search-title{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            1.6rem,
+            2vw,
+            2rem
+        );
+
+    font-weight:800;
+
+}
+
+.tss-search-close{
+
+    display:grid;
+
+    place-items:center;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-heading);
+
+    cursor:pointer;
+
+    font-size:1.2rem;
+
+    transition:
+
+        background .3s ease,
+
+        color .3s ease,
+
+        transform .3s ease;
+
+}
+
+.tss-search-close:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        rotate(90deg);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Search Overlay
+Version : 1.0.0
+Part    : 2 of 4
+==================================================*/
+
+/*=========================================
+  Search Form
+=========================================*/
+
+.tss-search-form{
+
+    padding:2rem;
+
+}
+
+.tss-search-input-wrapper{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    padding:.75rem;
+
+    border-radius:22px;
+
+    background:#f8fafc;
+
+    border:1px solid rgba(15,23,42,.08);
+
+    transition:
+
+        border-color .30s ease,
+
+        box-shadow .30s ease,
+
+        background .30s ease;
+
+}
+
+.tss-search-input-wrapper:focus-within{
+
+    background:#ffffff;
+
+    border-color:
+
+        rgba(37,99,235,.28);
+
+    box-shadow:
+
+        0 0 0 4px
+        rgba(37,99,235,.10);
+
+}
+
+.tss-search-icon{
+
+    display:grid;
+
+    place-items:center;
+
+    width:48px;
+
+    height:48px;
+
+    flex-shrink:0;
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:1.25rem;
+
+}
+
+.tss-search-input{
+
+    flex:1;
+
+    min-width:0;
+
+    border:none;
+
+    background:transparent;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.1rem;
+
+    font-weight:500;
+
+}
+
+.tss-search-input::placeholder{
+
+    color:
+
+        var(--tss-color-muted);
+
+}
+
+.tss-search-input:focus{
+
+    outline:none;
+
+}
+
+.tss-search-submit{
+
+    min-width:140px;
+
+    min-height:52px;
+
+    border-radius:16px;
+
+}
+
+/*=========================================
+  Popular Searches
+=========================================*/
+
+.tss-search-tags{
+
+    padding:
+
+        0 2rem 2rem;
+
+}
+
+.tss-search-tags h3{
+
+    margin:0 0 1.25rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.tss-search-tag-list{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.75rem;
+
+}
+
+.tss-search-tag-list a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        .75rem
+        1rem;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    color:
+
+        var(--tss-color-text);
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    font-weight:600;
+
+    transition:
+
+        background .30s ease,
+
+        color .30s ease,
+
+        transform .30s ease;
+
+}
+
+.tss-search-tag-list a:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        translateY(-2px);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Search Overlay
+Version : 1.0.0
+Part    : 3 of 4
+==================================================*/
+
+/*=========================================
+  Desktop
+=========================================*/
+
+@media (max-width:1200px){
+
+    .tss-search-modal{
+
+        width:min(760px,100%);
+
+    }
+
+}
+
+/*=========================================
+  Laptop
+=========================================*/
+
+@media (max-width:992px){
+
+    .tss-search-overlay{
+
+        padding:1.5rem;
+
+    }
+
+    .tss-search-header{
+
+        padding:1.75rem;
+
+    }
+
+    .tss-search-form{
+
+        padding:1.75rem;
+
+    }
+
+    .tss-search-tags{
+
+        padding:0 1.75rem 1.75rem;
+
+    }
+
+}
+
+/*=========================================
+  Tablet
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-search-modal{
+
+        border-radius:24px;
+
+    }
+
+    .tss-search-input-wrapper{
+
+        flex-wrap:wrap;
+
+        padding:1rem;
+
+    }
+
+    .tss-search-input{
+
+        width:100%;
+
+        order:2;
+
+        font-size:1rem;
+
+    }
+
+    .tss-search-icon{
+
+        order:1;
+
+    }
+
+    .tss-search-submit{
+
+        order:3;
+
+        width:100%;
+
+        min-width:100%;
+
+        min-height:54px;
+
+    }
+
+}
+
+/*=========================================
+  Mobile
+=========================================*/
+
+@media (max-width:576px){
+
+    .tss-search-overlay{
+
+        padding:1rem;
+
+    }
+
+    .tss-search-modal{
+
+        border-radius:20px;
+
+    }
+
+    .tss-search-header{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-search-form{
+
+        padding:1.25rem;
+
+    }
+
+    .tss-search-tags{
+
+        padding:0 1.25rem 1.25rem;
+
+    }
+
+    .tss-search-title{
+
+        font-size:1.35rem;
+
+    }
+
+    .tss-search-close{
+
+        width:42px;
+
+        height:42px;
+
+        border-radius:12px;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-search-tag-list{
+
+        gap:.5rem;
+
+    }
+
+    .tss-search-tag-list a{
+
+        font-size:.88rem;
+
+        padding:
+
+            .65rem
+            .85rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Search Overlay
+Version : 1.0.0
+Part    : 4 of 4
+==================================================*/
+
+/*=========================================
+  Animation
+=========================================*/
+
+@keyframes tssSearchPop{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(20px)
+            scale(.96);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+/*=========================================
+  Focus Accessibility
+=========================================*/
+
+.tss-search-close:focus-visible,
+
+.tss-search-input:focus-visible,
+
+.tss-search-submit:focus-visible,
+
+.tss-search-tag-list a:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Hover Polish
+=========================================*/
+
+.tss-search-modal{
+
+    transition:
+
+        box-shadow .35s ease,
+
+        transform .35s ease;
+
+}
+
+.tss-search-modal:hover{
+
+    box-shadow:
+
+        0 50px 110px
+        rgba(15,23,42,.28);
+
+}
+
+.tss-search-tag-list a:active{
+
+    transform:
+
+        translateY(0);
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-search-modal,
+
+    .tss-search-close,
+
+    .tss-search-submit,
+
+    .tss-search-tag-list a{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-search-close:hover,
+
+    .tss-search-submit:hover,
+
+    .tss-search-tag-list a:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-search-overlay{
+
+        display:none !important;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Search Overlay Stylesheet v1.0.0
+==================================================*/

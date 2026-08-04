@@ -1,119 +1,174 @@
-<!--
-==================================================
+<!--==================================================
 TopperSocialSciencePro
-Component : Header
-File      : header.html
+Header
+Version : 1.0.0
+===================================================-->
 
-Version   : 1.0.0
-Author    : Nandan Verma
-License   : MIT
+<header class="tss-header" id="top">
 
-Description:
-Premium responsive header prototype.
-==================================================
--->
+    <div class="tss-container">
 
-<header
-    id="tss-header"
-    class="tss-header">
+        <div class="tss-header-inner">
 
-    <div class="tss-container tss-header-container">
+            <!--==================================
+                Logo
+            ===================================-->
 
-<!-- ==================================================
-     Blogger Header1 Widget
-     This will be replaced with Blogger Header1.
-================================================== -->
+            <a
+                class="tss-logo"
+                href="/">
 
-<h1 class="tss-logo">
+                <span class="tss-logo-icon">
 
-    <a
-        class="tss-logo-link"
-        href="/">
+                    <svg
+                        width="38"
+                        height="38"
+                        viewBox="0 0 48 48"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
 
-<span class="tss-logo-text">
-    Toppers Social Science
-</span>
+                        <rect
+                            x="4"
+                            y="4"
+                            width="40"
+                            height="40"
+                            rx="12"
+                            fill="#2563EB"/>
 
-    </a>
+                        <path
+                            d="M15 16H33V20H15V16ZM15 24H29V28H15V24ZM15 32H25V36H15V32Z"
+                            fill="white"/>
 
-</h1>
+                    </svg>
 
-<!-- ==================================================
-     Blogger LinkList Widget
-     Navigation will be generated from LinkList.
-================================================== -->
-<nav class="tss-nav" aria-label="Primary Navigation">
+                </span>
 
- <ul class="tss-nav-list">
+                <span class="tss-logo-text">
 
-    <li class="tss-nav-item">
-        <a class="tss-nav-link active" href="#">
-    Home
-</a>
-    </li>
+                    <span class="tss-logo-title">
 
-    <li class="tss-nav-item">
-        <a class="tss-nav-link" href="#">Notes</a>
-    </li>
+                        Topper Social Science
 
-    <li class="tss-nav-item">
-        <a class="tss-nav-link" href="#">MCQs</a>
-    </li>
+                    </span>
 
-    <li class="tss-nav-item">
-        <a class="tss-nav-link" href="#">PYQs</a>
-    </li>
+                    <span class="tss-logo-subtitle">
 
-    <li class="tss-nav-item">
-        <a class="tss-nav-link" href="#">Books</a>
-    </li>
+                        CBSE Class 9 & 10
 
-    <li class="tss-nav-item">
-        <a class="tss-nav-link" href="#">Contact</a>
-    </li>
+                    </span>
 
-</ul>
+                </span>
 
-        </nav>
+            </a>
 
-<!-- ==================================================
-     Header Actions
+            <!--==================================
+                Desktop Navigation
+            ===================================-->
 
-     Search  -> Blogger Search Widget
-     Theme   -> Custom JavaScript
-     Menu    -> Mobile Navigation
-================================================== -->
-<div class="tss-actions">
+            <nav
+                class="tss-header-nav"
+                aria-label="Primary Navigation">
 
-<!-- ==================================================
-     Blogger Search Widget
-================================================== -->
-            <button class="tss-icon-btn tss-search-btn"
-        aria-label="Search">
+                <ul class="tss-header-menu">
 
-    <span class="tss-icon">
-        🔍
-    </span>
+                    <li>
 
-</button>
+                        <a href="#">
 
-<!-- ==================================================
-     Dark Mode Toggle
-================================================== -->
+                            Home
 
-            <button class="tss-icon-btn tss-theme-btn"
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#categories">
+
+                            Categories
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#featured-posts">
+
+                            Featured
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#latest-posts">
+
+                            Latest
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#study-resources">
+
+                            Resources
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#newsletter">
+
+                            Newsletter
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!--==================================
+                Header Actions
+            ===================================-->
+
+            <div class="tss-header-actions">
+
+                <button
+                    class="tss-search-button"
+                    type="button"
+                    aria-label="Search">
+
+                    🔍
+
+                </button>
+
+                <button
+                    class="tss-theme-button"
+                    type="button"
                     aria-label="Toggle Theme">
-                🌙
-            </button>
 
-<!-- ==================================================
-     Mobile Navigation Toggle
-================================================== -->
+                    🌙
 
-            <button class="tss-icon-btn tss-menu-btn"
+                </button>
+
+                <button
+                    class="tss-mobile-toggle"
+                    type="button"
                     aria-label="Open Menu">
-                ☰
-            </button>
+
+                    ☰
+
+                </button>
+
+            </div>
 
         </div>
 

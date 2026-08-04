@@ -1,105 +1,414 @@
-/*
-==================================================
-1. Popular Topics
-==================================================
-*/
+/*==================================================
+TopperSocialSciencePro
+Homepage : Popular Topics
+Version  : 1.0.0
+Part     : 1 of 4
+==================================================*/
+
+/*=========================================
+  Section
+=========================================*/
 
 .tss-popular-topics{
-
-    padding:6rem 0;
-
-    background:#fff;
-
-}
-
-/*
-==================================================
-Section Header
-==================================================
-*/
-
-.tss-section-header{
-
-    max-width:720px;
-
-    margin:0 auto;
-
-    text-align:center;
-
-}
-
-.tss-section-description{
-
-    font-size:1.1rem;
-
-    line-height:1.8;
-
-    color:var(--tss-text-light);
-
-}
-
-/*
-==================================================
-2. Topics Grid
-==================================================
-*/
-
-.tss-topics-grid{
-
-    display:grid;
-
-    grid-template-columns:repeat(2,1fr);
-
-    gap:2rem;
-
-    margin-top:5rem;
-
-}
-
-/*
-==================================================
-3. Topic Card
-==================================================
-*/
-
-.tss-topic-card{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:1.5rem;
-
-    padding:2.25rem;
-
-    background:#fff;
-
-    text-decoration:none;
-
-    color:inherit;
-
-    -webkit-tap-highlight-color: transparent;
-
-    border-radius:24px;
-
-    border:1px solid rgba(37,99,235,.08);
-
-    box-shadow:var(--tss-shadow-lg);
-
-    transition:
-    transform .35s cubic-bezier(.22,.61,.36,1),
-    box-shadow .35s ease,
-    border-color .35s ease;
-
-    cursor:pointer;
-
-    will-change:transform;
 
     position:relative;
 
     overflow:hidden;
 
+    background:
+
+        linear-gradient(
+            180deg,
+            #f8fbff 0%,
+            #ffffff 100%
+        );
+
 }
+
+.tss-popular-topics::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-220px;
+
+    right:-220px;
+
+    width:520px;
+
+    height:520px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+
+            circle,
+
+            rgba(37,99,235,.06),
+
+            transparent 72%
+
+        );
+
+    pointer-events:none;
+
+}
+
+.tss-popular-topics::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:-180px;
+
+    bottom:-180px;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+
+            circle,
+
+            rgba(59,130,246,.05),
+
+            transparent 72%
+
+        );
+
+    pointer-events:none;
+
+}
+
+/*=========================================
+  Grid
+=========================================*/
+
+.tss-topic-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(
+            3,
+            minmax(0,1fr)
+        );
+
+    gap:
+
+        clamp(
+            1.5rem,
+            2vw,
+            2.25rem
+        );
+
+}
+
+/*=========================================
+  Card
+=========================================*/
+
+.tss-topic-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    height:100%;
+
+    border-radius:28px;
+
+    background:#ffffff;
+
+    border:1px solid rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 18px 50px
+        rgba(15,23,42,.06);
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease,
+
+        border-color .35s ease;
+
+}
+
+.tss-topic-card:hover{
+
+    transform:
+
+        translateY(-10px);
+
+    border-color:
+
+        rgba(37,99,235,.22);
+
+    box-shadow:
+
+        0 36px 72px
+        rgba(37,99,235,.14);
+
+}
+
+.tss-topic-link{
+
+    display:flex;
+
+    gap:1.5rem;
+
+    align-items:flex-start;
+
+    height:100%;
+
+    padding:2rem;
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+/*=========================================
+  Icon
+=========================================*/
+
+.tss-topic-icon{
+
+    display:grid;
+
+    place-items:center;
+
+    width:72px;
+
+    height:72px;
+
+    flex-shrink:0;
+
+    border-radius:22px;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    color:#ffffff;
+
+    font-size:2rem;
+
+    box-shadow:
+
+        0 18px 36px
+        rgba(37,99,235,.24);
+
+    transition:
+
+        transform .35s ease;
+
+}
+
+.tss-topic-card:hover
+.tss-topic-icon{
+
+    transform:
+
+        rotate(-6deg)
+        scale(1.06);
+
+}
+
+/*=========================================
+  Content
+=========================================*/
+
+.tss-topic-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    flex:1;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Popular Topics
+Version  : 1.0.0
+Part     : 2 of 4
+==================================================*/
+
+/*=========================================
+  Category
+=========================================*/
+
+.tss-topic-category{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    align-self:flex-start;
+
+    padding:.45rem .9rem;
+
+    margin-bottom:1rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-primary);
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+    letter-spacing:.08em;
+
+    text-transform:uppercase;
+
+}
+
+/*=========================================
+  Title
+=========================================*/
+
+.tss-topic-title{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:
+
+        clamp(
+            1.35rem,
+            1.7vw,
+            1.75rem
+        );
+
+    font-weight:800;
+
+    line-height:1.3;
+
+    transition:
+
+        color .3s ease;
+
+}
+
+.tss-topic-card:hover
+.tss-topic-title{
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+/*=========================================
+  Description
+=========================================*/
+
+.tss-topic-description{
+
+    margin-top:1rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    line-height:1.8;
+
+    flex:1;
+
+}
+
+/*=========================================
+  Count Badge
+=========================================*/
+
+.tss-topic-count{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    align-self:flex-start;
+
+    margin-top:1.75rem;
+
+    padding:.55rem 1rem;
+
+    border-radius:999px;
+
+    background:
+
+        rgba(15,23,42,.05);
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:.82rem;
+
+    font-weight:700;
+
+    transition:
+
+        background .3s ease,
+
+        color .3s ease;
+
+}
+
+.tss-topic-card:hover
+.tss-topic-count{
+
+    background:
+
+        rgba(37,99,235,.10);
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+/*=========================================
+  Top Accent
+=========================================*/
 
 .tss-topic-card::before{
 
@@ -107,178 +416,529 @@ Section Header
 
     position:absolute;
 
-    inset:0;
+    left:0;
 
-    background:linear-gradient(
-        135deg,
-        rgba(37,99,235,.04),
-        transparent 55%
-    );
+    top:0;
 
-    opacity:0;
+    width:100%;
 
-    transition:opacity .35s ease;
+    height:4px;
 
-    pointer-events:none;
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:
+
+        transform .35s ease;
 
 }
 
 .tss-topic-card:hover::before{
 
+    transform:scaleX(1);
+
+}
+
+/*=========================================
+  Glass Overlay
+=========================================*/
+
+.tss-topic-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    background:
+
+        linear-gradient(
+
+            180deg,
+
+            rgba(255,255,255,.18),
+
+            transparent
+
+        );
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:
+
+        opacity .35s ease;
+
+}
+
+.tss-topic-card:hover::after{
+
     opacity:1;
 
 }
 
-.tss-topic-card:hover{
+/*=========================================
+  Focus State
+=========================================*/
 
-    transform:
-    translateY(-8px)
-    scale(1.015);
+.tss-topic-link:focus-visible{
 
-    box-shadow:0 24px 48px rgba(37,99,235,.18);
+    outline:3px solid
 
-}
-
-.tss-topic-card:focus-visible{
-
-    outline:3px solid rgba(37,99,235,.25);
+        rgba(37,99,235,.35);
 
     outline-offset:4px;
 
-}
-
-/*
-==================================================
-4. Topic Icon
-==================================================
-*/
-
-.tss-topic-icon{
-
-    width:80px;
-
-    height:80px;
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    border-radius:20px;
-
-    background:linear-gradient(
-        135deg,
-        #2563eb,
-        #60a5fa
-    );
-
-    box-shadow:0 12px 28px rgba(37,99,235,.18);
-    
-    font-size:2rem;
-
-    flex-shrink:0;
-
-    transition:
-    transform .35s ease,
-    box-shadow .35s ease;
+    border-radius:28px;
 
 }
 
-.tss-topic-card:hover .tss-topic-icon{
+/*==================================================
+TopperSocialSciencePro
+Homepage : Popular Topics
+Version  : 1.0.0
+Part     : 3 of 4
+==================================================*/
 
-    transform:scale(1.08);
+/*=========================================
+  Desktop
+=========================================*/
 
-}
+@media (max-width:1280px){
 
-/*
-==================================================
-5. Content
-==================================================
-*/
+    .tss-topic-grid{
 
-.tss-topic-content{
+        gap:2rem;
 
-    flex:1;
-
-}
-
-.tss-topic-badge{
-
-    display:inline-block;
-
-    padding:.35rem .8rem;
-
-    border-radius:999px;
-
-    background:#eff6ff;
-
-    color:var(--tss-primary);
-
-    font-size:.8rem;
-
-    font-weight:600;
-
-    margin-bottom:.8rem;
+    }
 
 }
 
-.tss-topic-content h3{
+/*=========================================
+  Laptop
+=========================================*/
 
-    margin:0;
+@media (max-width:1100px){
 
-    font-size:1.5rem;
+    .tss-topic-grid{
 
-    color:var(--tss-text);
+        grid-template-columns:
 
-}
+            repeat(
+                2,
+                minmax(0,1fr)
+            );
 
-.tss-topic-content p{
-
-    margin:.8rem 0;
-
-    color:var(--tss-text-light);
-
-    line-height:1.7;
-
-}
-
-.tss-topic-count{
-
-    color:var(--tss-primary);
-
-    font-weight:600;
-
-    transition:all .3s ease;
+    }
 
 }
 
-.tss-topic-card:hover .tss-topic-count{
+/*=========================================
+  Tablet
+=========================================*/
 
-    letter-spacing:.3px;
+@media (max-width:992px){
+
+    .tss-popular-topics{
+
+        padding-block:
+
+            clamp(
+                4.5rem,
+                8vw,
+                6rem
+            );
+
+    }
+
+    .tss-topic-link{
+
+        padding:1.75rem;
+
+    }
+
+    .tss-topic-icon{
+
+        width:64px;
+
+        height:64px;
+
+        font-size:1.7rem;
+
+    }
 
 }
 
-/*
-==================================================
-6. Responsive
-==================================================
-*/
+/*=========================================
+  Small Tablet
+=========================================*/
 
 @media (max-width:768px){
 
-    .tss-topics-grid{
+    .tss-topic-grid{
 
         grid-template-columns:1fr;
+
+        max-width:680px;
+
+        margin-inline:auto;
+
+    }
+
+    .tss-topic-link{
+
+        padding:1.5rem;
+
+    }
+
+    .tss-topic-title{
+
+        font-size:1.45rem;
+
+    }
+
+    .tss-topic-description{
+
+        font-size:.98rem;
+
+    }
+
+}
+
+/*=========================================
+  Mobile
+=========================================*/
+
+@media (max-width:576px){
+
+    .tss-popular-topics{
+
+        padding-block:4rem;
 
     }
 
     .tss-topic-card{
 
-        flex-direction:column;
+        border-radius:22px;
 
-        text-align:center;
+    }
+
+    .tss-topic-link{
+
+        gap:1rem;
+
+        padding:1.25rem;
+
+    }
+
+    .tss-topic-icon{
+
+        width:58px;
+
+        height:58px;
+
+        border-radius:18px;
+
+        font-size:1.5rem;
+
+    }
+
+    .tss-topic-category{
+
+        font-size:.72rem;
+
+    }
+
+    .tss-topic-title{
+
+        font-size:1.28rem;
+
+    }
+
+    .tss-topic-description{
+
+        line-height:1.7;
+
+    }
+
+    .tss-topic-count{
+
+        margin-top:1.4rem;
+
+        font-size:.78rem;
 
     }
 
 }
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-topic-link{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .tss-topic-icon{
+
+        margin-bottom:.25rem;
+
+    }
+
+    .tss-topic-title{
+
+        font-size:1.18rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Popular Topics
+Version  : 1.0.0
+Part     : 4 of 4
+==================================================*/
+
+/*=========================================
+  Section Heading
+=========================================*/
+
+.tss-popular-topics
+.tss-section-heading{
+
+    margin-bottom:
+
+        clamp(
+            2.5rem,
+            5vw,
+            4rem
+        );
+
+}
+
+/*=========================================
+  Card Animation
+=========================================*/
+
+@keyframes tssTopicFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(28px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-topic-card{
+
+    animation:
+
+        tssTopicFadeUp
+        .7s ease both;
+
+}
+
+.tss-topic-card:nth-child(2){
+
+    animation-delay:.08s;
+
+}
+
+.tss-topic-card:nth-child(3){
+
+    animation-delay:.16s;
+
+}
+
+.tss-topic-card:nth-child(4){
+
+    animation-delay:.24s;
+
+}
+
+.tss-topic-card:nth-child(5){
+
+    animation-delay:.32s;
+
+}
+
+.tss-topic-card:nth-child(6){
+
+    animation-delay:.40s;
+
+}
+
+/*=========================================
+  Hover Enhancements
+=========================================*/
+
+.tss-topic-card:hover{
+
+    cursor:pointer;
+
+}
+
+.tss-topic-card:hover
+.tss-topic-icon{
+
+    box-shadow:
+
+        0 24px 52px
+        rgba(37,99,235,.30);
+
+}
+
+.tss-topic-card:hover
+.tss-topic-description{
+
+    color:
+
+        var(--tss-color-text);
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-topic-link:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:5px;
+
+}
+
+.tss-topic-icon{
+
+    user-select:none;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-topic-card,
+
+    .tss-topic-icon,
+
+    .tss-topic-card::before,
+
+    .tss-topic-card::after,
+
+    .tss-topic-title,
+
+    .tss-topic-count{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-topic-card:hover{
+
+        transform:none;
+
+    }
+
+    .tss-topic-card:hover
+    .tss-topic-icon{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-popular-topics{
+
+        background:#ffffff !important;
+
+    }
+
+    .tss-popular-topics::before,
+
+    .tss-popular-topics::after{
+
+        display:none;
+
+    }
+
+    .tss-topic-grid{
+
+        display:block;
+
+    }
+
+    .tss-topic-card{
+
+        margin-bottom:2rem;
+
+        break-inside:avoid;
+
+        page-break-inside:avoid;
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Popular Topics Stylesheet v1.0.0
+==================================================*/

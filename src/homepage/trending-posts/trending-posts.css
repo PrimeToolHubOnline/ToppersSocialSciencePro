@@ -1,109 +1,177 @@
 /*==================================================
 TopperSocialSciencePro
 Homepage : Trending Posts
-Version : 1.0.0
+Version  : 1.0.0
+Part     : 1 of 4
 ==================================================*/
 
 /*=========================================
-  Trending Posts Section
+  Section
 =========================================*/
 
 .tss-trending-posts{
 
-    padding:90px 0;
+    position:relative;
 
-    background:#f8fafc;
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fbff 0%,
+            #ffffff 100%
+        );
+
+}
+
+.tss-trending-posts::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-220px;
+
+    right:-220px;
+
+    width:520px;
+
+    height:520px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(37,99,235,.06),
+            transparent 72%
+        );
+
+}
+
+.tss-trending-posts::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:-180px;
+
+    bottom:-180px;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.05),
+            transparent 72%
+        );
 
 }
 
 /*=========================================
-  Trending List
+  Layout
 =========================================*/
 
-.tss-trending-list{
+.tss-trending-grid{
 
-    display:flex;
+    position:relative;
 
-    flex-direction:column;
+    z-index:2;
 
-    gap:32px;
+    display:grid;
+
+    grid-template-columns:
+
+        minmax(0,2fr)
+        minmax(320px,1fr);
+
+    gap:
+
+        clamp(
+            2rem,
+            4vw,
+            3rem
+        );
+
+    align-items:start;
 
 }
 
 /*=========================================
-  Trending Card
+  Featured Card
 =========================================*/
 
-.tss-trending-card{
+.tss-trending-featured{
 
-    height:100%;
+    overflow:hidden;
+
+    border-radius:32px;
+
+    background:#ffffff;
+
+    border:1px solid rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 20px 56px
+        rgba(15,23,42,.08);
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease,
+
+        border-color .35s ease;
+
+}
+
+.tss-trending-featured:hover{
+
+    transform:
+
+        translateY(-8px);
+
+    border-color:
+
+        rgba(37,99,235,.20);
+
+    box-shadow:
+
+        0 34px 70px
+        rgba(37,99,235,.14);
 
 }
 
 .tss-trending-link{
 
-    display:flex;
+    display:block;
 
-    align-items:center;
-
-    gap:32px;
-
-    padding:24px;
+    color:inherit;
 
     text-decoration:none;
-
-    background:#ffffff;
-
-    border:1px solid #e5e7eb;
-
-    border-radius:24px;
-
-    box-shadow:
-        0 12px 30px rgba(15,23,42,.06);
-
-    transition:
-        transform .35s ease,
-        box-shadow .35s ease,
-        border-color .35s ease;
-
-}
-
-.tss-trending-link:hover{
-
-    transform:translateY(-6px);
-
-    border-color:#2563eb;
-
-    box-shadow:
-        0 24px 50px rgba(37,99,235,.12);
-
-}
-
-.tss-trending-link:focus-visible{
-
-    outline:3px solid #2563eb;
-
-    outline-offset:5px;
 
 }
 
 /*=========================================
-  Thumbnail
+  Featured Image
 =========================================*/
 
 .tss-trending-image{
 
-    width:240px;
-
-    height:170px;
-
-    flex-shrink:0;
+    margin:0;
 
     overflow:hidden;
 
-    border-radius:18px;
+    aspect-ratio:16/9;
 
-    background:#f1f5f9;
+    background:#edf4fb;
 
 }
 
@@ -113,201 +181,641 @@ Version : 1.0.0
 
     height:100%;
 
+    display:block;
+
     object-fit:cover;
 
     transition:
-        transform .4s ease,
-        filter .4s ease;
+
+        transform .5s ease;
 
 }
 
-.tss-trending-link:hover .tss-trending-image img{
+.tss-trending-featured:hover
+.tss-trending-image img{
 
-    transform:scale(1.08);
-
-    filter:brightness(1.05);
+    transform:scale(1.06);
 
 }
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Trending Posts
+Version  : 1.0.0
+Part     : 2 of 4
+==================================================*/
 
 /*=========================================
-  Content
+  Featured Content
 =========================================*/
 
 .tss-trending-content{
 
-    flex:1;
+    padding:
 
-    display:flex;
-
-    flex-direction:column;
-
-}
-
-/*=========================================
-  Rank
-=========================================*/
-
-.tss-trending-rank{
-
-    display:inline-flex;
-
-    align-self:flex-start;
-
-    margin-bottom:10px;
-
-    padding:6px 12px;
-
-    border-radius:999px;
-
-    background:#dbeafe;
-
-    color:#2563eb;
-
-    font-size:.8rem;
-
-    font-weight:700;
+        clamp(
+            2rem,
+            3vw,
+            3rem
+        );
 
 }
-
-/*=========================================
-  Category
-=========================================*/
-
-.tss-trending-category{
-
-    display:inline-block;
-
-    margin-bottom:12px;
-
-    color:#2563eb;
-
-    font-size:.85rem;
-
-    font-weight:700;
-
-    text-transform:uppercase;
-
-    letter-spacing:.4px;
-
-}
-
-/*=========================================
-  Title
-=========================================*/
 
 .tss-trending-title{
 
-    margin:0 0 14px;
+    margin:
 
-    color:#111827;
+        1rem 0;
 
-    font-size:1.6rem;
+    color:
 
-    line-height:1.3;
+        var(--tss-color-heading);
 
-    font-weight:700;
+    font-size:
 
-    transition:color .3s ease;
+        clamp(
+            2rem,
+            3vw,
+            2.8rem
+        );
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    transition:
+
+        color .3s ease;
 
 }
 
-.tss-trending-link:hover .tss-trending-title{
+.tss-trending-featured:hover
+.tss-trending-title{
 
-    color:#2563eb;
+    color:
+
+        var(--tss-color-primary);
 
 }
-
-/*=========================================
-  Excerpt
-=========================================*/
 
 .tss-trending-excerpt{
 
-    margin:0 0 20px;
+    margin:0;
 
-    color:#64748b;
+    color:
 
-    line-height:1.8;
+        var(--tss-color-muted);
+
+    font-size:1.05rem;
+
+    line-height:1.9;
 
 }
 
-/*=========================================
-  Meta
-=========================================*/
-
-.tss-trending-meta{
+.tss-trending-content
+.tss-post-meta{
 
     display:flex;
 
     flex-wrap:wrap;
 
-    gap:20px;
+    gap:1rem;
 
-    margin-top:auto;
+    margin-top:2rem;
 
-    color:#64748b;
+    padding-top:1.5rem;
 
-    font-size:.92rem;
+    border-top:
+
+        1px solid
+        rgba(15,23,42,.08);
 
 }
 
-.tss-trending-meta span{
+/*=========================================
+  Sidebar
+=========================================*/
+
+.tss-trending-sidebar{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.25rem;
+
+}
+
+.tss-trending-mini{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    transition:
+
+        transform .3s ease,
+
+        box-shadow .3s ease,
+
+        border-color .3s ease;
+
+}
+
+.tss-trending-mini:hover{
+
+    transform:
+
+        translateY(-4px);
+
+    border-color:
+
+        rgba(37,99,235,.20);
+
+    box-shadow:
+
+        0 20px 40px
+        rgba(37,99,235,.12);
+
+}
+
+.tss-trending-mini a{
 
     display:flex;
 
     align-items:center;
 
-    gap:6px;
+    gap:1.25rem;
+
+    padding:1.5rem;
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+.tss-mini-number{
+
+    display:grid;
+
+    place-items:center;
+
+    width:56px;
+
+    height:56px;
+
+    flex-shrink:0;
+
+    border-radius:18px;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    color:#ffffff;
+
+    font-size:1rem;
+
+    font-weight:800;
+
+    box-shadow:
+
+        0 16px 34px
+        rgba(37,99,235,.22);
+
+}
+
+.tss-trending-mini h4{
+
+    margin:0 0 .35rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.15rem;
+
+    font-weight:700;
+
+    line-height:1.4;
+
+    transition:
+
+        color .3s ease;
+
+}
+
+.tss-trending-mini:hover h4{
+
+    color:
+
+        var(--tss-color-primary);
+
+}
+
+.tss-trending-mini span:last-child{
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:.9rem;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Trending Posts
+Version  : 1.0.0
+Part     : 3 of 4
+==================================================*/
+
+/*=========================================
+  Section Heading
+=========================================*/
+
+.tss-trending-posts
+.tss-section-heading{
+
+    margin-bottom:
+
+        clamp(
+            2.5rem,
+            5vw,
+            4rem
+        );
 
 }
 
 /*=========================================
-  Responsive
+  Desktop
 =========================================*/
 
-@media (max-width:992px){
+@media (max-width:1200px){
 
-    .tss-trending-link{
+    .tss-trending-grid{
 
-        flex-direction:column;
+        grid-template-columns:
 
-        align-items:flex-start;
+            1.7fr
+            1fr;
 
-    }
-
-    .tss-trending-image{
-
-        width:100%;
-
-        height:240px;
+        gap:2rem;
 
     }
 
 }
 
-@media (max-width:768px){
+/*=========================================
+  Laptop
+=========================================*/
+
+@media (max-width:992px){
 
     .tss-trending-posts{
 
-        padding:70px 0;
+        padding-block:
+
+            clamp(
+                4.5rem,
+                8vw,
+                6rem
+            );
+
+    }
+
+    .tss-trending-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tss-trending-sidebar{
+
+        display:grid;
+
+        grid-template-columns:
+
+            repeat(
+                2,
+                minmax(0,1fr)
+            );
+
+        gap:1.25rem;
+
+    }
+
+}
+
+/*=========================================
+  Tablet
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-trending-content{
+
+        padding:1.75rem;
 
     }
 
     .tss-trending-title{
 
-        font-size:1.35rem;
+        font-size:2rem;
+
+    }
+
+    .tss-trending-excerpt{
+
+        font-size:1rem;
+
+    }
+
+    .tss-trending-sidebar{
+
+        grid-template-columns:1fr;
 
     }
 
 }
 
+/*=========================================
+  Mobile
+=========================================*/
+
 @media (max-width:576px){
 
-    .tss-trending-image{
+    .tss-trending-posts{
 
-        height:200px;
+        padding-block:4rem;
 
     }
+
+    .tss-trending-featured{
+
+        border-radius:24px;
+
+    }
+
+    .tss-trending-content{
+
+        padding:1.35rem;
+
+    }
+
+    .tss-trending-title{
+
+        font-size:1.6rem;
+
+    }
+
+    .tss-trending-mini{
+
+        border-radius:18px;
+
+    }
+
+    .tss-trending-mini a{
+
+        padding:1.2rem;
+
+    }
+
+    .tss-mini-number{
+
+        width:48px;
+
+        height:48px;
+
+        border-radius:14px;
+
+        font-size:.95rem;
+
+    }
+
+    .tss-trending-mini h4{
+
+        font-size:1rem;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-trending-mini a{
+
+        gap:.85rem;
+
+        padding:1rem;
+
+    }
+
+    .tss-trending-title{
+
+        font-size:1.45rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Homepage : Trending Posts
+Version  : 1.0.0
+Part     : 4 of 4
+==================================================*/
+
+/*=========================================
+  Entrance Animation
+=========================================*/
+
+@keyframes tssTrendingFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-trending-featured{
+
+    animation:
+
+        tssTrendingFadeUp
+        .70s ease both;
+
+}
+
+.tss-trending-mini{
+
+    animation:
+
+        tssTrendingFadeUp
+        .70s ease both;
+
+}
+
+.tss-trending-mini:nth-child(1){
+
+    animation-delay:.08s;
+
+}
+
+.tss-trending-mini:nth-child(2){
+
+    animation-delay:.16s;
+
+}
+
+.tss-trending-mini:nth-child(3){
+
+    animation-delay:.24s;
+
+}
+
+.tss-trending-mini:nth-child(4){
+
+    animation-delay:.32s;
+
+}
+
+/*=========================================
+  Hover Polish
+=========================================*/
+
+.tss-trending-featured::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0 auto auto 0;
+
+    width:100%;
+
+    height:4px;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            #2563eb,
+
+            #3b82f6
+
+        );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:transform .35s ease;
+
+}
+
+.tss-trending-featured:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.tss-trending-mini::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+
+            180deg,
+
+            rgba(255,255,255,.12),
+
+            transparent
+
+        );
+
+    opacity:0;
+
+    transition:opacity .35s ease;
+
+    pointer-events:none;
+
+}
+
+.tss-trending-mini:hover::before{
+
+    opacity:1;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-trending-link:focus-visible,
+
+.tss-trending-mini a:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:5px;
+
+}
+
+.tss-mini-number{
+
+    user-select:none;
+
+    -webkit-user-select:none;
 
 }
 
@@ -317,18 +825,82 @@ Version : 1.0.0
 
 @media (prefers-reduced-motion:reduce){
 
-    .tss-trending-link,
+    .tss-trending-featured,
+
+    .tss-trending-mini,
+
     .tss-trending-image img,
+
     .tss-trending-title{
 
-        transition:none;
+        animation:none !important;
+
+        transition:none !important;
 
     }
 
-    .tss-trending-link:hover{
+    .tss-trending-featured:hover,
+
+    .tss-trending-mini:hover{
+
+        transform:none;
+
+    }
+
+    .tss-trending-featured:hover
+    .tss-trending-image img{
 
         transform:none;
 
     }
 
 }
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-trending-posts{
+
+        background:#ffffff !important;
+
+    }
+
+    .tss-trending-posts::before,
+
+    .tss-trending-posts::after{
+
+        display:none;
+
+    }
+
+    .tss-trending-grid{
+
+        display:block;
+
+    }
+
+    .tss-trending-featured,
+
+    .tss-trending-mini{
+
+        margin-bottom:2rem;
+
+        box-shadow:none;
+
+        border:1px solid #cccccc;
+
+        break-inside:avoid;
+
+        page-break-inside:avoid;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Trending Posts Stylesheet v1.0.0
+==================================================*/

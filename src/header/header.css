@@ -1,325 +1,853 @@
-/*
-==================================================
+/*==================================================
 TopperSocialSciencePro
-Component : Header
-File      : header.css
+Header
+Version : 1.0.0
+Part    : 1 of 4
+==================================================*/
 
-Version   : 1.0.0
-Author    : Nandan Verma
-License   : MIT
+/*=========================================
+  Header
+=========================================*/
 
-Description:
-Styles for the premium responsive header.
-==================================================
-*/
+.tss-header{
 
-/* ==================================================
-   1. Header Container
-================================================== */
+    position:sticky;
 
-.tss-header {
+    top:0;
 
-    position: sticky;
+    z-index:1000;
 
-    top: 0;
+    width:100%;
 
-    z-index: 1000;
+    background:rgba(255,255,255,.82);
 
-    background: #ffffff;
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(15,23,42,.06);
 
     transition:
-        box-shadow .3s ease,
-        background-color .3s ease;
+        background .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
 
 }
 
-.tss-header.scrolled {
+.tss-header.is-scrolled{
+
+    background:rgba(255,255,255,.94);
 
     box-shadow:
-        0 10px 30px rgba(0,0,0,.08);
+        0 12px 40px rgba(15,23,42,.08);
 
 }
 
-.tss-header-container {
+/*=========================================
+  Inner
+=========================================*/
 
-    min-height: 72px;
+.tss-header-inner{
 
-    display: flex;
+    display:flex;
 
-    align-items: center;
+    align-items:center;
 
-    justify-content: space-between;
+    justify-content:space-between;
 
-    gap: 32px;
+    min-height:84px;
 
-}
-
-/* ==================================================
-   2. Logo
-================================================== */
-
-.tss-logo {
-
-    margin: 0;
-
-    font-size: 1.75rem;
-
-    font-weight: 700;
-
-    line-height: 1;
-
-    white-space: nowrap;
+    gap:2rem;
 
 }
 
-.tss-logo-link {
+/*=========================================
+  Logo
+=========================================*/
 
-    display: inline-flex;
+.tss-logo{
 
-    align-items: center;
+    display:flex;
 
-    text-decoration: none;
+    align-items:center;
 
-    color: inherit;
+    gap:1rem;
 
-    transition:
-        color 0.3s ease,
-        transform 0.3s ease;
+    text-decoration:none;
 
-}
+    color:inherit;
 
-.tss-logo-link:hover {
-
-    transform: translateY(-1px);
+    flex-shrink:0;
 
 }
 
-.tss-logo-text {
+.tss-logo-icon{
 
-    display: inline-block;
+    display:grid;
 
-    font-size: 2rem;
+    place-items:center;
 
-    font-weight: 800;
+    width:54px;
 
-    letter-spacing: -0.04em;
+    height:54px;
 
-    line-height: 1;
+    border-radius:16px;
 
-    color: #111827;
+    overflow:hidden;
 
-    transition: color .3s ease;
-
-}
-.tss-logo:hover .tss-logo-text {
-
-    color: #2563eb;
+    box-shadow:
+        0 14px 30px
+        rgba(37,99,235,.20);
 
 }
 
-/* ==================================================
-   3. Navigation
-================================================== */
+.tss-logo-icon svg{
 
-.tss-nav {
+    width:100%;
 
-    flex: 1;
+    height:100%;
 
-    display: flex;
-
-    justify-content: center;
+    display:block;
 
 }
 
-.tss-nav-list {
+.tss-logo-text{
 
-    display: flex;
+    display:flex;
 
-    align-items: center;
+    flex-direction:column;
 
-    gap: 2rem;
-
-    margin: 0;
-
-    padding: 0;
-
-    list-style: none;
+    gap:.15rem;
 
 }
 
-.tss-nav-item {
+.tss-logo-title{
 
-    position: relative;
+    font-size:1.3rem;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    color:var(--tss-color-heading);
 
 }
 
-.tss-nav-link {
+.tss-logo-subtitle{
 
-    position: relative;
+    font-size:.82rem;
 
-    display: inline-block;
+    font-weight:600;
 
-    align-items: center;
+    color:var(--tss-color-muted);
 
-    text-decoration: none;
+    letter-spacing:.04em;
 
-    color: #111827;
+    text-transform:uppercase;
 
-    font-size: 0.96rem;
+}
 
-    font-weight: 600;
+/*=========================================
+  Navigation
+=========================================*/
 
-    padding: .5rem 0 .6rem;
+.tss-header-nav{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.tss-header-menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.5rem;
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.tss-header-menu li{
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.tss-header-menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        .85rem
+        1.2rem;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    color:var(--tss-color-text);
+
+    font-weight:600;
 
     transition:
         color .3s ease,
+        background .3s ease,
         transform .3s ease;
 
-    overflow: visible;
 }
 
-.tss-nav-link::after {
+.tss-header-menu a:hover{
 
-    content: "";
+    color:var(--tss-color-primary);
 
-    position: absolute;
+    background:
 
-    left: 0;
+        rgba(37,99,235,.08);
 
-    right: 0;
+    transform:
 
-    bottom: 0;
-
-    height: 3px;
-
-    background-color: #2563eb;
-
-    border-radius: 999px;
-
-    transform: scaleX(0);
-
-    transform-origin: left center;
-
-    transition: transform .3s ease;
+        translateY(-2px);
 
 }
 
-.tss-nav-link:hover {
+.tss-header-menu a[aria-current="page"]{
 
-    color: #2563eb;
+    background:
 
-}
+        rgba(37,99,235,.12);
 
-.tss-nav-link:hover::after {
-
-    transform: scaleX(1);
+    color:var(--tss-color-primary);
 
 }
 
-.tss-nav-link.active {
+/*==================================================
+TopperSocialSciencePro
+Header
+Version : 1.0.0
+Part    : 2 of 4
+==================================================*/
 
-    color: #2563eb;
+/*=========================================
+  Header Actions
+=========================================*/
 
-}
+.tss-header-actions{
 
-.tss-nav-link.active::after {
+    display:flex;
 
-    transform: scaleX(1);
+    align-items:center;
 
-}
+    gap:.75rem;
 
-/* ==================================================
-   4. Header Actions
-================================================== */
-
-.tss-actions {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 12px;
+    flex-shrink:0;
 
 }
 
-.tss-icon-btn {
+/*=========================================
+  Action Buttons
+=========================================*/
 
-    display: inline-flex;
+.tss-search-button,
 
-    align-items: center;
+.tss-theme-button,
 
-    justify-content: center;
+.tss-mobile-toggle{
 
-    width: 44px;
+    display:grid;
 
-    height: 44px;
+    place-items:center;
 
-    padding: 0;
+    width:48px;
 
-    border: none;
+    height:48px;
 
-    border-radius: 50%;
+    padding:0;
 
-    background: transparent;
+    border:none;
 
-    color: inherit;
+    border-radius:16px;
 
-    cursor: pointer;
+    background:
+
+        rgba(37,99,235,.08);
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.15rem;
+
+    cursor:pointer;
 
     transition:
-        background-color 0.3s ease,
-        transform 0.3s ease;
+
+        transform .30s ease,
+
+        background .30s ease,
+
+        color .30s ease,
+
+        box-shadow .30s ease;
 
 }
 
-.tss-icon-btn:hover {
+.tss-search-button:hover,
 
-    background-color: rgba(0, 0, 0, 0.06);
+.tss-theme-button:hover,
 
-    transform: translateY(-1px);
+.tss-mobile-toggle:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        translateY(-2px);
+
+    box-shadow:
+
+        0 14px 32px
+        rgba(37,99,235,.22);
 
 }
 
-.tss-icon {
+.tss-search-button:active,
 
-    display: inline-flex;
+.tss-theme-button:active,
 
-    align-items: center;
+.tss-mobile-toggle:active{
 
-    justify-content: center;
+    transform:
 
-    font-size: 1.1rem;
-
-    line-height: 1;
+        translateY(0);
 
 }
 
-/* ==================================================
-   5. Responsive
-================================================== */
+/*=========================================
+  Mobile Toggle
+=========================================*/
+
+.tss-mobile-toggle{
+
+    display:none;
+
+}
+
+/*=========================================
+  Focus States
+=========================================*/
+
+.tss-header-menu a:focus-visible,
+
+.tss-search-button:focus-visible,
+
+.tss-theme-button:focus-visible,
+
+.tss-mobile-toggle:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Header Shadow on Hover
+=========================================*/
+
+.tss-header:hover{
+
+    box-shadow:
+
+        0 10px 32px
+        rgba(15,23,42,.06);
+
+}
+
+/*=========================================
+  Logo Hover
+=========================================*/
+
+.tss-logo{
+
+    transition:
+
+        transform .30s ease;
+
+}
+
+.tss-logo:hover{
+
+    transform:
+
+        translateY(-2px);
+
+}
+
+.tss-logo-icon{
+
+    transition:
+
+        transform .30s ease,
+
+        box-shadow .30s ease;
+
+}
+
+.tss-logo:hover
+.tss-logo-icon{
+
+    transform:
+
+        rotate(-4deg)
+        scale(1.05);
+
+    box-shadow:
+
+        0 20px 42px
+        rgba(37,99,235,.28);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Header
+Version : 1.0.0
+Part    : 3 of 4
+==================================================*/
+
+/*=========================================
+  Desktop
+=========================================*/
+
+@media (max-width:1200px){
+
+    .tss-header-inner{
+
+        min-height:80px;
+
+        gap:1.5rem;
+
+    }
+
+    .tss-header-menu{
+
+        gap:.25rem;
+
+    }
+
+    .tss-header-menu a{
+
+        padding:
+
+            .8rem
+            1rem;
+
+        font-size:.95rem;
+
+    }
+
+}
+
+/*=========================================
+  Laptop
+=========================================*/
+
+@media (max-width:992px){
+
+    .tss-header-inner{
+
+        min-height:76px;
+
+    }
+
+    .tss-header-nav{
+
+        display:none;
+
+    }
+
+    .tss-mobile-toggle{
+
+        display:grid;
+
+    }
+
+    .tss-logo-title{
+
+        font-size:1.15rem;
+
+    }
+
+    .tss-logo-subtitle{
+
+        font-size:.75rem;
+
+    }
+
+}
+
+/*=========================================
+  Tablet
+=========================================*/
 
 @media (max-width:768px){
 
-    .tss-container{
+    .tss-header-inner{
 
-        min-height:64px;
-
-        padding:0 16px;
-
-        gap:16px;
+        min-height:72px;
 
     }
 
-    .tss-logo-text{
+    .tss-logo{
 
-        font-size:1.45rem;
+        gap:.75rem;
 
     }
 
-    .tss-actions{
+    .tss-logo-icon{
 
-        gap:8px;
+        width:48px;
+
+        height:48px;
+
+        border-radius:14px;
+
+    }
+
+    .tss-logo-title{
+
+        font-size:1.05rem;
+
+    }
+
+    .tss-search-button,
+
+    .tss-theme-button,
+
+    .tss-mobile-toggle{
+
+        width:44px;
+
+        height:44px;
+
+        border-radius:14px;
+
+        font-size:1rem;
 
     }
 
 }
+
+/*=========================================
+  Mobile
+=========================================*/
+
+@media (max-width:576px){
+
+    .tss-header{
+
+        backdrop-filter:blur(14px);
+
+        -webkit-backdrop-filter:blur(14px);
+
+    }
+
+    .tss-header-inner{
+
+        min-height:68px;
+
+        gap:.75rem;
+
+    }
+
+    .tss-logo-title{
+
+        font-size:.95rem;
+
+    }
+
+    .tss-logo-subtitle{
+
+        display:none;
+
+    }
+
+    .tss-header-actions{
+
+        gap:.5rem;
+
+    }
+
+    .tss-search-button,
+
+    .tss-theme-button,
+
+    .tss-mobile-toggle{
+
+        width:40px;
+
+        height:40px;
+
+        border-radius:12px;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:400px){
+
+    .tss-logo-icon{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+    .tss-logo-title{
+
+        font-size:.88rem;
+
+    }
+
+    .tss-search-button,
+
+    .tss-theme-button,
+
+    .tss-mobile-toggle{
+
+        width:38px;
+
+        height:38px;
+
+        font-size:.95rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Header
+Version : 1.0.0
+Part    : 4 of 4
+==================================================*/
+
+/*=========================================
+  Entrance Animation
+=========================================*/
+
+@keyframes tssHeaderFadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(-18px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-header{
+
+    animation:
+
+        tssHeaderFadeDown
+        .55s ease both;
+
+}
+
+/*=========================================
+  Navigation Indicator
+=========================================*/
+
+.tss-header-menu a{
+
+    position:relative;
+
+}
+
+.tss-header-menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:8px;
+
+    width:0;
+
+    height:2px;
+
+    border-radius:999px;
+
+    background:
+
+        currentColor;
+
+    transform:
+
+        translateX(-50%);
+
+    transition:
+
+        width .30s ease;
+
+}
+
+.tss-header-menu a:hover::after,
+
+.tss-header-menu a[aria-current="page"]::after{
+
+    width:24px;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-logo:focus-visible,
+
+.tss-header-menu a:focus-visible,
+
+.tss-search-button:focus-visible,
+
+.tss-theme-button:focus-visible,
+
+.tss-mobile-toggle:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-header,
+
+    .tss-logo,
+
+    .tss-logo-icon,
+
+    .tss-header-menu a,
+
+    .tss-search-button,
+
+    .tss-theme-button,
+
+    .tss-mobile-toggle{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-logo:hover,
+
+    .tss-header-menu a:hover,
+
+    .tss-search-button:hover,
+
+    .tss-theme-button:hover,
+
+    .tss-mobile-toggle:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-header{
+
+        position:static;
+
+        background:#ffffff !important;
+
+        border-bottom:1px solid #cccccc;
+
+        box-shadow:none;
+
+        backdrop-filter:none;
+
+        -webkit-backdrop-filter:none;
+
+    }
+
+    .tss-header-actions{
+
+        display:none;
+
+    }
+
+    .tss-header-nav{
+
+        display:none;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Header Stylesheet v1.0.0
+==================================================*/

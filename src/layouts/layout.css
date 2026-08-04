@@ -1,0 +1,200 @@
+/*==================================================
+TopperSocialSciencePro
+Application Layout
+Version : 1.0.0
+==================================================*/
+
+/*=========================================
+  Root
+=========================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:
+
+        var(--tss-color-background);
+
+    color:
+
+        var(--tss-color-text);
+
+    font-family:
+
+        var(--tss-font-body);
+
+    overflow-x:hidden;
+
+}
+
+/*=========================================
+  Application
+=========================================*/
+
+#tss-main{
+
+    position:relative;
+
+    width:min(1400px,92vw);
+
+    margin-inline:auto;
+
+    padding-top:96px;
+
+    padding-bottom:6rem;
+
+}
+
+/*=========================================
+  Sections
+=========================================*/
+
+section{
+
+    position:relative;
+
+}
+
+.tss-section{
+
+    padding-block:
+
+        clamp(
+            4rem,
+            7vw,
+            7rem
+        );
+
+}
+
+/*=========================================
+  Grid
+=========================================*/
+
+.tss-grid{
+
+    display:grid;
+
+    gap:2rem;
+
+}
+
+/*=========================================
+  Containers
+=========================================*/
+
+.tss-container{
+
+    width:min(1400px,92vw);
+
+    margin-inline:auto;
+
+}
+
+/*=========================================
+  Images
+=========================================*/
+
+img{
+
+    max-width:100%;
+
+    height:auto;
+
+    display:block;
+
+}
+
+/*=========================================
+  Links
+=========================================*/
+
+a{
+
+    transition:
+
+        color .30s ease,
+
+        background .30s ease,
+
+        transform .30s ease;
+
+}
+
+/*=========================================
+  Selection
+=========================================*/
+
+::selection{
+
+    background:
+
+        rgba(37,99,235,.18);
+
+}
+
+/*=========================================
+  Responsive
+=========================================*/
+
+@media (max-width:992px){
+
+    #tss-main{
+
+        padding-top:84px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    #tss-main{
+
+        width:94vw;
+
+        padding-top:72px;
+
+        padding-bottom:4rem;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .tss-section{
+
+        padding-block:3rem;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    body{
+
+        background:#ffffff;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Application Layout Stylesheet v1.0.0
+==================================================*/

@@ -1,0 +1,761 @@
+/*==================================================
+TopperSocialSciencePro
+Sidebar
+Version : 1.0.0
+Part    : 1 of 4
+==================================================*/
+
+/*=========================================
+  Sidebar
+=========================================*/
+
+.tss-sidebar{
+
+    position:relative;
+
+}
+
+.tss-sidebar-inner{
+
+    position:sticky;
+
+    top:110px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:2rem;
+
+}
+
+/*=========================================
+  Widget
+=========================================*/
+
+.tss-widget{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:2rem;
+
+    border-radius:28px;
+
+    background:#ffffff;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.08);
+
+    box-shadow:
+
+        0 18px 48px
+        rgba(15,23,42,.06);
+
+    transition:
+
+        transform .35s ease,
+
+        border-color .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+.tss-widget:hover{
+
+    transform:
+
+        translateY(-6px);
+
+    border-color:
+
+        rgba(37,99,235,.20);
+
+    box-shadow:
+
+        0 30px 70px
+        rgba(37,99,235,.12);
+
+}
+
+/*=========================================
+  Widget Title
+=========================================*/
+
+.tss-widget-title{
+
+    margin:0 0 1.5rem;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.25rem;
+
+    font-weight:800;
+
+    line-height:1.3;
+
+}
+
+/*=========================================
+  Search Widget
+=========================================*/
+
+.tss-sidebar-search{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1rem;
+
+}
+
+.tss-sidebar-search input{
+
+    width:100%;
+
+    min-height:56px;
+
+    padding:
+
+        0 1rem;
+
+    border-radius:16px;
+
+    border:
+
+        1px solid
+        rgba(15,23,42,.10);
+
+    background:#f8fafc;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1rem;
+
+    transition:
+
+        border-color .30s ease,
+
+        box-shadow .30s ease;
+
+}
+
+.tss-sidebar-search input:focus{
+
+    outline:none;
+
+    border-color:
+
+        rgba(37,99,235,.30);
+
+    box-shadow:
+
+        0 0 0 4px
+        rgba(37,99,235,.10);
+
+}
+
+.tss-sidebar-search .tss-btn{
+
+    width:100%;
+
+    min-height:56px;
+
+    border-radius:16px;
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Sidebar
+Version : 1.0.0
+Part    : 2 of 4
+==================================================*/
+
+/*=========================================
+  Author Widget
+=========================================*/
+
+.tss-widget-author{
+
+    text-align:center;
+
+}
+
+.tss-widget-author img{
+
+    display:block;
+
+    width:140px;
+
+    height:140px;
+
+    margin:0 auto 1.5rem;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:6px solid rgba(37,99,235,.08);
+
+    box-shadow:
+
+        0 18px 42px
+        rgba(37,99,235,.16);
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+.tss-widget-author:hover img{
+
+    transform:
+
+        scale(1.05);
+
+    box-shadow:
+
+        0 28px 60px
+        rgba(37,99,235,.22);
+
+}
+
+.tss-widget-author h3{
+
+    margin:0;
+
+    color:
+
+        var(--tss-color-heading);
+
+    font-size:1.35rem;
+
+    font-weight:800;
+
+}
+
+.tss-widget-author p{
+
+    margin:
+
+        1rem 0 1.75rem;
+
+    color:
+
+        var(--tss-color-muted);
+
+    line-height:1.8;
+
+}
+
+.tss-widget-author .tss-btn{
+
+    width:100%;
+
+}
+
+/*=========================================
+  Widget Lists
+=========================================*/
+
+.tss-widget-list,
+
+.tss-post-list{
+
+    margin:0;
+
+    padding:0;
+
+    list-style:none;
+
+}
+
+.tss-widget-list li,
+
+.tss-post-list li{
+
+    margin:0;
+
+}
+
+.tss-widget-list a,
+
+.tss-post-list a{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:
+
+        .9rem 0;
+
+    color:
+
+        var(--tss-color-text);
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    border-bottom:
+
+        1px solid
+        rgba(15,23,42,.06);
+
+    transition:
+
+        color .30s ease,
+
+        padding-left .30s ease;
+
+}
+
+.tss-widget-list li:last-child a,
+
+.tss-post-list li:last-child a{
+
+    border-bottom:none;
+
+}
+
+.tss-widget-list a::after,
+
+.tss-post-list a::after{
+
+    content:"→";
+
+    color:
+
+        var(--tss-color-primary);
+
+    opacity:.6;
+
+    transition:
+
+        transform .30s ease,
+
+        opacity .30s ease;
+
+}
+
+.tss-widget-list a:hover,
+
+.tss-post-list a:hover{
+
+    color:
+
+        var(--tss-color-primary);
+
+    padding-left:.5rem;
+
+}
+
+.tss-widget-list a:hover::after,
+
+.tss-post-list a:hover::after{
+
+    opacity:1;
+
+    transform:
+
+        translateX(4px);
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Sidebar
+Version : 1.0.0
+Part    : 3 of 4
+==================================================*/
+
+/*=========================================
+  Label Cloud
+=========================================*/
+
+.tss-label-cloud{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.75rem;
+
+}
+
+.tss-label-cloud a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        .7rem
+        1rem;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    font-size:.92rem;
+
+    font-weight:600;
+
+    color:
+
+        var(--tss-color-text);
+
+    background:
+
+        rgba(37,99,235,.08);
+
+    transition:
+
+        background .30s ease,
+
+        color .30s ease,
+
+        transform .30s ease;
+
+}
+
+.tss-label-cloud a:hover{
+
+    background:
+
+        var(--tss-color-primary);
+
+    color:#ffffff;
+
+    transform:
+
+        translateY(-2px);
+
+}
+
+/*=========================================
+  Advertisement
+=========================================*/
+
+.tss-ad-placeholder{
+
+    display:grid;
+
+    place-items:center;
+
+    width:100%;
+
+    aspect-ratio:6/5;
+
+    border-radius:20px;
+
+    border:
+
+        2px dashed
+        rgba(37,99,235,.18);
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #f8fbff,
+
+            #eef5ff
+
+        );
+
+    color:
+
+        var(--tss-color-muted);
+
+    font-size:1.25rem;
+
+    font-weight:700;
+
+    text-align:center;
+
+}
+
+/*=========================================
+  Tablet
+=========================================*/
+
+@media (max-width:992px){
+
+    .tss-sidebar-inner{
+
+        position:static;
+
+        gap:1.75rem;
+
+    }
+
+}
+
+/*=========================================
+  Mobile
+=========================================*/
+
+@media (max-width:768px){
+
+    .tss-widget{
+
+        padding:1.5rem;
+
+        border-radius:22px;
+
+    }
+
+    .tss-widget-author img{
+
+        width:120px;
+
+        height:120px;
+
+    }
+
+    .tss-widget-title{
+
+        font-size:1.15rem;
+
+    }
+
+}
+
+/*=========================================
+  Small Mobile
+=========================================*/
+
+@media (max-width:576px){
+
+    .tss-widget{
+
+        padding:1.25rem;
+
+        border-radius:18px;
+
+    }
+
+    .tss-sidebar-search input,
+
+    .tss-sidebar-search .tss-btn{
+
+        min-height:52px;
+
+    }
+
+    .tss-label-cloud{
+
+        gap:.5rem;
+
+    }
+
+    .tss-label-cloud a{
+
+        font-size:.85rem;
+
+        padding:
+
+            .6rem
+            .85rem;
+
+    }
+
+}
+
+/*==================================================
+TopperSocialSciencePro
+Sidebar
+Version : 1.0.0
+Part    : 4 of 4
+==================================================*/
+
+/*=========================================
+  Entrance Animation
+=========================================*/
+
+@keyframes tssSidebarFadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(24px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+.tss-widget{
+
+    animation:
+
+        tssSidebarFadeUp
+        .65s ease both;
+
+}
+
+.tss-widget:nth-child(2){
+
+    animation-delay:.08s;
+
+}
+
+.tss-widget:nth-child(3){
+
+    animation-delay:.16s;
+
+}
+
+.tss-widget:nth-child(4){
+
+    animation-delay:.24s;
+
+}
+
+.tss-widget:nth-child(5){
+
+    animation-delay:.32s;
+
+}
+
+.tss-widget:nth-child(6){
+
+    animation-delay:.40s;
+
+}
+
+/*=========================================
+  Accessibility
+=========================================*/
+
+.tss-sidebar-search input:focus-visible,
+
+.tss-widget a:focus-visible,
+
+.tss-widget .tss-btn:focus-visible{
+
+    outline:
+
+        3px solid
+        rgba(37,99,235,.35);
+
+    outline-offset:4px;
+
+}
+
+/*=========================================
+  Reduced Motion
+=========================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    .tss-widget,
+
+    .tss-widget img,
+
+    .tss-widget a,
+
+    .tss-label-cloud a,
+
+    .tss-sidebar-search input,
+
+    .tss-sidebar-search .tss-btn{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+    .tss-widget:hover,
+
+    .tss-widget-author:hover img,
+
+    .tss-label-cloud a:hover,
+
+    .tss-widget-list a:hover,
+
+    .tss-post-list a:hover{
+
+        transform:none;
+
+    }
+
+}
+
+/*=========================================
+  Print
+=========================================*/
+
+@media print{
+
+    .tss-sidebar-inner{
+
+        position:static;
+
+    }
+
+    .tss-widget{
+
+        break-inside:avoid;
+
+        page-break-inside:avoid;
+
+        margin-bottom:2rem;
+
+        border:1px solid #cccccc;
+
+        box-shadow:none;
+
+    }
+
+    .tss-ad-placeholder{
+
+        border:1px dashed #999999;
+
+        background:#ffffff;
+
+    }
+
+}
+
+/*==================================================
+END OF FILE
+Sidebar Stylesheet v1.0.0
+==================================================*/
